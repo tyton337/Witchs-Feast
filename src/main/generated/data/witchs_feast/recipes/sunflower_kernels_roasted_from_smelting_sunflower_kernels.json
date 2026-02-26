@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "food",
+  "ingredient": {
+    "item": "witchs_feast:sunflower_kernels"
+  },
+  "result": "witchs_feast:sunflower_kernels_roasted"
+}

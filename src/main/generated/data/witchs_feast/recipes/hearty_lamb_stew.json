@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bowl"
+    },
+    "C": {
+      "item": "witchs_feast:chopped_carrots"
+    },
+    "G": {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    "M": {
+      "item": "witchs_feast:chopped_mutton"
+    },
+    "O": {
+      "item": "witchs_feast:chopped_onions"
+    },
+    "P": {
+      "item": "witchs_feast:chopped_parsnips"
+    },
+    "S": {
+      "item": "witchs_feast:chopped_potatoes"
+    }
+  },
+  "pattern": [
+    "COG",
+    "PMS",
+    " B "
+  ],
+  "result": {
+    "item": "witchs_feast:hearty_lamb_stew"
+  },
+  "show_notification": true
+}

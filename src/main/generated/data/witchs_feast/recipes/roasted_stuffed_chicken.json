@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "witchs_feast:chopped_celery"
+    },
+    "B": {
+      "item": "witchs_feast:chopped_bread"
+    },
+    "C": {
+      "item": "minecraft:cooked_chicken"
+    },
+    "G": {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    "O": {
+      "item": "witchs_feast:chopped_onions"
+    },
+    "S": {
+      "item": "minecraft:sweet_berries"
+    },
+    "V": {
+      "item": "witchs_feast:chopped_carrots"
+    }
+  },
+  "pattern": [
+    "GSG",
+    "CV ",
+    "BOA"
+  ],
+  "result": {
+    "item": "witchs_feast:roasted_stuffed_chicken"
+  },
+  "show_notification": true
+}

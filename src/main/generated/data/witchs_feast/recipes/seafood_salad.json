@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bowl"
+    },
+    "C": {
+      "item": "witchs_feast:chopped_cod"
+    },
+    "G": {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    "K": {
+      "item": "minecraft:ink_sac"
+    },
+    "O": {
+      "item": "witchs_feast:chopped_onions"
+    },
+    "Q": {
+      "item": "witchs_feast:squid_tentacle"
+    },
+    "S": {
+      "item": "witchs_feast:chopped_salmon"
+    },
+    "T": {
+      "item": "witchs_feast:chopped_tomatoes"
+    }
+  },
+  "pattern": [
+    "CSQ",
+    "GOT",
+    "KB "
+  ],
+  "result": {
+    "item": "witchs_feast:seafood_salad"
+  },
+  "show_notification": true
+}

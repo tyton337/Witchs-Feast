@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "food",
+  "ingredient": {
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "result": "witchs_feast:pumpkin_seeds_roasted"
+}

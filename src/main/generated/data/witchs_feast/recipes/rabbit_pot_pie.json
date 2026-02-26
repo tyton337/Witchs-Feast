@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "witchs_feast:chopped_celery"
+    },
+    "D": {
+      "item": "witchs_feast:dough"
+    },
+    "G": {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    "O": {
+      "item": "witchs_feast:chopped_onions"
+    },
+    "R": {
+      "item": "minecraft:cooked_rabbit"
+    },
+    "V": {
+      "item": "witchs_feast:chopped_carrots"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "GR ",
+    "CVO"
+  ],
+  "result": {
+    "item": "witchs_feast:rabbit_pot_pie"
+  },
+  "show_notification": true
+}

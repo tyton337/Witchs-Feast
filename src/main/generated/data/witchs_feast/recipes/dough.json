@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "witchs_feast:flour"
+    }
+  },
+  "pattern": [
+    "FFF"
+  ],
+  "result": {
+    "item": "witchs_feast:dough"
+  },
+  "show_notification": true
+}

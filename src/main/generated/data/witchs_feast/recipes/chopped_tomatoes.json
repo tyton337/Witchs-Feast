@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "witchs_feast:tomato"
+    }
+  ],
+  "result": {
+    "item": "witchs_feast:chopped_tomatoes"
+  }
+}

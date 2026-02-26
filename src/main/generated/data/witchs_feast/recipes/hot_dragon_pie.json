@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "witchs_feast:chopped_beef"
+    },
+    "D": {
+      "item": "witchs_feast:dough"
+    },
+    "G": {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    "O": {
+      "item": "witchs_feast:chopped_onions"
+    },
+    "P": {
+      "item": "witchs_feast:sliced_hot_pepper"
+    },
+    "T": {
+      "item": "witchs_feast:tomato_paste"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "GB ",
+    "POT"
+  ],
+  "result": {
+    "item": "witchs_feast:hot_dragon_pie"
+  },
+  "show_notification": true
+}

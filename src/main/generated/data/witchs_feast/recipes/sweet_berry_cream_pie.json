@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:sugar"
+    },
+    "B": {
+      "item": "minecraft:sweet_berries"
+    },
+    "D": {
+      "item": "witchs_feast:dough"
+    },
+    "S": {
+      "item": "witchs_feast:strawberries"
+    },
+    "W": {
+      "item": "witchs_feast:whipped_cream"
+    }
+  },
+  "pattern": [
+    "W W",
+    "BAS",
+    "DDD"
+  ],
+  "result": {
+    "item": "witchs_feast:sweet_berry_cream_pie"
+  },
+  "show_notification": true
+}

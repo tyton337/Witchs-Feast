@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.tyton.witchs_feast.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"custom.ExperienceOrbEntityMixin",
+		"custom.LivingEntityAccessor",
+		"custom.LivingEntityInvoker",
+		"custom.LivingEntityMixin",
+		"custom.SilentMixin",
+		"WitchsFeastMixin"
+	]
+}

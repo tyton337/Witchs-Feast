@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "result": "witchs_feast:pumpkin_seeds_roasted"
+}
