@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "witchs_feast:block/jungle_cutting_board",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "witchs_feast:block/jungle_cutting_board"
+    },
+    "facing=south": {
+      "model": "witchs_feast:block/jungle_cutting_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "witchs_feast:block/jungle_cutting_board",
+      "y": 270
+    }
+  }
+}
