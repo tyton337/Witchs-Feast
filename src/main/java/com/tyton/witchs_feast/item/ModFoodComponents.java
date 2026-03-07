@@ -81,6 +81,8 @@ public class ModFoodComponents {
       .build();
   public static final FoodComponent HotPepper = new FoodComponent.Builder().hunger(1).saturationModifier(0.5f)
       .build();
+  public static final FoodComponent HotPepperSliced = new FoodComponent.Builder().hunger(1).saturationModifier(0.5f)
+      .build();
   public static final FoodComponent Lettuce = new FoodComponent.Builder().hunger(2).saturationModifier(0.3f)
       .build();
   public static final FoodComponent MashedPotatoes = new FoodComponent.Builder().hunger(5).saturationModifier(0.6F)
@@ -91,9 +93,7 @@ public class ModFoodComponents {
       .build();
   public static final FoodComponent PumpkinSeedsRoasted = new FoodComponent.Builder().hunger(2).saturationModifier(0.4f)
       .build();
-  public static final FoodComponent SlicedHotPepper = new FoodComponent.Builder().hunger(1).saturationModifier(0.5f)
-      .build();
-  public static final FoodComponent SlicedStrawberries = new FoodComponent.Builder().hunger(2).saturationModifier(0.1f)
+  public static final FoodComponent StrawberriesSliced = new FoodComponent.Builder().hunger(2).saturationModifier(0.1f)
       .build();
   public static final FoodComponent SquidTentacle = new FoodComponent.Builder().hunger(1).saturationModifier(0.2F)
       .build();

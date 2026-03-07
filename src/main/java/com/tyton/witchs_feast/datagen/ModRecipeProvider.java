@@ -93,7 +93,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         .input('B', ModItems.CHOPPED_BEEF)
         .input('G', ModItems.CHOPPED_GARLIC)
         .input('O', ModItems.CHOPPED_ONIONS)
-        .input('P', ModItems.SLICED_HOT_PEPPER)
+        .input('P', ModItems.HOT_PEPPER_SLICED)
         .input('T', ModItems.TOMATO_PASTE)
         .criterion(hasItem(Items.COOKED_BEEF), conditionsFromItem(Items.COOKED_BEEF))
         .criterion(hasItem(ModItems.DOUGH), conditionsFromItem(ModItems.DOUGH))
@@ -219,6 +219,11 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         .criterion(hasItem(Items.APPLE), conditionsFromItem(Items.APPLE))
         .offerTo(exporter, new Identifier(getRecipeName(ModItems.APPLE_CIDER)));
 
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.CELERY_SEEDS, 1)
+        .input(ModItems.CELERY)
+        .criterion(hasItem(ModItems.CELERY), conditionsFromItem(ModItems.CELERY))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.CELERY_SEEDS)));
+
     ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.CHOPPED_APPLES, 1)
         .input(Items.APPLE)
         .criterion(hasItem(Items.APPLE), conditionsFromItem(ModItems.CHOPPED_APPLES))
@@ -315,6 +320,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         .criterion(hasItem(Items.WHEAT), conditionsFromItem(Items.WHEAT))
         .offerTo(exporter, new Identifier(getRecipeName(ModItems.FLOUR)));
 
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.HOT_PEPPER_SEEDS, 1)
+        .input(ModItems.HOT_PEPPER)
+        .criterion(hasItem(ModItems.HOT_PEPPER), conditionsFromItem(ModItems.HOT_PEPPER))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.HOT_PEPPER_SEEDS)));
+
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.LETTUCE_SEEDS, 1)
+        .input(ModItems.LETTUCE)
+        .criterion(hasItem(ModItems.LETTUCE), conditionsFromItem(ModItems.LETTUCE))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.LETTUCE_SEEDS)));
+
     ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.MASHED_POTATOES, 1)
         .input(ModItems.CHOPPED_POTATOES)
         .input(ModItems.CHOPPED_POTATOES)
@@ -322,6 +337,11 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         .input(ModItems.CHOPPED_POTATOES)
         .criterion(hasItem(ModItems.CHOPPED_POTATOES), conditionsFromItem(ModItems.CHOPPED_POTATOES))
         .offerTo(exporter, new Identifier(getRecipeName(ModItems.MASHED_POTATOES)));
+
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.ONION_SEEDS, 1)
+        .input(ModItems.ONION)
+        .criterion(hasItem(ModItems.ONION), conditionsFromItem(ModItems.ONION))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.ONION_SEEDS)));
 
     offerSmelting(exporter, List.of(Items.PUMPKIN_SEEDS), RecipeCategory.FOOD,
         ModItems.PUMPKIN_SEEDS_ROASTED, 0.1f, 200, "food");
@@ -333,15 +353,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     offerFoodCookingRecipe(exporter, "smoking", RecipeSerializer.SMOKING, 100,
         ModItems.SUNFLOWER_KERNELS, ModItems.SUNFLOWER_KERNELS_ROASTED, .1f);
 
-    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.SLICED_HOT_PEPPER, 1)
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.HOT_PEPPER_SLICED, 1)
         .input(ModItems.HOT_PEPPER)
         .criterion(hasItem(ModItems.HOT_PEPPER), conditionsFromItem(ModItems.HOT_PEPPER))
-        .offerTo(exporter, new Identifier(getRecipeName(ModItems.SLICED_HOT_PEPPER)));
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.HOT_PEPPER_SLICED)));
 
-    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.SLICED_STRAWBERRIES, 1)
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.STRAWBERRIES_SLICED, 1)
         .input(ModItems.STRAWBERRIES)
         .criterion(hasItem(ModItems.STRAWBERRIES), conditionsFromItem(ModItems.STRAWBERRIES))
-        .offerTo(exporter, new Identifier(getRecipeName(ModItems.SLICED_STRAWBERRIES)));
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.STRAWBERRIES_SLICED)));
+
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.STRAWBERRY_SEEDS, 1)
+        .input(ModItems.STRAWBERRIES)
+        .criterion(hasItem(ModItems.STRAWBERRIES), conditionsFromItem(ModItems.STRAWBERRIES))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.STRAWBERRY_SEEDS)));
 
     ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.SUNFLOWER_KERNELS, 1)
         .input(ModItems.SUNFLOWER_SEEDS)
@@ -354,6 +379,11 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         .input(ModItems.TOMATO)
         .criterion(hasItem(ModItems.TOMATO), conditionsFromItem(ModItems.TOMATO))
         .offerTo(exporter, new Identifier(getRecipeName(ModItems.TOMATO_PASTE)));
+
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.TOMATO_SEEDS, 1)
+        .input(ModItems.TOMATO)
+        .criterion(hasItem(ModItems.TOMATO), conditionsFromItem(ModItems.TOMATO))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.TOMATO_SEEDS)));
 
     ShapedRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.WHIPPED_CREAM, 1)
         .pattern(" S ")

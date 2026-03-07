@@ -2,12 +2,10 @@ package com.tyton.witchs_feast.item;
 
 import com.tyton.witchs_feast.WitchsFeast;
 import com.tyton.witchs_feast.block.ModBlocks;
+import com.tyton.witchs_feast.item.custom.KnifeItem;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.minecraft.item.AliasedBlockItem;
-import net.minecraft.item.Item;
-import net.minecraft.item.ItemGroup;
-import net.minecraft.item.ItemGroups;
+import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
@@ -41,6 +39,8 @@ public class ModItems {
       new Item(new FabricItemSettings().food(ModFoodComponents.AppleCider)));
   public static final Item CELERY = registerItem("celery",
       new Item(new FabricItemSettings().food(ModFoodComponents.Celery)));
+  public static final Item CELERY_SEEDS = registerItem("celery_seeds",
+      new AliasedBlockItem(ModBlocks.CELERY_CROP, new FabricItemSettings()));
   public static final Item CHOPPED_APPLES = registerItem("chopped_apples",
       new Item(new FabricItemSettings().food(ModFoodComponents.ChoppedApples)));
   public static final Item CHOPPED_BEEF = registerItem("chopped_beef",
@@ -83,22 +83,30 @@ public class ModItems {
       new Item(new FabricItemSettings().food(ModFoodComponents.Garlic)));
   public static final Item HOT_PEPPER = registerItem("hot_pepper",
       new Item(new FabricItemSettings().food(ModFoodComponents.HotPepper)));
+  public static final Item HOT_PEPPER_SEEDS = registerItem("hot_pepper_seeds",
+      new AliasedBlockItem(ModBlocks.HOT_PEPPER_CROP, new FabricItemSettings()));
+  public static final Item HOT_PEPPER_SLICED = registerItem("hot_pepper_sliced",
+      new Item(new FabricItemSettings().food(ModFoodComponents.HotPepperSliced)));
   public static final Item LETTUCE = registerItem("lettuce",
       new Item(new FabricItemSettings().food(ModFoodComponents.Lettuce)));
+  public static final Item LETTUCE_SEEDS = registerItem("lettuce_seeds",
+      new AliasedBlockItem(ModBlocks.LETTUCE_CROP, new FabricItemSettings()));
   public static final Item MASHED_POTATOES = registerItem("mashed_potatoes",
       new Item(new FabricItemSettings().food(ModFoodComponents.MashedPotatoes)));
   public static final Item ONION = registerItem("onion",
       new Item(new FabricItemSettings().food(ModFoodComponents.Onion)));
+  public static final Item ONION_SEEDS = registerItem("onion_seeds",
+      new AliasedBlockItem(ModBlocks.ONION_CROP, new FabricItemSettings()));
   public static final Item PARSNIP = registerItem("parsnip",
       new Item(new FabricItemSettings().food(ModFoodComponents.Parsnip)));
   public static final Item PUMPKIN_SEEDS_ROASTED = registerItem("pumpkin_seeds_roasted",
       new Item(new FabricItemSettings().food(ModFoodComponents.PumpkinSeedsRoasted)));
-  public static final Item SLICED_HOT_PEPPER = registerItem("sliced_hot_pepper",
-      new Item(new FabricItemSettings().food(ModFoodComponents.SlicedHotPepper)));
-  public static final Item SLICED_STRAWBERRIES = registerItem("sliced_strawberries",
-      new Item(new FabricItemSettings().food(ModFoodComponents.SlicedStrawberries)));
   public static final Item STRAWBERRIES = registerItem("strawberries",
       new Item(new FabricItemSettings().food(ModFoodComponents.Strawberries)));
+  public static final Item STRAWBERRY_SEEDS = registerItem("strawberry_seeds",
+      new AliasedBlockItem(ModBlocks.STRAWBERRY_CROP, new FabricItemSettings()));
+  public static final Item STRAWBERRIES_SLICED = registerItem("strawberries_sliced",
+      new Item(new FabricItemSettings().food(ModFoodComponents.StrawberriesSliced)));
   public static final Item SUNFLOWER_KERNELS = registerItem("sunflower_kernels",
       new Item(new FabricItemSettings().food(ModFoodComponents.SunflowerKernels)));
   public static final Item SUNFLOWER_KERNELS_ROASTED = registerItem("sunflower_kernels_roasted",
@@ -116,12 +124,48 @@ public class ModItems {
   public static final Item WHIPPED_CREAM = registerItem("whipped_cream",
       new Item(new FabricItemSettings().food(ModFoodComponents.WhippedCream)));
 
+  public static final Item WOOD_KNIFE = registerItem("wooden_knife",
+      new KnifeItem(ModToolMaterials.WOOD_KNIFE, 2, -2, new FabricItemSettings()));
+  public static final Item STONE_KNIFE = registerItem("stone_knife",
+      new KnifeItem(ModToolMaterials.STONE_KNIFE, 2, -2, new FabricItemSettings()));
+  public static final Item COPPER_KNIFE = registerItem("copper_knife",
+      new KnifeItem(ModToolMaterials.COPPER_KNIFE, 2, -2, new FabricItemSettings()));
+  public static final Item IRON_KNIFE = registerItem("iron_knife",
+      new KnifeItem(ModToolMaterials.IRON_KNIFE, 2, -2, new FabricItemSettings()));
+  public static final Item GOLDEN_KNIFE = registerItem("golden_knife",
+      new KnifeItem(ModToolMaterials.GOLD_KNIFE, 2, -2, new FabricItemSettings()));
+  public static final Item DIAMOND_KNIFE = registerItem("diamond_knife",
+      new KnifeItem(ModToolMaterials.DIAMOND_KNIFE, 2, -2, new FabricItemSettings()));
+  public static final Item NETHERITE_KNIFE = registerItem("netherite_knife",
+      new KnifeItem(ModToolMaterials.NETHERITE_KNIFE, 2, -2, new FabricItemSettings()));
+
+  public static final Item ANDESITE_PESTLE = registerItem("andesite_pestle", new Item(new FabricItemSettings()));
+  public static final Item BASALT_PESTLE = registerItem("basalt_pestle", new Item(new FabricItemSettings()));
+  public static final Item BLACKSTONE_PESTLE = registerItem("blackstone_pestle", new Item(new FabricItemSettings()));
+  public static final Item DARK_PRISMARINE_PESTLE = registerItem("dark_prismarine_pestle", new Item(new FabricItemSettings()));
+  public static final Item DEEPSLATE_PESTLE = registerItem("deepslate_pestle", new Item(new FabricItemSettings()));
+  public static final Item DIORITE_PESTLE = registerItem("diorite_pestle", new Item(new FabricItemSettings()));
+  public static final Item ENDSTONE_PESTLE = registerItem("endstone_pestle", new Item(new FabricItemSettings()));
+  public static final Item GRANITE_PESTLE = registerItem("granite_pestle", new Item(new FabricItemSettings()));
+  public static final Item OBSIDIAN_PESTLE = registerItem("obsidian_pestle", new Item(new FabricItemSettings()));
+  public static final Item PRISMARINE_PESTLE = registerItem("prismarine_pestle", new Item(new FabricItemSettings()));
+  public static final Item QUARTZ_PESTLE = registerItem("quartz_pestle", new Item(new FabricItemSettings()));
+  public static final Item STONE_PESTLE = registerItem("stone_pestle", new Item(new FabricItemSettings()));
+  public static final Item TUFF_PESTLE = registerItem("tuff_pestle", new Item(new FabricItemSettings()));
+
+
   static void addItemsToIngredientItemGroup(ItemGroup.Entries entries) {
     Field[] fields = ModItems.class.getFields();
     for (Field field : fields) {
       try {
         Object obj = field.get(null); // Get static field value
         if (obj instanceof Item item) {
+          if (item == ModItems.ANDESITE_PESTLE || item == ModItems.BLACKSTONE_PESTLE ||
+              item == ModItems.DARK_PRISMARINE_PESTLE || item == ModItems.DEEPSLATE_PESTLE ||
+              item == ModItems.DIORITE_PESTLE || item == ModItems.ENDSTONE_PESTLE ||
+              item == ModItems.GRANITE_PESTLE || item == ModItems.OBSIDIAN_PESTLE ||
+              item == ModItems.PRISMARINE_PESTLE || item == ModItems.QUARTZ_PESTLE ||
+              item == ModItems.STONE_PESTLE || item == ModItems.TUFF_PESTLE) continue;
           entries.add(item);
         }
       } catch (IllegalAccessException ignored) {

@@ -1,10 +1,12 @@
 package com.tyton.witchs_feast;
 
 import com.tyton.witchs_feast.block.ModBlocks;
+import com.tyton.witchs_feast.block.entity.ModBlockEntities;
 import com.tyton.witchs_feast.effect.ModEffects;
 import com.tyton.witchs_feast.effect.ModEffectsUtil;
 import com.tyton.witchs_feast.item.ModItemGroups;
 import com.tyton.witchs_feast.item.ModItems;
+import com.tyton.witchs_feast.screen.ModScreenHandlers;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.loot.v2.LootTableEvents;
 import net.minecraft.loot.LootPool;
@@ -22,12 +24,14 @@ public class WitchsFeast implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModBlocks.registerModBlocks();
+		ModBlockEntities.registerBlockEntities();
 		ModEffects.registerEffects();
 		ModItemGroups.registerItemGroups();
 		ModItems.registerModItems();
 
 		ModEffectsUtil.setupChickenJockeyEffect();
 		ModEffectsUtil.setupFortuitousEffect();
+		ModScreenHandlers.registerScreenHandlers();
 
 		LootTableEvents.MODIFY.register((resourceManager, lootManager, id, tableBuilder, source) -> {
 			if (new Identifier("minecraft", "entities/squid").equals(id) ||

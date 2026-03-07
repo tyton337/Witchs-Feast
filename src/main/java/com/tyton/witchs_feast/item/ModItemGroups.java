@@ -1,6 +1,7 @@
 package com.tyton.witchs_feast.item;
 
 import com.tyton.witchs_feast.WitchsFeast;
+import com.tyton.witchs_feast.block.ModBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -16,8 +17,8 @@ public class ModItemGroups {
           .displayName(Text.translatable("itemgroup.witchs_feast.a_witchs_feast"))
           .icon(() -> new ItemStack(ModItems.ROYAL_BOUNTY))
           .entries((displayContext, entries) -> {
-            // Use your reflection method here to add all items automatically
             ModItems.addItemsToIngredientItemGroup(entries);
+            ModBlocks.addBlocksToGroup(displayContext, entries);
           })
           .build());
 
