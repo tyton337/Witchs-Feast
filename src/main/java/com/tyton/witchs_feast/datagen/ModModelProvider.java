@@ -105,20 +105,14 @@ public class ModModelProvider extends FabricModelProvider {
     }
 
     // Potted plants
-    record PottedPlant(Block plant, Block pot) {}
-    for (var p : new PottedPlant[]{
-        new PottedPlant(ModBlocks.FAR_REALM_FERN,  ModBlocks.POTTED_FAR_REALM_FERN),
-        new PottedPlant(ModBlocks.FAIRYBLOSSOM,    ModBlocks.POTTED_FAIRYBLOSSOM),
-        new PottedPlant(ModBlocks.NETHERTHORN,     ModBlocks.POTTED_NETHERTHORN),
-        new PottedPlant(ModBlocks.SKULKBUD,        ModBlocks.POTTED_SKULKBUD),
-        new PottedPlant(ModBlocks.CLOUDTOP_HEDGE,  ModBlocks.POTTED_CLOUDTOP_HEDGE),
-        new PottedPlant(ModBlocks.RIMESTAR,        ModBlocks.POTTED_RIMESTAR),
-        new PottedPlant(ModBlocks.CRYSTAL_CLUSTER, ModBlocks.POTTED_CRYSTAL_CLUSTER),
-        new PottedPlant(ModBlocks.WITCHES_TONGUE,  ModBlocks.POTTED_WITCHES_TONGUE),
-        new PottedPlant(ModBlocks.SIRENS_LURE,     ModBlocks.POTTED_SIRENS_LURE),
-        new PottedPlant(ModBlocks.CORPSE_GRACE,    ModBlocks.POTTED_CORPSE_GRACE),
+    for (Block pot : new Block[]{
+        ModBlocks.POTTED_FAR_REALM_FERN,  ModBlocks.POTTED_FAIRYBLOSSOM,
+        ModBlocks.POTTED_NETHERTHORN,     ModBlocks.POTTED_SKULKBUD,
+        ModBlocks.POTTED_CLOUDTOP_HEDGE,  ModBlocks.POTTED_RIMESTAR,
+        ModBlocks.POTTED_CRYSTAL_CLUSTER, ModBlocks.POTTED_WITCHES_TONGUE,
+        ModBlocks.POTTED_SIRENS_LURE,     ModBlocks.POTTED_CORPSE_GRACE,
     }) {
-      g.registerFlowerPotPlant(p.plant(), p.pot(), BlockStateModelGenerator.TintType.NOT_TINTED);
+      g.registerSimpleState(pot);
     }
   }
 
