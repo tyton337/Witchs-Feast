@@ -171,7 +171,7 @@ public class ModModelProvider extends FabricModelProvider {
         ModItems.CHOPPED_MUTTON, ModItems.CHOPPED_ONIONS, ModItems.CHOPPED_PARSNIPS, ModItems.CHOPPED_PORKCHOP,
         ModItems.CHOPPED_POTATOES, ModItems.CHOPPED_RABBIT, ModItems.CHOPPED_SALMON, ModItems.CHOPPED_TOMATOES,
         ModItems.DOUGH, ModItems.FLOUR, ModItems.GARLIC, ModItems.LETTUCE, ModItems.MASHED_POTATOES,
-        ModItems.ONION, ModItems.PARSNIP, ModItems.HOT_PEPPER, ModItems.HOT_PEPPER_SLICED,
+        ModItems.ONION, ModItems.HOT_PEPPER, ModItems.HOT_PEPPER_SLICED,
         ModItems.PUMPKIN_SEEDS_ROASTED, ModItems.STRAWBERRIES, ModItems.STRAWBERRIES_SLICED,
         ModItems.SUNFLOWER_KERNELS, ModItems.SUNFLOWER_KERNELS_ROASTED, ModItems.SUNFLOWER_SEEDS,
         ModItems.SQUID_TENTACLE, ModItems.TOMATO, ModItems.TOMATO_PASTE, ModItems.WHIPPED_CREAM

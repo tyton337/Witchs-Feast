@@ -14,7 +14,7 @@ public class ParsnipCropBlock extends CropBlock {
 
   @Override
   public int getMaxAge() {
-    return 3;
+    return 7;
   }
 
   @Override

@@ -109,7 +109,7 @@ public class ModItems {
   public static final Item ONION_SEEDS = registerItem("onion_seeds",
       new AliasedBlockItem(ModBlocks.ONION_CROP, new FabricItemSettings()));
   public static final Item PARSNIP = registerItem("parsnip",
-      new Item(new FabricItemSettings().food(ModFoodComponents.Parsnip)));
+      new AliasedBlockItem(ModBlocks.PARSNIP_CROP, new FabricItemSettings().food(ModFoodComponents.Parsnip)));
   public static final Item PUMPKIN_SEEDS_ROASTED = registerItem("pumpkin_seeds_roasted",
       new Item(new FabricItemSettings().food(ModFoodComponents.PumpkinSeedsRoasted)));
   public static final Item STRAWBERRIES = registerItem("strawberries",

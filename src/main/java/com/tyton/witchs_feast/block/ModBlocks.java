@@ -35,7 +35,7 @@ public class ModBlocks {
       new OnionCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
   public static final Block PARSNIP_CROP = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "parsnip_crop"),
-      new ParsnipCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
+      new ParsnipCropBlock(FabricBlockSettings.copyOf(Blocks.CARROTS)));
   public static final Block STRAWBERRY_CROP = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "strawberry_crop"),
       new StrawberryCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
