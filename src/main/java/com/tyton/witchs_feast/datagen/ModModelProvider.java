@@ -112,7 +112,9 @@ public class ModModelProvider extends FabricModelProvider {
         ModBlocks.POTTED_CRYSTAL_CLUSTER, ModBlocks.POTTED_WITCHES_TONGUE,
         ModBlocks.POTTED_SIRENS_LURE,     ModBlocks.POTTED_CORPSE_GRACE,
     }) {
-      g.registerSimpleState(pot);
+      g.blockStateCollector.accept(
+          BlockStateModelGenerator.createSingletonBlockState(pot, ModelIds.getBlockModelId(pot))
+      );
     }
   }
 
