@@ -1,33 +1,31 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "B": {
+  "type": "witchs_feast:cooking_food_in_range",
+  "cookingtime": 200,
+  "ingredients": [
+    {
       "item": "witchs_feast:chopped_beef"
     },
-    "D": {
-      "item": "witchs_feast:dough"
-    },
-    "G": {
+    {
       "item": "witchs_feast:chopped_garlic"
     },
-    "O": {
+    {
       "item": "witchs_feast:chopped_onions"
     },
-    "P": {
+    {
+      "item": "witchs_feast:dough"
+    },
+    {
+      "item": "witchs_feast:dough"
+    },
+    {
+      "item": "witchs_feast:dough"
+    },
+    {
       "item": "witchs_feast:hot_pepper_sliced"
     },
-    "T": {
+    {
       "item": "witchs_feast:tomato_paste"
     }
-  },
-  "pattern": [
-    "DDD",
-    "GB ",
-    "POT"
   ],
-  "result": {
-    "item": "witchs_feast:hot_dragon_pie"
-  },
-  "show_notification": true
+  "result": "witchs_feast:hot_dragon_pie"
 }

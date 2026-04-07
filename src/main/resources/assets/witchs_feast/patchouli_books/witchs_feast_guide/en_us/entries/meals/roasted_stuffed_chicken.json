@@ -1,0 +1,15 @@
+{
+  "name": "Roasted Stuffed Chicken",
+  "icon": "witchs_feast:roasted_stuffed_chicken",
+  "category": "witchs_feast:meals_category",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A whole, tender chicken filled with a savory stuffing, atop a colorful mixture of chopped vegetables"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "witchs_feast:cooking_food_in_range/roasted_stuffed_chicken"
+    }
+  ]
+}

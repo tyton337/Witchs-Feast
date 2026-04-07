@@ -41,7 +41,7 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
 
   protected final PropertyDelegate propertyDelegate;
   private int progress = 0;
-  private int max_progress = 72;
+  private int maxProgress = 72;
 
   public CuttingBoardBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
     super(type, pos, state);
@@ -50,7 +50,7 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
       public int get(int index) {
         return switch (index) {
           case 0 -> CuttingBoardBlockEntity.this.progress;
-          case 1 -> CuttingBoardBlockEntity.this.max_progress;
+          case 1 -> CuttingBoardBlockEntity.this.maxProgress;
           default -> 0;
         };
       }
@@ -59,7 +59,7 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
       public void set(int index, int value) {
         switch (index) {
           case 0 -> CuttingBoardBlockEntity.this.progress = value;
-          case 1 -> CuttingBoardBlockEntity.this.max_progress = value;
+          case 1 -> CuttingBoardBlockEntity.this.maxProgress = value;
         }
       }
 
@@ -207,7 +207,7 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
   }
 
   private boolean hasCraftingFinished() {
-    return progress >= max_progress;
+    return progress >= maxProgress;
   }
 
   private void increaseCraftProgress() {
@@ -216,77 +216,18 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
 
   private boolean hasRecipe() {
     ItemStack input = getStack(INPUT_SLOT);
-    ItemStack tool = getStack(FUEL_SLOT);
-    ItemStack result;
-    boolean hasInput;
-    if (input.isOf(Items.APPLE)) {
-      result = new ItemStack(ModItems.CHOPPED_APPLES);
-      hasInput = true;
-    } else if (input.isOf(Items.BEEF)) {
-      result = new ItemStack(ModItems.CHOPPED_BEEF);
-      hasInput = true;
-    } else if (input.isOf(Items.BEETROOT)) {
-      result = new ItemStack(ModItems.CHOPPED_BEETROOT);
-      hasInput = true;
-    } else if (input.isOf(Items.BREAD)) {
-      result = new ItemStack(ModItems.CHOPPED_BREAD);
-      hasInput = true;
-    } else if (input.isOf(Items.CARROT)) {
-      result = new ItemStack(ModItems.CHOPPED_CARROTS);
-      hasInput = true;
-    } else if (input.isOf(ModItems.CELERY)) {
-      result = new ItemStack(ModItems.CHOPPED_CELERY);
-      hasInput = true;
-    } else if (input.isOf(Items.CHICKEN)) {
-      result = new ItemStack(ModItems.CHOPPED_CHICKEN);
-      hasInput = true;
-    } else if (input.isOf(Items.COD)) {
-      result = new ItemStack(ModItems.CHOPPED_COD);
-      hasInput = true;
-    } else if (input.isOf(ModItems.GARLIC)) {
-      result = new ItemStack(ModItems.CHOPPED_GARLIC);
-      hasInput = true;
-    } else if (input.isOf(ModItems.HOT_PEPPER)) {
-      result = new ItemStack(ModItems.HOT_PEPPER_SLICED);
-      hasInput = true;
-    } else if (input.isOf(ModItems.LETTUCE)) {
-      result = new ItemStack(ModItems.CHOPPED_LETTUCE);
-      hasInput = true;
-    } else if (input.isOf(Items.MUTTON)) {
-      result = new ItemStack(ModItems.CHOPPED_MUTTON);
-      hasInput = true;
-    } else if (input.isOf(ModItems.ONION)) {
-      result = new ItemStack(ModItems.CHOPPED_ONIONS);
-      hasInput = true;
-    } else if (input.isOf(ModItems.PARSNIP)) {
-      result = new ItemStack(ModItems.CHOPPED_PARSNIPS);
-      hasInput = true;
-    } else if (input.isOf(Items.PORKCHOP)) {
-      result = new ItemStack(ModItems.CHOPPED_PORKCHOP);
-      hasInput = true;
-    } else if (input.isOf(Items.POTATO)) {
-      result = new ItemStack(ModItems.CHOPPED_POTATOES);
-      hasInput = true;
-    } else if (input.isOf(Items.RABBIT)) {
-      result = new ItemStack(ModItems.CHOPPED_RABBIT);
-      hasInput = true;
-    } else if (input.isOf(Items.SALMON)) {
-      result = new ItemStack(ModItems.CHOPPED_SALMON);
-      hasInput = true;
-    } else if (input.isOf(ModItems.STRAWBERRIES)) {
-      result = new ItemStack(ModItems.STRAWBERRIES_SLICED);
-      hasInput = true;
-    } else if (input.isOf(ModItems.TOMATO)) {
-      result = new ItemStack(ModItems.CHOPPED_TOMATOES);
-      hasInput = true;
-    } else {
-      result = ItemStack.EMPTY;
-      hasInput = false;
-    }
-    boolean hasKnife = tool.getItem() instanceof KnifeItem;
-    boolean canFit = canInsertAmountIntoOutputSlot(result) && canInsertItemIntoOutputSlot(result.getItem());
+    Item resultItem = getResultItem(input); // Use the helper you already wrote!
 
-    return hasInput && hasKnife && canFit;
+    if (resultItem == Items.AIR) return false;
+
+    ItemStack resultStack = new ItemStack(resultItem);
+    boolean hasKnife = getStack(FUEL_SLOT).getItem() instanceof KnifeItem;
+
+    // Check if the item matches what's in the output and if there's room
+    boolean canFit = canInsertItemIntoOutputSlot(resultItem) &&
+        canInsertAmountIntoOutputSlot(resultStack);
+
+    return hasKnife && canFit;
   }
 
   private boolean canInsertItemIntoOutputSlot(Item item) {

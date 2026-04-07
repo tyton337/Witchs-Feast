@@ -1,20 +1,19 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "M": {
+  "type": "witchs_feast:mixing_food",
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
       "item": "minecraft:milk_bucket"
     },
-    "S": {
-      "item": "minecraft:sugar"
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "minecraft:milk_bucket"
     }
-  },
-  "pattern": [
-    " S ",
-    "MMM"
   ],
-  "result": {
-    "item": "witchs_feast:whipped_cream"
-  },
-  "show_notification": true
+  "result": "witchs_feast:whipped_cream"
 }

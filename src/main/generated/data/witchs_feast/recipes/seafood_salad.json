@@ -1,39 +1,31 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "B": {
+  "type": "witchs_feast:boiling_food",
+  "cookingtime": 200,
+  "ingredients": [
+    {
       "item": "minecraft:bowl"
     },
-    "C": {
-      "item": "witchs_feast:chopped_cod"
-    },
-    "G": {
-      "item": "witchs_feast:chopped_garlic"
-    },
-    "K": {
+    {
       "item": "minecraft:ink_sac"
     },
-    "O": {
-      "item": "witchs_feast:chopped_onions"
-    },
-    "Q": {
-      "item": "witchs_feast:squid_tentacle"
-    },
-    "S": {
+    {
       "item": "witchs_feast:chopped_salmon"
     },
-    "T": {
+    {
+      "item": "witchs_feast:chopped_cod"
+    },
+    {
+      "item": "witchs_feast:squid_tentacle"
+    },
+    {
       "item": "witchs_feast:chopped_tomatoes"
+    },
+    {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    {
+      "item": "witchs_feast:chopped_onions"
     }
-  },
-  "pattern": [
-    "CSQ",
-    "GOT",
-    "KB "
   ],
-  "result": {
-    "item": "witchs_feast:seafood_salad"
-  },
-  "show_notification": true
+  "result": "witchs_feast:seafood_salad"
 }

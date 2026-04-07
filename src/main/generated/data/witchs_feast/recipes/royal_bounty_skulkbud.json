@@ -1,0 +1,25 @@
+{
+  "type": "witchs_feast:boiling_food",
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "witchs_feast:skulkbud"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:cooked_beef"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "minecraft:golden_carrot"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    }
+  ],
+  "result": "witchs_feast:royal_bounty_skulkbud"
+}

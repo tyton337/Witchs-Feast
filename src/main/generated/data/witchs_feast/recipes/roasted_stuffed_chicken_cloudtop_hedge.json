@@ -1,0 +1,31 @@
+{
+  "type": "witchs_feast:cooking_food_in_range",
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "witchs_feast:cloudtop_hedge"
+    },
+    {
+      "item": "minecraft:cooked_chicken"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "witchs_feast:chopped_bread"
+    },
+    {
+      "item": "witchs_feast:chopped_carrots"
+    },
+    {
+      "item": "witchs_feast:chopped_celery"
+    },
+    {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    {
+      "item": "witchs_feast:chopped_onions"
+    }
+  ],
+  "result": "witchs_feast:roasted_stuffed_chicken_cloudtop_hedge"
+}

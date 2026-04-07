@@ -1,0 +1,10 @@
+{
+  "type": "witchs_feast:chopping_food",
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "minecraft:rabbit"
+    }
+  ],
+  "result": "witchs_feast:chopped_rabbit"
+}

@@ -1,0 +1,34 @@
+{
+  "type": "witchs_feast:boiling_food",
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "witchs_feast:rimestar"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:ink_sac"
+    },
+    {
+      "item": "witchs_feast:chopped_salmon"
+    },
+    {
+      "item": "witchs_feast:chopped_cod"
+    },
+    {
+      "item": "witchs_feast:squid_tentacle"
+    },
+    {
+      "item": "witchs_feast:chopped_tomatoes"
+    },
+    {
+      "item": "witchs_feast:chopped_garlic"
+    },
+    {
+      "item": "witchs_feast:chopped_onions"
+    }
+  ],
+  "result": "witchs_feast:seafood_salad_rimestar"
+}

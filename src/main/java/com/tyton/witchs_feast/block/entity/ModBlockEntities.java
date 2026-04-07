@@ -132,12 +132,46 @@ public class ModBlockEntities {
   public static final BlockEntityType<CookingRangeBlockEntity> COOKING_RANGE_BLOCK_ENTITY =
       Registry.register(Registries.BLOCK_ENTITY_TYPE,
           new Identifier(WitchsFeast.MOD_ID, "cooking_range_be"),
-          FabricBlockEntityTypeBuilder.create(
-              CookingRangeBlockEntity::new, // Use lambda
-              ModBlocks.COOKING_RANGE_BLOCK).build()
+          FabricBlockEntityTypeBuilder.create(CookingRangeBlockEntity::new,
+              ModBlocks.BLACK_BRICK_COOKING_RANGE,
+              ModBlocks.RED_BRICK_COOKING_RANGE,
+              ModBlocks.SAND_BRICK_COOKING_RANGE,
+              ModBlocks.STONE_BRICK_COOKING_RANGE,
+              ModBlocks.WHITE_BRICK_COOKING_RANGE).build()
+      );
+
+  public static final BlockEntityType<CookingPotBlockEntity> COOKING_POT_BLOCK_ENTITY =
+      Registry.register(Registries.BLOCK_ENTITY_TYPE,
+          new Identifier(WitchsFeast.MOD_ID, "cooking_pot_be"),
+          FabricBlockEntityTypeBuilder.create(CookingPotBlockEntity::new, ModBlocks.COOKING_POT).build()
+      );
+
+
+
+  public static final BlockEntityType<MixingBowlBlockEntity> MIXING_BOWL_BLOCK_ENTITY =
+      Registry.register(Registries.BLOCK_ENTITY_TYPE,
+          new Identifier(WitchsFeast.MOD_ID, "mixing_bowl_be"),
+          FabricBlockEntityTypeBuilder.create(MixingBowlBlockEntity::new,
+              ModBlocks.BLACK_MIXING_BOWL,
+              ModBlocks.BLUE_MIXING_BOWL,
+              ModBlocks.BROWN_MIXING_BOWL,
+              ModBlocks.CLAY_MIXING_BOWL,
+              ModBlocks.CYAN_MIXING_BOWL,
+              ModBlocks.GRAY_MIXING_BOWL,
+              ModBlocks.GREEN_MIXING_BOWL,
+              ModBlocks.LIGHT_BLUE_MIXING_BOWL,
+              ModBlocks.LIGHT_GRAY_MIXING_BOWL,
+              ModBlocks.LIME_MIXING_BOWL,
+              ModBlocks.MAGENTA_MIXING_BOWL,
+              ModBlocks.ORANGE_MIXING_BOWL,
+              ModBlocks.PINK_MIXING_BOWL,
+              ModBlocks.PURPLE_MIXING_BOWL,
+              ModBlocks.RED_MIXING_BOWL,
+              ModBlocks.WHITE_MIXING_BOWL,
+              ModBlocks.YELLOW_MIXING_BOWL).build()
       );
 
   public static void registerBlockEntities() {
-    WitchsFeast.LOGGER.info("Registering block entities for " + WitchsFeast.MOD_ID);
+    WitchsFeast.LOGGER.info("Registering block entities for {}", WitchsFeast.MOD_ID);
   }
 }

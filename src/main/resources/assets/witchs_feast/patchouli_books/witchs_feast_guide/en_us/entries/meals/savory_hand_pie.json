@@ -1,0 +1,15 @@
+{
+  "name": "Savory Hand Pie",
+  "icon": "witchs_feast:savory_hand_pie",
+  "category": "witchs_feast:meals_category",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A portable pastry filled with meat, carots, onions, potatoes, and garlic"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "witchs_feast:cooking_food_in_range/savory_hand_pie"
+    }
+  ]
+}

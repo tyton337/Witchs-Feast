@@ -1,53 +1,28 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "C": {
-      "item": "witchs_feast:chopped_carrots"
-    },
-    "D": {
+  "type": "witchs_feast:cooking_food_in_range",
+  "cookingtime": 200,
+  "ingredients": [
+    {
       "item": "witchs_feast:dough"
     },
-    "G": {
+    {
+      "item": "witchs_feast:dough"
+    },
+    {
+      "item": "witchs_feast:dough"
+    },
+    {
+      "item": "witchs_feast:chopped_carrots"
+    },
+    {
       "item": "witchs_feast:chopped_garlic"
     },
-    "M": [
-      {
-        "item": "witchs_feast:chopped_beef"
-      },
-      {
-        "item": "witchs_feast:chopped_chicken"
-      },
-      {
-        "item": "witchs_feast:chopped_cod"
-      },
-      {
-        "item": "witchs_feast:chopped_mutton"
-      },
-      {
-        "item": "witchs_feast:chopped_porkchop"
-      },
-      {
-        "item": "witchs_feast:chopped_rabbit"
-      },
-      {
-        "item": "witchs_feast:chopped_salmon"
-      }
-    ],
-    "O": {
+    {
       "item": "witchs_feast:chopped_onions"
     },
-    "P": {
+    {
       "item": "witchs_feast:chopped_potatoes"
     }
-  },
-  "pattern": [
-    "DDD",
-    "GM ",
-    "COP"
   ],
-  "result": {
-    "item": "witchs_feast:savory_hand_pie"
-  },
-  "show_notification": true
+  "result": "witchs_feast:savory_hand_pie"
 }

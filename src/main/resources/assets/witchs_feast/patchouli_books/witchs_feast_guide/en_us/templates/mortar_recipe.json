@@ -1,0 +1,25 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": 64,
+      "y": 0,
+      "centered": true
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#result_item",
+      "x": 56,
+      "y": 25,
+      "scale": 1.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 65,
+      "width": 128
+    }
+  ]
+}

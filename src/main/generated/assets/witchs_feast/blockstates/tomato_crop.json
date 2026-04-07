@@ -23,6 +23,9 @@
     },
     "age=7": {
       "model": "witchs_feast:block/tomato_crop_stage7"
+    },
+    "age=8": {
+      "model": "witchs_feast:block/tomato_crop_stage8"
     }
   }
 }

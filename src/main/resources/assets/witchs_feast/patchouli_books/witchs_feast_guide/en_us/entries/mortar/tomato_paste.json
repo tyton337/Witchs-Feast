@@ -1,0 +1,13 @@
+{
+  "name": "Tomato Paste",
+  "category": "witchs_feast:mortar_category",
+  "icon": "witchs_feast:tomato_paste",
+  "pages": [
+    {
+      "type": "witchs_feast:mortar_recipe",
+      "result_item": "witchs_feast:tomato_paste",
+      "title": "Tomato Paste",
+      "text": "Crush tomatoes into tomato paste with a Mortar and Pestle."
+    }
+  ]
+}

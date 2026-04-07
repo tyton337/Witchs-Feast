@@ -1,36 +1,28 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "A": {
-      "item": "witchs_feast:chopped_apples"
-    },
-    "B": {
-      "item": "witchs_feast:chopped_beetroot"
-    },
-    "C": {
+  "type": "witchs_feast:cooking_food_in_range",
+  "cookingtime": 200,
+  "ingredients": [
+    {
       "item": "witchs_feast:apple_cider"
     },
-    "G": {
+    {
+      "item": "witchs_feast:chopped_apples"
+    },
+    {
+      "item": "witchs_feast:chopped_beetroot"
+    },
+    {
       "item": "witchs_feast:chopped_garlic"
     },
-    "M": {
-      "item": "witchs_feast:mashed_potatoes"
-    },
-    "O": {
+    {
       "item": "witchs_feast:chopped_onions"
     },
-    "P": {
+    {
       "item": "minecraft:cooked_porkchop"
+    },
+    {
+      "item": "witchs_feast:mashed_potatoes"
     }
-  },
-  "pattern": [
-    "AC ",
-    "GPG",
-    "MOB"
   ],
-  "result": {
-    "item": "witchs_feast:apple_cider_pork_roast"
-  },
-  "show_notification": true
+  "result": "witchs_feast:apple_cider_pork_roast"
 }

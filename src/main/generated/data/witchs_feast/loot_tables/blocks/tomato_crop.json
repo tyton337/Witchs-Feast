@@ -18,7 +18,7 @@
           "block": "witchs_feast:tomato_crop",
           "condition": "minecraft:block_state_property",
           "properties": {
-            "age": "7"
+            "age": "8"
           }
         }
       ],

@@ -2,7 +2,9 @@ package com.tyton.witchs_feast.item;
 
 import com.tyton.witchs_feast.WitchsFeast;
 import com.tyton.witchs_feast.block.ModBlocks;
+import com.tyton.witchs_feast.item.custom.HerbMealItem;
 import com.tyton.witchs_feast.item.custom.KnifeItem;
+import com.tyton.witchs_feast.util.HerbUtil;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.*;
@@ -11,9 +13,18 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
 import java.lang.reflect.Field;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
 
 public class ModItems {
+  private static boolean initialized = false;
+  public static final Map<String, HerbMealItem> HERB_MEAL_VARIANTS = new LinkedHashMap<>();
+  public static final List<String> mealNames = List.of("Apple Cider Pork Roast", "Fairy Salad",
+      "Hearty Lamb Stew", "Hot Dragon Pie", "Rabbit Pot Pie", "Roasted Stuffed Chicken",
+      "Royal Bounty", "Savory Hand Pie", "Seafood Salad", "Sweet Berry Cream Pie");
+  public static final Item TAB_ICON = registerItem("tab_icon", new Item(new FabricItemSettings()));
   public static final Item APPLE_CIDER_PORK_ROAST = registerItem("apple_cider_pork_roast",
       new Item(new FabricItemSettings().food(ModFoodComponents.AppleCiderPorkRoast)));
   public static final Item FAIRY_SALAD = registerItem("fairy_salad",
@@ -152,7 +163,8 @@ public class ModItems {
   public static final Item QUARTZ_PESTLE = registerItem("quartz_pestle", new Item(new FabricItemSettings()));
   public static final Item STONE_PESTLE = registerItem("stone_pestle", new Item(new FabricItemSettings()));
   public static final Item TUFF_PESTLE = registerItem("tuff_pestle", new Item(new FabricItemSettings()));
-
+  public static final Item WHISK = registerItem("whisk", new Item(new FabricItemSettings()));
+  public static final Item COOKING_SPOON = registerItem("cooking_spoon", new Item(new FabricItemSettings()));
 
   static void addItemsToIngredientItemGroup(ItemGroup.Entries entries) {
     Field[] fields = ModItems.class.getFields();
@@ -160,18 +172,21 @@ public class ModItems {
       try {
         Object obj = field.get(null); // Get static field value
         if (obj instanceof Item item) {
-          if (item == ModItems.ANDESITE_PESTLE || item == ModItems.BLACKSTONE_PESTLE ||
+          if (item == ModItems.TAB_ICON || item == ModItems.ANDESITE_PESTLE ||
+              item == ModItems.BASALT_PESTLE || item == ModItems.BLACKSTONE_PESTLE ||
               item == ModItems.DARK_PRISMARINE_PESTLE || item == ModItems.DEEPSLATE_PESTLE ||
               item == ModItems.DIORITE_PESTLE || item == ModItems.ENDSTONE_PESTLE ||
               item == ModItems.GRANITE_PESTLE || item == ModItems.OBSIDIAN_PESTLE ||
               item == ModItems.PRISMARINE_PESTLE || item == ModItems.QUARTZ_PESTLE ||
-              item == ModItems.STONE_PESTLE || item == ModItems.TUFF_PESTLE) continue;
+              item == ModItems.STONE_PESTLE || item == ModItems.TUFF_PESTLE ||
+              item == ModItems.WHISK || item == ModItems.COOKING_SPOON) continue;
           entries.add(item);
         }
       } catch (IllegalAccessException ignored) {
 
       }
     }
+    ModItems.HERB_MEAL_VARIANTS.values().forEach(entries::add);
   }
 
   private static Item registerItem(String name, Item item) {
@@ -179,7 +194,46 @@ public class ModItems {
   }
 
   public static void registerModItems() {
-    WitchsFeast.LOGGER.info("Registering Mod Items for " + WitchsFeast.MOD_ID);
+    if (initialized) return;
+    WitchsFeast.LOGGER.info("Registering Mod Items for {}", WitchsFeast.MOD_ID);
     ItemGroupEvents.modifyEntriesEvent(ItemGroups.FOOD_AND_DRINK).register(ModItems::addItemsToIngredientItemGroup);
+    for (String meal : mealNames) {
+      // Get the vanilla or modded base component to "copy" from
+      FoodComponent baseComponent = getBaseComponent(meal);
+
+      for (String herb : HerbUtil.HERBS) {
+        String idName = meal + "_" + herb;
+        idName = idName.toLowerCase().replaceAll(" ", "_").replace("'","");
+
+        // 2. Build the specific FoodComponent for this variation
+        if (baseComponent != null) {
+          FoodComponent finalComponent = HerbUtil.appendEffect(herb, meal, baseComponent);
+
+          // 3. Create the Item instance using your custom class
+          HerbMealItem item = new HerbMealItem(new FabricItemSettings().food(finalComponent), herb, meal);
+
+          // 4. Register and Put in Map
+          Registry.register(Registries.ITEM, new Identifier(WitchsFeast.MOD_ID, idName), item);
+          HERB_MEAL_VARIANTS.put(idName, item);
+        }
+      }
+    }
+    initialized = true;
+  }
+
+  private static FoodComponent getBaseComponent(String name) {
+    return switch (name) {
+      case "Apple Cider Pork Roast" -> ModFoodComponents.AppleCiderPorkRoast;
+      case "Fairy Salad" -> ModFoodComponents.FairySalad;
+      case "Hearty Lamb Stew" -> ModFoodComponents.HeartyLambStew;
+      case "Hot Dragon Pie" -> ModFoodComponents.HotDragonPie;
+      case "Rabbit Pot Pie" -> ModFoodComponents.RabbitPotPie;
+      case "Roasted Stuffed Chicken" -> ModFoodComponents.RoastedStuffedChicken;
+      case "Royal Bounty" -> ModFoodComponents.RoyalBounty;
+      case "Savory Hand Pie" -> ModFoodComponents.SavoryHandPie;
+      case "Seafood Salad" -> ModFoodComponents.SeafoodSalad;
+      case "Sweet Berry Cream Pie" -> ModFoodComponents.SweetBerryCreamPie;
+      default -> null;
+    };
   }
 }

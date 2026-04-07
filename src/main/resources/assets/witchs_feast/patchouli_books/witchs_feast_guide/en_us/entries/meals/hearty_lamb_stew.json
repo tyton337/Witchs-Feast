@@ -1,0 +1,15 @@
+{
+  "name": "Hearty Lamb Stew",
+  "icon": "witchs_feast:hearty_lamb_stew",
+  "category": "witchs_feast:meals_category",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A hearty one pot stew of lamb shoulder, simmered in a rich broth with carrots, parsnips, potatoes, and onions"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "witchs_feast:boiling_food/hearty_lamb_stew"
+    }
+  ]
+}

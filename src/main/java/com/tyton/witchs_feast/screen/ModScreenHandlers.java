@@ -17,8 +17,14 @@ public class ModScreenHandlers {
   public static final ScreenHandlerType<MortarScreenHandler> MORTAR_SCREEN_HANDLER =
       Registry.register(Registries.SCREEN_HANDLER, new Identifier(WitchsFeast.MOD_ID, "grinding_food"),
           new ExtendedScreenHandlerType<>(MortarScreenHandler::new));
+  public static final ScreenHandlerType<CookingPotScreenHandler> COOKING_POT_SCREEN_HANDLER =
+      Registry.register(Registries.SCREEN_HANDLER, new Identifier(WitchsFeast.MOD_ID, "boiling_food"),
+          new ExtendedScreenHandlerType<>(CookingPotScreenHandler::new));
+  public static final ScreenHandlerType<MixingBowlScreenHandler> MIXING_BOWL_SCREEN_HANDLER =
+      Registry.register(Registries.SCREEN_HANDLER, new Identifier(WitchsFeast.MOD_ID, "mixing_food"),
+          new ExtendedScreenHandlerType<>(MixingBowlScreenHandler::new));
 
   public static void registerScreenHandlers() {
-    WitchsFeast.LOGGER.info("Registering Screen Handlers for " + WitchsFeast.MOD_ID);
+    WitchsFeast.LOGGER.info("Registering Screen Handlers for {}", WitchsFeast.MOD_ID);
   }
 }

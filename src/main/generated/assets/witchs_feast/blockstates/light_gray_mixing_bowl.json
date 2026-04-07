@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "witchs_feast:block/light_gray_mixing_bowl",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "witchs_feast:block/light_gray_mixing_bowl"
+    },
+    "facing=south": {
+      "model": "witchs_feast:block/light_gray_mixing_bowl",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "witchs_feast:block/light_gray_mixing_bowl",
+      "y": 270
+    }
+  }
+}

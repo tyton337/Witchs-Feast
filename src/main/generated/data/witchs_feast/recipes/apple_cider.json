@@ -1,6 +1,6 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
+  "type": "witchs_feast:boiling_food",
+  "cookingtime": 200,
   "ingredients": [
     {
       "item": "minecraft:apple"
@@ -15,7 +15,5 @@
       "item": "minecraft:apple"
     }
   ],
-  "result": {
-    "item": "witchs_feast:apple_cider"
-  }
+  "result": "witchs_feast:apple_cider"
 }
