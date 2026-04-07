@@ -46,9 +46,7 @@ dependencies {
 
 processResources {
 	inputs.property "version", project.version
-
-	// ADD THIS LINE to handle the duplicate cache files
-	duplicatesStrategy = DuplicatesStrategy.INCLUDE
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 
 	filesMatching("fabric.mod.json") {
 		expand "version": inputs.properties.version
@@ -98,8 +96,7 @@ publishing {
 sourceSets {
 	main {
 		resources {
-			// This forces the IDE to look at your ACTUAL source files, not the locked build folder
-			srcDirs += [ 'src/main/resources', 'src/main/generated' ]
+			srcDir 'src/main/generated'
 		}
 	}
 }
