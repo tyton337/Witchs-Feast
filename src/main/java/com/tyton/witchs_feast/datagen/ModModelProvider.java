@@ -22,7 +22,6 @@ public class ModModelProvider extends FabricModelProvider {
     // Crops
     g.registerCrop(ModBlocks.CELERY_CROP,     CeleryCropBlock.AGE,     0,1,2,3,4,5,6,7);
     g.registerCrop(ModBlocks.HOT_PEPPER_CROP, HotPepperCropBlock.AGE,  0,1,2,3,4,5,6,7);
-    g.registerCrop(ModBlocks.LETTUCE_CROP,    LettuceCropBlock.AGE,    0,1,1,2,2,3,4,5);
     g.registerCrop(ModBlocks.ONION_CROP,      OnionCropBlock.AGE,      0,1,2,3,4,5,6,7);
     g.registerCrop(ModBlocks.PARSNIP_CROP,    ParsnipCropBlock.AGE,    0,0,1,1,2,2,3,3);
     g.registerCrop(ModBlocks.STRAWBERRY_CROP, StrawberryCropBlock.AGE, 0,1,2,3,4,5,6,7);
