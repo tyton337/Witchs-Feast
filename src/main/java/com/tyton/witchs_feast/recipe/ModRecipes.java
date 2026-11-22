@@ -63,7 +63,7 @@ public class ModRecipes {
       Registry.register(Registries.RECIPE_SERIALIZER, new Identifier(WitchsFeast.MOD_ID, "mixing_food"),
           new WitchCraftingRecipe.Serializer<>(MixingRecipe::new));
 
-  // 3. Initialization Method
+
   public static void registerRecipes() {
     WitchsFeast.LOGGER.info("Registering ModRecipes for {}", WitchsFeast.MOD_ID);
   }

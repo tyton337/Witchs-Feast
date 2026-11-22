@@ -133,7 +133,7 @@ public class CookingRecipeUtil {
   }
 
   private static boolean hasRoastedStuffedChicken(DefaultedList<ItemStack> inv) {
-    return count(inv, Items.COOKED_CHICKEN) == 1 && // Fixed: Was cooked rabbit
+    return count(inv, Items.COOKED_CHICKEN) == 1 &&
         count(inv, Items.SWEET_BERRIES) == 1 &&
         count(inv, ModItems.CHOPPED_BREAD) == 1 && count(inv, ModItems.CHOPPED_CARROTS) == 1 &&
         count(inv, ModItems.CHOPPED_CELERY) == 1 && count(inv, ModItems.CHOPPED_GARLIC) == 2 &&

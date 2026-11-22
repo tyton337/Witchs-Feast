@@ -1,0 +1,212 @@
+{
+  "name": "Meals",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Apple Cider Pork Roast",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Pork shoulder roast, braised in apple cider, warm herbs, and sweet-tart apples.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "minecraft:cooked_porkchop",
+      "i7": "witchs_feast:mashed_potatoes",
+      "text": "1. Boil cider in a $(l:cookware/cookware_guide#cooking_pot)Cooking Pot$().$(br)2. Chop apples, beetroot, garlic, onions on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)3. Cook raw porkchop.$(br)4. Mash potatoes in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)5. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Fairy Salad",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "A light and refreshing salad made with edible flowers.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Roast pumpkin seeds and sunflower kernels.$(br)2. Combine in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Hearty Lamb Stew",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "A rich lamb stew braised with root vegetables and herbs.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Chop the carrots, garlic, mutton, onions, parsnips, and potatoes on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Combine in a $(l:cookware/cookware_guide#cooking_pot)Cooking Pot$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Hot Dragon Pie",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "A savory spiced meat pie baked with sliced hot peppers and tomato paste.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Chop the beef, garlic, and onions on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Slice the hot pepper on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)3. Fold flour in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)4. Crush tomatoes into tomato paste in a $(l:cookware/cookware_guide#mortar_and_pestle)Mortar and Pestle$().$(br)5. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Rabbit Pot Pie",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Rabbit meat braised in a rich gravy with vegetables and baked in a flaky crust.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Chop the carrots, celery, garlic, and onions, on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Fold flour in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)3. Cook raw rabbit.$(br)4. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Roasted Stuffed Chicken",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "A whole chicken filled with stuffing and roasted to perfection.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Chop the bread, carrots, celery, garlic, and onions, on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Cook the chicken.$(br)3. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Royal Bounty",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "A sumptuous meal fit for a king.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Cook raw beef.$(br)2. Combine in a $(l:cookware/cookware_guide#cooking_pot)Cooking Pot$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Savory Hand Pie",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "A small, portable pie filled with a savory mixture of meat, vegetables, and spices.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Chop the carrots, garlic, onions, potatoes, and the meat of your choice on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Fold flour in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)3. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Seafood Salad",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "A light and refreshing salad made with edible flowers.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Chop cod, garlic, onions, salmon, and tomatoes on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Combine in a $(l:cookware/cookware_guide#cooking_pot)Cooking Pot$()."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Sweet Berry Cream Pie",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "A light and refreshing salad made with edible flowers.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Fold flour in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)2. Beat sugar and milk in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)3. Slice strawberries on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)4. Combine in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$()."
+    }
+  ],
+  "sortnum": 2
+}

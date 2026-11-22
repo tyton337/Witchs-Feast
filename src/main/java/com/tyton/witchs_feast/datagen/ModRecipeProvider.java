@@ -12,7 +12,6 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.data.server.recipe.RecipeJsonProvider;
 import net.minecraft.data.server.recipe.ShapelessRecipeJsonBuilder;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemConvertible;
 import net.minecraft.item.Items;
 import net.minecraft.recipe.Ingredient;
 import net.minecraft.recipe.RecipeSerializer;
@@ -103,8 +102,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
           CookingRecipeUtil.getRecipeIngredients(id), // The Base Ingredients
           "witchs_feast:cooking_food_in_range"
       );
-      offerDummyVanillaRecipe(exporter, CookingRecipeUtil.getRecipe(id), null,          // The Base Result Item
-          CookingRecipeUtil.getRecipeIngredients(id));
       for (String h: HerbUtil.HERBS) {
         String herb = h.toLowerCase().replace("'", "").replace("’", "").replace(" ", "_");
         offerCustomCookingRecipe(
@@ -114,8 +111,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
             CookingRecipeUtil.getRecipeIngredients(id),       // The Base Meal
             "witchs_feast:cooking_food_in_range"                         // The Block Type
         );
-        offerDummyVanillaRecipe(exporter, ModItems.HERB_MEAL_VARIANTS.get(id + "_" + herb), HerbUtil.getHerb(herb),          // The Base Result Item
-            CookingRecipeUtil.getRecipeIngredients(id));
       }
     });
   }
@@ -221,25 +216,5 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
     Identifier recipeId = new Identifier(WitchsFeast.MOD_ID, Registries.ITEM.getId(result).getPath());
     exporter.accept(new CustomRecipeProvider(recipeId, json));
-  }
-
-  private void offerDummyVanillaRecipe(Consumer<RecipeJsonProvider> exporter, Item result, Item herb, List<Item> ingredientsList) {
-    ShapelessRecipeJsonBuilder builder = ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, result);
-
-    if (herb != null) builder.input(herb);
-
-    for (Item i : ingredientsList) {
-      builder.input(i);
-    }
-
-    // Fix: Use the inherited helper methods from FabricRecipeProvider/RecipeProvider
-    builder.criterion(hasItem(result), conditionsFromItem(result));
-
-    // Unique ID for the ghost recipe
-    String herbPath = (herb != null) ? Registries.ITEM.getId(herb).getPath() + "_" : "";
-    Identifier dummyId = new Identifier(WitchsFeast.MOD_ID, "book/" + herbPath + Registries.ITEM.getId(result).getPath());
-
-    // Export using your ConditionalDummyProvider
-    builder.offerTo(original -> exporter.accept(new ConditionalDummyProvider(dummyId, original)));
   }
 }

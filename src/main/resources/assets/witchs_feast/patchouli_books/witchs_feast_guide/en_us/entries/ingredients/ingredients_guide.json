@@ -1,0 +1,56 @@
+{
+  "name": "Ingredients",
+  "icon": "witchs_feast:tomato_paste",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:apple_cider",
+      "title": "Apple Cider",
+      "text": "Boil 4 apples in a Cooking Pot over a fire or Cooking Range.",
+      "anchor": "apple_cider"
+    },{
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:chopped_apples,witchs_feast:chopped_beef,witchs_feast:chopped_beetroot,witchs_feast:chopped_bread,witchs_feast:chopped_carrots,witchs_feast:chopped_celery,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_garlic,witchs_feast:chopped_lettuce,witchs_feast:chopped_mutton,witchs_feast:chopped_onions,witchs_feast:chopped_parsnips,witchs_feast:chopped_porkchop,witchs_feast:chopped_potatoes,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon,witchs_feast:chopped_tomatoes,witchs_feast:hot_pepper_sliced,witchs_feast:strawberries_sliced",
+      "title": "Chopped Ingredients",
+      "text": "Chop various meats, fruits, and vegetables with a knife on a Cutting Board.",
+      "anchor": "chopped_ingredients"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:dough",
+      "title": "Dough",
+      "text": "Fold 2 flour into dough with a Mixing Bowl.",
+      "anchor": "dough"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:flour",
+      "title": "Flour",
+      "text": "Grind wheat into flour with a Mortar and Pestle.",
+      "anchor": "flour"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:mashed_potatoes",
+      "title": "Mashed Potatoes",
+      "text": "Press 4 chopped potatoes into mashed potatoes with a Mortar and Pestle.",
+      "anchor": "mashed_potatoes"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:tomato_paste",
+      "title": "Tomato Paste",
+      "text": "Crush tomatoes into tomato paste with a Mortar and Pestle.",
+      "anchor": "tomato_paste"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:whipped_cream",
+      "title": "Whipped Cream",
+      "text": "Whisk 3 milk and 1 sugar into whipped cream with a Mixing Bowl.",
+      "anchor": "whipped_cream"
+    }
+  ],
+  "sortnum": 1
+}

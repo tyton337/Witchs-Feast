@@ -1,0 +1,55 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": 0,
+      "y": 0,
+      "centered": false
+    },
+    {
+      "type": "patchouli:separator",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "items": "#item",
+      "x": 50,
+      "y": 15
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 36,
+      "max_width": 116
+    },
+    {
+      "type": "patchouli:image",
+      "image": "witchs_feast:textures/gui/book/cooking_range_recipe.png",
+      "u": 0,
+      "v": 0,
+      "width": 116,
+      "height": 70,
+      "texture_width": 128,
+      "texture_height": 128,
+      "x": 0,
+      "y": 86
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.tyton.witchs_feast.util.CraftingRecipeComponent",
+      "outputs": "#item",
+      "x": 5,
+      "y": 89
+    },
+    {
+      "type": "patchouli:item",
+      "item": "minecraft:crafting_table",
+      "x": 89,
+      "y": 128
+    }
+  ]
+}
