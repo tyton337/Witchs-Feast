@@ -3,14 +3,14 @@ package com.tyton.witchs_feast.block.entity;
 import com.tyton.witchs_feast.block.custom.CookingRangeBlock;
 import com.tyton.witchs_feast.screen.CookingRangeScreenHandler;
 import com.tyton.witchs_feast.util.CookingRecipeUtil;
-import net.fabricmc.fabric.api.registry.FuelRegistry;
+import com.tyton.witchs_feast.util.RangeIngredients;
 import net.fabricmc.fabric.api.screenhandler.v1.ExtendedScreenHandlerFactory;
 import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.AbstractFurnaceBlockEntity;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.inventory.Inventories;
+import net.minecraft.inventory.Inventory;
 import net.minecraft.inventory.SimpleInventory;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
@@ -30,22 +30,25 @@ import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.Map;
-
 public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScreenHandlerFactory, ImplementedInventory {
-  private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(11, ItemStack.EMPTY);
 
+  private static final boolean BURN_ONLY_WHEN_NEEDED = false;
   private static final int[] INPUT_SLOTS = {0, 1, 2, 3, 4, 5, 6, 7, 8};
   private static final int FUEL_SLOT = 9;
   private static final int OUTPUT_SLOT = 10;
-  private static final Map<Item, Integer> FUEL_TIME_MAP = AbstractFurnaceBlockEntity.createFuelTimeMap();
+
+  private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(11, ItemStack.EMPTY);
 
   protected final PropertyDelegate propertyDelegate;
+
   private int progress = 0;
   private int maxProgress = 72;
   private int burnTime = 0;
   private int maxBurnTime = 0;
+  private long heatRequestedTick = -1000;
   private ItemStack cachedRecipe = ItemStack.EMPTY;
+  private int requiredCount = 0;
+  private boolean recipeDirty = true;
 
   public CookingRangeBlockEntity(BlockPos pos, BlockState state) {
     super(ModBlockEntities.COOKING_RANGE_BLOCK_ENTITY, pos, state);
@@ -94,9 +97,23 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
       stack.setCount(stack.getMaxCount());
     }
     if (slot >= 0 && slot <= 8 && !sameItem) {
-      this.cachedRecipe = this.getRecipeFromManager();
+      this.recipeDirty = true;
       this.markDirty();
     }
+  }
+
+  @Override
+  public ItemStack removeStack(int slot, int count) {
+    ItemStack removed = ImplementedInventory.super.removeStack(slot, count);
+    if (slot <= 8 && !removed.isEmpty()) this.recipeDirty = true;
+    return removed;
+  }
+
+  @Override
+  public ItemStack removeStack(int slot) {
+    ItemStack removed = ImplementedInventory.super.removeStack(slot);
+    if (slot <= 8 && !removed.isEmpty()) this.recipeDirty = true;
+    return removed;
   }
 
   @Override
@@ -116,7 +133,7 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
     this.progress = nbt.getInt("cooking_range.progress");
     this.burnTime = nbt.getInt("cooking_range.burnTime");
     this.maxBurnTime = nbt.getInt("cooking_range.maxBurnTime");
-    this.cachedRecipe = this.getRecipeFromManager();
+    this.recipeDirty = true;
   }
 
   @Override
@@ -143,72 +160,82 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
     return new CookingRangeScreenHandler(syncId, playerInventory, this, this.propertyDelegate);
   }
 
+  public boolean requestHeat() {
+    if (world == null || world.isClient()) return false;
+    heatRequestedTick = world.getTime();
+    return burnTime > 0 || igniteFromFuel();
+  }
+
+  private boolean igniteFromFuel() {
+    ItemStack fuelStack = getStack(FUEL_SLOT);
+    int fuelTime = RangeIngredients.fuelTime(fuelStack);
+    if (fuelTime <= 0) return false;
+
+    this.maxBurnTime = fuelTime;
+    this.burnTime = fuelTime;
+    Item fuelItem = fuelStack.getItem();
+    fuelStack.decrement(1);
+    if (fuelStack.isEmpty()) {
+      Item remainder = fuelItem.getRecipeRemainder();
+      setStack(FUEL_SLOT, remainder == null ? ItemStack.EMPTY : new ItemStack(remainder));
+    }
+    markDirty();
+    return true;
+  }
+
   public void tick(World world, BlockPos pos, BlockState state) {
     if (world.isClient()) return;
-    if (!(world.getBlockState(pos).getBlock() instanceof CookingRangeBlock)) return;
+    if (recipeDirty) refreshRecipe();
 
-    boolean dirty = false;
-    boolean isBurning = this.burnTime > 0;
+    boolean potWantsHeat = world.getTime() - heatRequestedTick <= 1;
+    boolean lit = state.get(CookingRangeBlock.LIT);
+    boolean coasting = !BURN_ONLY_WHEN_NEEDED && burnTime > 0;
 
-    if (isBurning) {
-      this.burnTime--;
-      dirty = true;
-    }
+    if (!potWantsHeat && !coasting && progress == 0 && cachedRecipe.isEmpty() && !lit) return;
+
+    boolean important = false;
 
     ItemStack recipeStack = this.cachedRecipe;
     boolean hasValidRecipe = !recipeStack.isEmpty() && hasRecipe() && canOutput(recipeStack);
+    boolean needsHeat = hasValidRecipe || potWantsHeat;
+
+    boolean isBurning = false;
+    if (needsHeat || coasting) {
+      if (burnTime <= 0 && needsHeat && igniteFromFuel()) important = true;
+      if (burnTime > 0) {
+        burnTime--;
+        isBurning = true;
+      }
+    }
 
     if (hasValidRecipe) {
-      if (!isBurning) {
-        ItemStack fuelStack = getStack(FUEL_SLOT);
-        int fuelTime = getFuelTime(fuelStack);
-        if (fuelTime > 0) {
-          this.maxBurnTime = fuelTime;
-          this.burnTime = fuelTime;
-          Item fuelItem = fuelStack.getItem();
-          fuelStack.decrement(1);
-          if (fuelStack.isEmpty()) {
-            Item remainder = fuelItem.getRecipeRemainder();
-            setStack(FUEL_SLOT, remainder == null ? ItemStack.EMPTY : new ItemStack(remainder));
-          }
-          isBurning = true;
-          dirty = true;
-        }
-      }
-
       if (isBurning) {
         this.progress++;
         if (this.progress >= maxProgress) {
           craftItem(recipeStack);
           this.progress = 0;
+          important = true;
         }
-        dirty = true;
       }
     } else if (this.progress > 0) {
       this.progress = 0;
-      dirty = true;
+      important = true;
     }
 
-    if (dirty) {
+    if (lit != isBurning) {
+      world.setBlockState(pos, state.with(CookingRangeBlock.LIT, isBurning), 3);
+      important = true;
+    }
+
+    if (important || ((isBurning || progress > 0) && world.getTime() % 20 == 0)) {
       markDirty();
-      BlockState currentState = world.getBlockState(pos);
-      if (currentState.getBlock() instanceof CookingRangeBlock
-          && currentState.get(CookingRangeBlock.LIT) != isBurning) {
-        BlockState newState = currentState.with(CookingRangeBlock.LIT, isBurning);
-        world.setBlockState(pos, newState, 3);
-        world.updateListeners(pos, currentState, newState, 3);
-      }
     }
   }
 
   private void craftItem(ItemStack result) {
-    int occupied = getOccupiedInputSlots();
     for (int i : INPUT_SLOTS) {
       ItemStack stack = getStack(i);
-      if (!stack.isEmpty()) {
-        stack.decrement(1);
-        if (occupied == 1) break;
-      }
+      if (!stack.isEmpty()) stack.decrement(1);
     }
 
     ItemStack currentOutput = getStack(OUTPUT_SLOT);
@@ -218,7 +245,13 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
       currentOutput.increment(result.getCount());
     }
 
+    refreshRecipe();
+  }
+
+  private void refreshRecipe() {
     this.cachedRecipe = getRecipeFromManager();
+    this.requiredCount = cachedRecipe.isEmpty() ? 0 : CookingRecipeUtil.getRequiredCount(cachedRecipe);
+    this.recipeDirty = false;
   }
 
   private boolean hasRecipe() {
@@ -226,7 +259,7 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
     if (result.isEmpty()) return false;
     int occupied = getOccupiedInputSlots();
     if (occupied == 1 && result.getItem().isFood()) return true;
-    return occupied == CookingRecipeUtil.getRequiredCount(result);
+    return occupied == requiredCount;
   }
 
   private boolean canOutput(ItemStack result) {
@@ -267,35 +300,29 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
     return count;
   }
 
-  private int getFuelTime(ItemStack stack) {
-    if (stack.isEmpty()) return 0;
-    return FUEL_TIME_MAP.getOrDefault(stack.getItem(), 0);
+  private static final int[] ALL_SLOTS = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+
+  // ImplementedInventory's version allocates a new array on every call, and hoppers call it constantly
+  @Override
+  public int[] getAvailableSlots(Direction side) {
+    return ALL_SLOTS;
+  }
+
+  // Closes the screen when the player walks away or the block is removed
+  @Override
+  public boolean canPlayerUse(PlayerEntity player) {
+    return Inventory.canPlayerUse(this, player);
   }
 
   @Override
   public boolean canInsert(int slot, ItemStack stack, @Nullable Direction side) {
-    if (slot <= 8) return true;
-    return slot == FUEL_SLOT && AbstractFurnaceBlockEntity.canUseAsFuel(stack);
+    if (slot <= 8) return RangeIngredients.accepts(stack);
+    return slot == FUEL_SLOT && RangeIngredients.fuelTime(stack) > 0;
   }
 
   @Override
   public boolean canExtract(int slot, ItemStack stack, Direction side) {
     return slot == OUTPUT_SLOT;
-  }
-
-  public boolean tryConsumeFuel() {
-    ItemStack fuelStack = getStack(FUEL_SLOT);
-    if (!fuelStack.isEmpty()) {
-      Integer fuelTime = FuelRegistry.INSTANCE.get(fuelStack.getItem());
-      if (fuelTime != null && fuelTime > 0) {
-        this.maxBurnTime = fuelTime;
-        this.burnTime = fuelTime;
-        fuelStack.decrement(1);
-        markDirty();
-        return true;
-      }
-    }
-    return false;
   }
 
   public int getBurnTime() {

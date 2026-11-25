@@ -28,7 +28,7 @@ public abstract class WitchCraftingRecipe implements Recipe<SimpleInventory> {
 
   @Override
   public boolean isIgnoredInRecipeBook() {
-    return true; // Prevents the game from trying to sort it into vanilla tabs
+    return true;
   }
 
   public int getCookingTime() {
@@ -38,7 +38,6 @@ public abstract class WitchCraftingRecipe implements Recipe<SimpleInventory> {
   @Override
   public boolean matches(SimpleInventory inventory, World world) {
     if (world.isClient()) return false;
-    // Basic shapeless logic: checks if all ingredients exist in the inventory
     RecipeMatcher matcher = new RecipeMatcher();
     int inputs = 0;
     for (int i = 0; i < inventory.size(); ++i) {
@@ -76,7 +75,6 @@ public abstract class WitchCraftingRecipe implements Recipe<SimpleInventory> {
     return recipeItems;
   }
 
-  // We leave these abstract so the Subclasses must define them
   @Override
   public abstract RecipeSerializer<?> getSerializer();
   @Override
@@ -126,7 +124,7 @@ public abstract class WitchCraftingRecipe implements Recipe<SimpleInventory> {
         inputs.set(i, Ingredient.fromPacket(buf));
       }
       ItemStack output = buf.readItemStack();
-      int cookingTime = buf.readInt(); // Read from packet
+      int cookingTime = buf.readInt();
       return factory.create(id, output, inputs, cookingTime);
     }
 
@@ -137,7 +135,7 @@ public abstract class WitchCraftingRecipe implements Recipe<SimpleInventory> {
         ingredient.write(buf);
       }
       buf.writeItemStack(recipe.output);
-      buf.writeInt(recipe.cookingTime); // Write to packet
+      buf.writeInt(recipe.cookingTime);
     }
 
     public interface RecipeFactory<T extends WitchCraftingRecipe> {

@@ -1,21 +1,23 @@
 package com.tyton.witchs_feast.block.entity;
 
-import com.tyton.witchs_feast.item.ModItems;
 import com.tyton.witchs_feast.screen.MortarScreenHandler;
+import com.tyton.witchs_feast.util.StationRecipes;
 import net.fabricmc.fabric.api.screenhandler.v1.ExtendedScreenHandlerFactory;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.inventory.Inventories;
+import net.minecraft.inventory.Inventory;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.item.Items;
 import net.minecraft.nbt.NbtCompound;
 import net.minecraft.network.PacketByteBuf;
 import net.minecraft.network.listener.ClientPlayPacketListener;
 import net.minecraft.network.packet.Packet;
 import net.minecraft.network.packet.s2c.play.BlockEntityUpdateS2CPacket;
+import net.minecraft.particle.ParticleTypes;
 import net.minecraft.screen.PropertyDelegate;
 import net.minecraft.screen.ScreenHandler;
 import net.minecraft.server.network.ServerPlayerEntity;
@@ -30,10 +32,13 @@ public class MortarBlockEntity extends BlockEntity implements ExtendedScreenHand
   private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(2, ItemStack.EMPTY);
   private static final int INPUT_SLOT = 0;
   private static final int OUTPUT_SLOT = 1;
+  private static final int[] ALL_SLOTS = {0, 1};
 
   protected final PropertyDelegate propertyDelegate;
   private int progress = 0;
   private int maxProgress = 72;
+
+  private boolean working = false;
 
   public MortarBlockEntity(BlockPos pos, BlockState state) {
     super(ModBlockEntities.MORTAR_BLOCK_ENTITY, pos, state);
@@ -62,9 +67,39 @@ public class MortarBlockEntity extends BlockEntity implements ExtendedScreenHand
     };
   }
 
+  public boolean isWorking() {
+    return working;
+  }
+
   @Override
   public DefaultedList<ItemStack> getItems() {
     return inventory;
+  }
+
+  @Override
+  public void setStack(int slot, ItemStack stack) {
+    ImplementedInventory.super.setStack(slot, stack);
+    syncToClient();
+  }
+
+  @Override
+  public ItemStack removeStack(int slot, int count) {
+    ItemStack removed = ImplementedInventory.super.removeStack(slot, count);
+    if (!removed.isEmpty()) syncToClient();
+    return removed;
+  }
+
+  @Override
+  public ItemStack removeStack(int slot) {
+    ItemStack removed = ImplementedInventory.super.removeStack(slot);
+    if (!removed.isEmpty()) syncToClient();
+    return removed;
+  }
+
+  private void syncToClient() {
+    if (world != null && !world.isClient) {
+      world.updateListeners(pos, getCachedState(), getCachedState(), Block.NOTIFY_ALL);
+    }
   }
 
   @Override
@@ -72,24 +107,16 @@ public class MortarBlockEntity extends BlockEntity implements ExtendedScreenHand
     super.writeNbt(nbt);
     Inventories.writeNbt(nbt, inventory);
     nbt.putInt("mortar.progress", progress);
+    nbt.putBoolean("mortar.working", working);
   }
 
   @Override
   public void readNbt(NbtCompound nbt) {
     super.readNbt(nbt);
-    this.inventory.clear(); // Clear local client inventory before reading new data
+    this.inventory.clear();
     Inventories.readNbt(nbt, this.inventory);
     this.progress = nbt.getInt("mortar.progress");
-  }
-
-  // --- SYNCING LOGIC (The Cutting Board Fix) ---
-
-  @Override
-  public void markDirty() {
-    super.markDirty();
-    if (this.world != null && !this.world.isClient) {
-      this.world.updateListeners(this.pos, this.getCachedState(), this.getCachedState(), 3);
-    }
+    this.working = nbt.getBoolean("mortar.working");
   }
 
   @Nullable
@@ -102,8 +129,6 @@ public class MortarBlockEntity extends BlockEntity implements ExtendedScreenHand
   public NbtCompound toInitialChunkDataNbt() {
     return createNbt();
   }
-
-  // --- SCREEN LOGIC ---
 
   @Override
   public void writeScreenOpeningData(ServerPlayerEntity serverPlayerEntity, PacketByteBuf packetByteBuf) {
@@ -120,99 +145,56 @@ public class MortarBlockEntity extends BlockEntity implements ExtendedScreenHand
     return new MortarScreenHandler(syncId, playerInventory, this, this.propertyDelegate);
   }
 
-  // --- TICK LOGIC ---
-
   public void tick(World world, BlockPos pos, BlockState state) {
     if (world.isClient()) {
-      return;
-    }
-
-    ItemStack input = getStack(INPUT_SLOT);
-
-    // 1. If input is removed while crafting, reset progress immediately
-    if (input.isEmpty()) {
-      if (this.progress > 0) {
-        this.progress = 0;
-        markDirty();
+      if (working && world.random.nextFloat() < 0.15f) {
+        world.addParticle(ParticleTypes.WITCH, pos.getX() + 0.5, pos.getY() + 0.4, pos.getZ() + 0.5, 0, 0.02, 0);
       }
       return;
     }
 
-    // 2. Crafting Logic
-    if (isOutputSlotEmptyOrReceivable() && this.hasRecipe()) {
+    Item result = currentResult();
+    if (result != null && canOutput(result)) {
       this.progress++;
-
-      // Sync every few ticks for smooth animation, similar to your Cutting Board
-      if (this.progress % 2 == 0) {
-        markDirty();
-      }
-
       if (this.progress >= maxProgress) {
-        this.craftItem();
-
-        // Immediately check if we can start the next item to prevent a 1-tick flicker
-        if (this.hasRecipe()) {
-          this.progress = 1;
-        } else {
-          this.progress = 0;
-        }
-
-        markDirty();
+        craftItem(result);
+        Item next = currentResult();
+        this.progress = (next != null && canOutput(next)) ? 1 : 0;
       }
-    } else {
-      // Stop progress if recipe becomes invalid mid-craft
-      if (this.progress > 0) {
-        this.progress = 0;
-        markDirty();
-      }
+    } else if (this.progress > 0) {
+      this.progress = 0;
+    }
+
+    boolean nowWorking = progress > 0;
+    if (nowWorking != working) {
+      working = nowWorking;
+      markDirty();
+      syncToClient();
+    } else if (nowWorking && world.getTime() % 20 == 0) {
+      markDirty();
     }
   }
 
-  private void craftItem() {
+  @Nullable
+  private Item currentResult() {
     ItemStack input = getStack(INPUT_SLOT);
-    Item resultItem = Items.AIR;
-
-    if (input.isOf(ModItems.TOMATO)) {
-      resultItem = ModItems.TOMATO_PASTE;
-    } else if (input.isOf(Items.WHEAT)) {
-      resultItem = ModItems.FLOUR;
-    }
-
-    if (resultItem != Items.AIR) {
-      this.removeStack(INPUT_SLOT, 1);
-      this.setStack(OUTPUT_SLOT, new ItemStack(resultItem, getStack(OUTPUT_SLOT).getCount() + 1));
-    }
+    return input.isEmpty() ? null : StationRecipes.grindingResult(input.getItem());
   }
 
-  private boolean hasRecipe() {
-    ItemStack input = getStack(INPUT_SLOT);
-    ItemStack result;
-    boolean hasInput;
+  private boolean canOutput(Item result) {
+    ItemStack output = getStack(OUTPUT_SLOT);
+    return output.isEmpty() || (output.isOf(result) && output.getCount() < output.getMaxCount());
+  }
 
-    if (input.isOf(ModItems.TOMATO)) {
-      result = new ItemStack(ModItems.TOMATO_PASTE);
-      hasInput = true;
-    } else if (input.isOf(Items.WHEAT)) {
-      result = new ItemStack(ModItems.FLOUR);
-      hasInput = true;
+  private void craftItem(Item result) {
+    this.removeStack(INPUT_SLOT, 1);
+    ItemStack output = getStack(OUTPUT_SLOT);
+    if (output.isEmpty()) {
+      this.setStack(OUTPUT_SLOT, new ItemStack(result));
     } else {
-      result = ItemStack.EMPTY;
-      hasInput = false;
+      output.increment(1);
+      syncToClient();
     }
-
-    return hasInput && canInsertAmountIntoOutputSlot(result) && canInsertItemIntoOutputSlot(result.getItem());
-  }
-
-  private boolean canInsertItemIntoOutputSlot(Item item) {
-    return this.getStack(OUTPUT_SLOT).getItem() == item || this.getStack(OUTPUT_SLOT).isEmpty();
-  }
-
-  private boolean canInsertAmountIntoOutputSlot(ItemStack result) {
-    return this.getStack(OUTPUT_SLOT).getCount() + result.getCount() <= getStack(OUTPUT_SLOT).getMaxCount();
-  }
-
-  private boolean isOutputSlotEmptyOrReceivable() {
-    return this.getStack(OUTPUT_SLOT).isEmpty() || this.getStack(OUTPUT_SLOT).getCount() < this.getStack(OUTPUT_SLOT).getMaxCount();
   }
 
   public PropertyDelegate getPropertyDelegate() {
@@ -224,8 +206,22 @@ public class MortarBlockEntity extends BlockEntity implements ExtendedScreenHand
   }
 
   @Override
+  public int[] getAvailableSlots(Direction side) {
+    return ALL_SLOTS;
+  }
+
+  @Override
+  public boolean canPlayerUse(PlayerEntity player) {
+    return Inventory.canPlayerUse(this, player);
+  }
+
+  @Override
   public boolean canInsert(int slot, ItemStack stack, @Nullable Direction side) {
-    if (slot == OUTPUT_SLOT) return false;
-    return stack.isOf(Items.WHEAT) || stack.isOf(ModItems.TOMATO);
+    return slot == INPUT_SLOT && StationRecipes.isGrindable(stack.getItem());
+  }
+
+  @Override
+  public boolean canExtract(int slot, ItemStack stack, Direction side) {
+    return slot == OUTPUT_SLOT;
   }
 }

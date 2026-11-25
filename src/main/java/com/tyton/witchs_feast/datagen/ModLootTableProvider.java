@@ -1,5 +1,6 @@
 package com.tyton.witchs_feast.datagen;
 
+import com.tyton.witchs_feast.block.ModBlockGroups;
 import com.tyton.witchs_feast.block.ModBlocks;
 import com.tyton.witchs_feast.block.custom.*;
 import com.tyton.witchs_feast.item.ModItems;
@@ -25,60 +26,16 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
   @Override
   public void generate() {
-    addDrop(ModBlocks.BLACK_BRICK_COOKING_RANGE);
-    addDrop(ModBlocks.RED_BRICK_COOKING_RANGE);
-    addDrop(ModBlocks.SAND_BRICK_COOKING_RANGE);
-    addDrop(ModBlocks.STONE_BRICK_COOKING_RANGE);
-    addDrop(ModBlocks.WHITE_BRICK_COOKING_RANGE);
+    ModBlockGroups.COOKING_RANGES.forEach(this::addDrop);
+    ModBlockGroups.CUTTING_BOARDS.forEach(this::addDrop);
+    ModBlockGroups.MORTARS.forEach(this::addDrop);
+    ModBlockGroups.MIXING_BOWLS.forEach(this::addDrop);
+    addDrop(ModBlocks.COOKING_POT);
 
-    //Cutting Boards
-    addDrop(ModBlocks.ACACIA_CUTTING_BOARD);
-    addDrop(ModBlocks.BAMBOO_CUTTING_BOARD);
-    addDrop(ModBlocks.BIRCH_CUTTING_BOARD);
-    addDrop(ModBlocks.CHERRY_CUTTING_BOARD);
-    addDrop(ModBlocks.CRIMSON_CUTTING_BOARD);
-    addDrop(ModBlocks.DARK_OAK_CUTTING_BOARD);
-    addDrop(ModBlocks.JUNGLE_CUTTING_BOARD);
-    addDrop(ModBlocks.MANGROVE_CUTTING_BOARD);
-    addDrop(ModBlocks.OAK_CUTTING_BOARD);
-    addDrop(ModBlocks.SPRUCE_CUTTING_BOARD);
-    addDrop(ModBlocks.WARPED_CUTTING_BOARD);
-
-    //Mortars
-    addDrop(ModBlocks.ANDESITE_MORTAR);
-    addDrop(ModBlocks.BASALT_MORTAR);
-    addDrop(ModBlocks.BLACKSTONE_MORTAR);
-    addDrop(ModBlocks.DARK_PRISMARINE_MORTAR);
-    addDrop(ModBlocks.DEEPSLATE_MORTAR);
-    addDrop(ModBlocks.DIORITE_MORTAR);
-    addDrop(ModBlocks.ENDSTONE_MORTAR);
-    addDrop(ModBlocks.GRANITE_MORTAR);
-    addDrop(ModBlocks.OBSIDIAN_MORTAR);
-    addDrop(ModBlocks.PRISMARINE_MORTAR);
-    addDrop(ModBlocks.QUARTZ_MORTAR);
-    addDrop(ModBlocks.STONE_MORTAR);
-    addDrop(ModBlocks.TUFF_MORTAR);
-
-    addDrop(ModBlocks.FAR_REALM_FERN);
-    addPottedPlantDrops(ModBlocks.POTTED_FAR_REALM_FERN);
-    addDrop(ModBlocks.FAIRYBLOSSOM);
-    addPottedPlantDrops(ModBlocks.POTTED_FAIRYBLOSSOM);
-    addDrop(ModBlocks.NETHERTHORN);
-    addPottedPlantDrops(ModBlocks.POTTED_NETHERTHORN);
-    addDrop(ModBlocks.SKULKBUD);
-    addPottedPlantDrops(ModBlocks.POTTED_SKULKBUD);
-    addDrop(ModBlocks.CLOUDTOP_HEDGE);
-    addPottedPlantDrops(ModBlocks.POTTED_CLOUDTOP_HEDGE);
-    addDrop(ModBlocks.RIMESTAR);
-    addPottedPlantDrops(ModBlocks.POTTED_RIMESTAR);
-    addDrop(ModBlocks.CRYSTAL_CLUSTER);
-    addPottedPlantDrops(ModBlocks.POTTED_CRYSTAL_CLUSTER);
-    addDrop(ModBlocks.WITCHES_TONGUE);
-    addPottedPlantDrops(ModBlocks.POTTED_WITCHES_TONGUE);
-    addDrop(ModBlocks.SIRENS_LURE);
-    addPottedPlantDrops(ModBlocks.POTTED_SIRENS_LURE);
-    addDrop(ModBlocks.CORPSE_GRACE);
-    addPottedPlantDrops(ModBlocks.POTTED_CORPSE_GRACE);
+    for (ModBlockGroups.PlantPair pair : ModBlockGroups.POTTED_PLANTS) {
+      addDrop(pair.plant());
+      addPottedPlantDrops(pair.potted());
+    }
 
     addDrop(ModBlocks.CELERY_CROP, cropDrop(ModBlocks.CELERY_CROP, ModItems.CELERY_SEEDS,
         ModItems.CELERY, CeleryCropBlock.AGE, 7, 1, 2, 2));

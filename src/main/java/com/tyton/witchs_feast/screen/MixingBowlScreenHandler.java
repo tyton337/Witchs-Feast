@@ -16,13 +16,11 @@ public class MixingBowlScreenHandler extends ScreenHandler {
   private final PropertyDelegate propertyDelegate;
   public final MixingBowlBlockEntity blockEntity;
 
-  // Client-side constructor
   public MixingBowlScreenHandler(int syncId, PlayerInventory inventory, PacketByteBuf packetByteBuf) {
     this(syncId, inventory, (MixingBowlBlockEntity) inventory.player.getWorld().getBlockEntity(packetByteBuf.readBlockPos()),
         new ArrayPropertyDelegate(2));
   }
 
-  // Server-side constructor
   public MixingBowlScreenHandler(int syncId, PlayerInventory playerInventory, Inventory inventory, PropertyDelegate propertyDelegate) {
     super(ModScreenHandlers.MIXING_BOWL_SCREEN_HANDLER, syncId);
     checkSize(inventory, 10);
@@ -37,13 +35,11 @@ public class MixingBowlScreenHandler extends ScreenHandler {
         this.addSlot(new Slot(inventory, j + i * 3, 30 + j * 18, 17 + i * 18));
       }
     }
-    // Output Slot (9)
     this.addSlot(new Slot(inventory, 9, 124, 35) {
       @Override
-      public boolean canInsert(ItemStack stack) { return false; } // Players can't put items IN output
+      public boolean canInsert(ItemStack stack) { return false; }
     });
 
-    // --- Player Inventory & Hotbar (Indices 10-45) ---
     addPlayerInventory(playerInventory);
     addPlayerHotbar(playerInventory);
   }
@@ -55,7 +51,7 @@ public class MixingBowlScreenHandler extends ScreenHandler {
   public int getScaledProgress() {
     int progress = this.propertyDelegate.get(0);
     int maxProgress = this.propertyDelegate.get(1);
-    int progressArrowSize = 26; // Match this to your GUI texture arrow width
+    int progressArrowSize = 26;
 
     return maxProgress != 0 && progress != 0 ? progress * progressArrowSize / maxProgress : 0;
   }
@@ -73,12 +69,11 @@ public class MixingBowlScreenHandler extends ScreenHandler {
       ItemStack originalStack = slot.getStack();
       newStack = originalStack.copy();
 
-      if (invSlot < 10) { // If moving FROM Pot TO Player
+      if (invSlot < 10) {
         if (!this.insertItem(originalStack, 10, 46, true)) {
           return ItemStack.EMPTY;
         }
-      } else { // If moving FROM Player TO Pot
-        // Try to put in 3x3 grid (0-8)
+      } else {
         if (!this.insertItem(originalStack, 0, 9, false)) {
           return ItemStack.EMPTY;
         }

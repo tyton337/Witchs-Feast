@@ -1,98 +1,33 @@
 package com.tyton.witchs_feast.block.custom;
 
 import com.tyton.witchs_feast.block.entity.CuttingBoardBlockEntity;
-import net.minecraft.block.*;
+import com.tyton.witchs_feast.block.entity.ModBlockEntities;
+import net.minecraft.block.Block;
+import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.block.entity.BlockEntityTicker;
 import net.minecraft.block.entity.BlockEntityType;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.inventory.Inventory;
-import net.minecraft.item.ItemPlacementContext;
-import net.minecraft.screen.NamedScreenHandlerFactory;
-import net.minecraft.state.StateManager;
-import net.minecraft.state.property.DirectionProperty;
-import net.minecraft.util.ActionResult;
-import net.minecraft.util.Hand;
-import net.minecraft.util.ItemScatterer;
-import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.util.shape.VoxelShape;
-import net.minecraft.world.BlockView;
 import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.function.Supplier;
+public class CuttingBoardBlock extends StationBlock {
+  private static final VoxelShape SHAPE = Block.createCuboidShape(1, 0, 1, 15, 1, 15);
 
-public class CuttingBoardBlock extends BlockWithEntity implements BlockEntityProvider {
-  private static final VoxelShape SHAPE = Block.createCuboidShape(1,0,1,15,1,15);
-  public static final DirectionProperty FACING = HorizontalFacingBlock.FACING;
-  private final Supplier<BlockEntityType<? extends CuttingBoardBlockEntity>> blockEntityType;
-
-
-  public CuttingBoardBlock(Settings settings, Supplier<BlockEntityType<? extends CuttingBoardBlockEntity>> blockEntityType) {
-    super(settings);
-    this.blockEntityType = blockEntityType;
-    this.setDefaultState(this.stateManager.getDefaultState().with(FACING, Direction.NORTH));
-  }
-
-  @Override
-  public BlockState getPlacementState(ItemPlacementContext ctx) {
-    return this.getDefaultState().with(FACING, ctx.getHorizontalPlayerFacing().getOpposite());
-  }
-
-  @Override
-  protected void appendProperties(StateManager.Builder<Block, BlockState> builder) {
-    builder.add(FACING);
-  }
-
-  @Override
-  public VoxelShape getOutlineShape(BlockState state, BlockView world, BlockPos pos, ShapeContext context) {
-    return SHAPE;
-  }
-
-  @Override
-  public BlockRenderType getRenderType(BlockState state) {
-    return BlockRenderType.MODEL;
+  public CuttingBoardBlock(Settings settings) {
+    super(settings, SHAPE);
   }
 
   @Override
   public @Nullable BlockEntity createBlockEntity(BlockPos pos, BlockState state) {
-    return new CuttingBoardBlockEntity(blockEntityType.get(), pos, state);
+    return new CuttingBoardBlockEntity(pos, state);
   }
 
-  @Override
-  public void onStateReplaced(BlockState state, World world, BlockPos pos, BlockState newState, boolean moved) {
-    if (state.getBlock() != newState.getBlock()) {
-      BlockEntity blockEntity = world.getBlockEntity(pos);
-      if (blockEntity instanceof CuttingBoardBlockEntity) {
-        ItemScatterer.spawn(world, pos, (Inventory) blockEntity);
-        world.updateComparators(pos,this);
-      }
-      super.onStateReplaced(state, world, pos, newState, moved);
-    }
-  }
-
-  @Override
-  public ActionResult onUse(BlockState state, World world, BlockPos pos, PlayerEntity player, Hand hand, BlockHitResult hit) {
-    if (!world.isClient) {
-      NamedScreenHandlerFactory screenHandlerFactory = ((CuttingBoardBlockEntity) world.getBlockEntity(pos));
-
-      if (screenHandlerFactory != null) {
-        player.openHandledScreen(screenHandlerFactory);
-      }
-    }
-
-    return ActionResult.SUCCESS;
-  }
-
+  // Runs on both sides: the server does the work, the client spawns the chopping particles
   @Nullable
   @Override
   public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
-    return (world1, pos1, state1, blockEntity) -> {
-      if (blockEntity instanceof CuttingBoardBlockEntity be) {
-        be.tick(world1, pos1, state1);
-      }
-    };
+    return checkType(type, ModBlockEntities.CUTTING_BOARD_BLOCK_ENTITY, (w, pos, s, be) -> be.tick(w, pos, s));
   }
 }

@@ -1,20 +1,19 @@
 package com.tyton.witchs_feast.block.entity;
 
-import com.tyton.witchs_feast.item.ModItems;
 import com.tyton.witchs_feast.item.custom.KnifeItem;
 import com.tyton.witchs_feast.screen.CuttingBoardScreenHandler;
+import com.tyton.witchs_feast.util.StationRecipes;
 import net.fabricmc.fabric.api.screenhandler.v1.ExtendedScreenHandlerFactory;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.HorizontalFacingBlock;
 import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.block.entity.BlockEntityType;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.inventory.Inventories;
+import net.minecraft.inventory.Inventory;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.item.Items;
 import net.minecraft.nbt.NbtCompound;
 import net.minecraft.network.PacketByteBuf;
 import net.minecraft.network.listener.ClientPlayPacketListener;
@@ -36,15 +35,18 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
   private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(3, ItemStack.EMPTY);
 
   private static final int INPUT_SLOT = 0;
-  private static final int FUEL_SLOT = 1;
+  private static final int TOOL_SLOT = 1;       // the knife
   private static final int OUTPUT_SLOT = 2;
+  private static final int[] ALL_SLOTS = {0, 1, 2};
 
   protected final PropertyDelegate propertyDelegate;
   private int progress = 0;
   private int maxProgress = 72;
 
-  public CuttingBoardBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
-    super(type, pos, state);
+  private boolean working = false;
+
+  public CuttingBoardBlockEntity(BlockPos pos, BlockState state) {
+    super(ModBlockEntities.CUTTING_BOARD_BLOCK_ENTITY, pos, state);
     this.propertyDelegate = new PropertyDelegate() {
       @Override
       public int get(int index) {
@@ -70,9 +72,39 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
     };
   }
 
+  public boolean isWorking() {
+    return working;
+  }
+
   @Override
   public DefaultedList<ItemStack> getItems() {
     return inventory;
+  }
+
+  @Override
+  public void setStack(int slot, ItemStack stack) {
+    ImplementedInventory.super.setStack(slot, stack);
+    syncToClient();
+  }
+
+  @Override
+  public ItemStack removeStack(int slot, int count) {
+    ItemStack removed = ImplementedInventory.super.removeStack(slot, count);
+    if (!removed.isEmpty()) syncToClient();
+    return removed;
+  }
+
+  @Override
+  public ItemStack removeStack(int slot) {
+    ItemStack removed = ImplementedInventory.super.removeStack(slot);
+    if (!removed.isEmpty()) syncToClient();
+    return removed;
+  }
+
+  private void syncToClient() {
+    if (world != null && !world.isClient) {
+      world.updateListeners(pos, getCachedState(), getCachedState(), Block.NOTIFY_ALL);
+    }
   }
 
   @Override
@@ -80,25 +112,20 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
     super.writeNbt(nbt);
     Inventories.writeNbt(nbt, inventory);
     nbt.putInt("cutting_board.progress", progress);
+    nbt.putBoolean("cutting_board.working", working);
   }
 
   @Override
   public void readNbt(NbtCompound nbt) {
     super.readNbt(nbt);
+    this.inventory.clear();
     Inventories.readNbt(nbt, inventory);
     progress = nbt.getInt("cutting_board.progress");
+    working = nbt.getBoolean("cutting_board.working");
   }
 
   public PropertyDelegate getPropertyDelegate() {
     return this.propertyDelegate;
-  }
-
-  @Override
-  public void markDirty() {
-    super.markDirty();
-    if (world != null && !world.isClient) {
-      world.updateListeners(pos, getCachedState(), getCachedState(), Block.NOTIFY_LISTENERS);
-    }
   }
 
   @Override
@@ -118,129 +145,61 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
 
   public void tick(World world, BlockPos pos, BlockState state) {
     if (world.isClient()) {
-      if (propertyDelegate.get(0) > 0 && !getStack(INPUT_SLOT).isEmpty()) {
+      if (working && !getStack(INPUT_SLOT).isEmpty()) {
         spawnCraftingParticles(world, pos);
       }
       return;
     }
-    ItemStack input = getStack(INPUT_SLOT);
 
-    if (input.isEmpty()) {
-      if (this.progress > 0) {
-        this.resetProgress();
-        markDirty();
+    Item result = currentResult();
+    if (result != null && canWork(result)) {
+      this.progress++;
+      if (this.progress >= maxProgress) {
+        craftItem(result);
+        Item next = currentResult();
+        this.progress = (next != null && canWork(next)) ? 1 : 0;
       }
-      return;
+    } else if (this.progress > 0) {
+      this.progress = 0;
     }
 
-    if (isOutputSlotEmptyOrReceivable() && this.hasRecipe()) {
-      this.increaseCraftProgress();
-      if (this.progress % 2 == 0) {
-        markDirty();
-      }
-      if (hasCraftingFinished()) {
-        this.craftItem();
-        if (this.hasRecipe()) {
-          this.progress = 1;
-        } else {
-          this.resetProgress();
-        }
+    boolean nowWorking = progress > 0;
+    if (nowWorking != working) {
+      working = nowWorking;
+      markDirty();
+      syncToClient();
+    } else if (nowWorking && world.getTime() % 20 == 0) {
+      markDirty();
+    }
+  }
 
-        markDirty();
-      }
+  @Nullable
+  private Item currentResult() {
+    ItemStack input = getStack(INPUT_SLOT);
+    return input.isEmpty() ? null : StationRecipes.choppingResult(input.getItem());
+  }
+
+  private boolean canWork(Item result) {
+    if (!(getStack(TOOL_SLOT).getItem() instanceof KnifeItem)) return false;
+    ItemStack output = getStack(OUTPUT_SLOT);
+    return output.isEmpty() || (output.isOf(result) && output.getCount() < output.getMaxCount());
+  }
+
+  private void craftItem(Item result) {
+    ItemStack tool = getStack(TOOL_SLOT);
+    tool.setDamage(tool.getDamage() + 1);
+    if (tool.getDamage() >= tool.getMaxDamage()) {
+      this.setStack(TOOL_SLOT, ItemStack.EMPTY);
+    }
+    this.removeStack(INPUT_SLOT, 1);
+
+    ItemStack output = getStack(OUTPUT_SLOT);
+    if (output.isEmpty()) {
+      this.setStack(OUTPUT_SLOT, new ItemStack(result, 1));
     } else {
-      if (this.progress > 0) {
-        this.resetProgress();
-        markDirty();
-      }
+      output.increment(1);
+      syncToClient();
     }
-  }
-
-  private void resetProgress() {
-    this.progress = 0;
-  }
-
-  private void craftItem() {
-    ItemStack input = getStack(INPUT_SLOT);
-    Item resultItem = getResultItem(input);
-
-    if (resultItem != Items.AIR) {
-      ItemStack tool = getStack(FUEL_SLOT);
-      tool.setDamage(tool.getDamage() + 1);
-      if (tool.getDamage() >= tool.getMaxDamage()) {
-        this.setStack(FUEL_SLOT, ItemStack.EMPTY);
-      }
-      this.removeStack(INPUT_SLOT, 1);
-      ItemStack currentOutput = getStack(OUTPUT_SLOT);
-      if (currentOutput.isEmpty()) {
-        this.setStack(OUTPUT_SLOT, new ItemStack(resultItem, 1));
-      } else if (currentOutput.isOf(resultItem)) {
-        int newCount = Math.min(currentOutput.getCount() + 1, currentOutput.getMaxCount());
-        currentOutput.setCount(newCount);
-        markDirty();
-      }
-    }
-  }
-
-  private Item getResultItem(ItemStack input) {
-    if (input.isOf(Items.APPLE)) return ModItems.CHOPPED_APPLES;
-    if (input.isOf(Items.BEEF)) return ModItems.CHOPPED_BEEF;
-    if (input.isOf(Items.BEETROOT)) return ModItems.CHOPPED_BEETROOT;
-    if (input.isOf(Items.BREAD)) return ModItems.CHOPPED_BREAD;
-    if (input.isOf(Items.CARROT)) return ModItems.CHOPPED_CARROTS;
-    if (input.isOf(ModItems.CELERY)) return ModItems.CHOPPED_CELERY;
-    if (input.isOf(Items.CHICKEN)) return ModItems.CHOPPED_CHICKEN;
-    if (input.isOf(Items.COD)) return ModItems.CHOPPED_COD;
-    if (input.isOf(ModItems.GARLIC)) return ModItems.CHOPPED_GARLIC;
-    if (input.isOf(ModItems.HOT_PEPPER)) return ModItems.HOT_PEPPER_SLICED;
-    if (input.isOf(ModItems.LETTUCE)) return ModItems.CHOPPED_LETTUCE;
-    if (input.isOf(Items.MUTTON)) return ModItems.CHOPPED_MUTTON;
-    if (input.isOf(ModItems.ONION)) return ModItems.CHOPPED_ONIONS;
-    if (input.isOf(ModItems.PARSNIP)) return ModItems.CHOPPED_PARSNIPS;
-    if (input.isOf(Items.PORKCHOP)) return ModItems.CHOPPED_PORKCHOP;
-    if (input.isOf(Items.POTATO)) return ModItems.CHOPPED_POTATOES;
-    if (input.isOf(Items.RABBIT)) return ModItems.CHOPPED_RABBIT;
-    if (input.isOf(Items.SALMON)) return ModItems.CHOPPED_SALMON;
-    if (input.isOf(ModItems.STRAWBERRIES)) return ModItems.STRAWBERRIES_SLICED;
-    if (input.isOf(ModItems.TOMATO)) return ModItems.CHOPPED_TOMATOES;
-    return Items.AIR;
-  }
-
-  private boolean hasCraftingFinished() {
-    return progress >= maxProgress;
-  }
-
-  private void increaseCraftProgress() {
-    progress++;
-  }
-
-  private boolean hasRecipe() {
-    ItemStack input = getStack(INPUT_SLOT);
-    Item resultItem = getResultItem(input); // Use the helper you already wrote!
-
-    if (resultItem == Items.AIR) return false;
-
-    ItemStack resultStack = new ItemStack(resultItem);
-    boolean hasKnife = getStack(FUEL_SLOT).getItem() instanceof KnifeItem;
-
-    // Check if the item matches what's in the output and if there's room
-    boolean canFit = canInsertItemIntoOutputSlot(resultItem) &&
-        canInsertAmountIntoOutputSlot(resultStack);
-
-    return hasKnife && canFit;
-  }
-
-  private boolean canInsertItemIntoOutputSlot(Item item) {
-    return this.getStack(OUTPUT_SLOT).getItem() == item || this.getStack(OUTPUT_SLOT).isEmpty();
-  }
-
-  private boolean canInsertAmountIntoOutputSlot(ItemStack result) {
-    return this.getStack(OUTPUT_SLOT).getCount() + result.getCount() <= getStack(OUTPUT_SLOT).getMaxCount();
-  }
-
-  private boolean isOutputSlotEmptyOrReceivable() {
-    return this.getStack(OUTPUT_SLOT).isEmpty() ||
-        this.getStack(OUTPUT_SLOT).getCount() < this.getStack(OUTPUT_SLOT).getMaxCount();
   }
 
   @Override
@@ -251,6 +210,30 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
   @Override
   public NbtCompound toInitialChunkDataNbt() {
     return createNbt();
+  }
+
+  @Override
+  public int[] getAvailableSlots(Direction side) {
+    return ALL_SLOTS;
+  }
+
+  @Override
+  public boolean canPlayerUse(PlayerEntity player) {
+    return Inventory.canPlayerUse(this, player);
+  }
+
+  @Override
+  public boolean canInsert(int slot, ItemStack stack, @Nullable Direction side) {
+    return switch (slot) {
+      case INPUT_SLOT -> StationRecipes.isChoppable(stack.getItem());
+      case TOOL_SLOT -> stack.getItem() instanceof KnifeItem;
+      default -> false;
+    };
+  }
+
+  @Override
+  public boolean canExtract(int slot, ItemStack stack, Direction side) {
+    return slot == OUTPUT_SLOT;
   }
 
   private void spawnCraftingParticles(World world, BlockPos pos) {
@@ -268,7 +251,7 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
       x += (world.random.nextDouble() - 0.5) * 0.2;
       z += (world.random.nextDouble() - 0.5) * 0.2;
       world.addParticle(ParticleTypes.WITCH, x, y, z, 0.0, 0.1, 0.0);
-       world.addParticle(new ItemStackParticleEffect(ParticleTypes.ITEM, getStack(0)), x, y, z, 0.0, 0.05, 0.0);
+      world.addParticle(new ItemStackParticleEffect(ParticleTypes.ITEM, getStack(INPUT_SLOT)), x, y, z, 0.0, 0.05, 0.0);
     }
   }
 }

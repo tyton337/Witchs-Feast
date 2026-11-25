@@ -15,8 +15,6 @@ public class SwimInAirEffect extends StatusEffect {
 
   public SwimInAirEffect() {
     super(StatusEffectCategory.BENEFICIAL, 0xADD8E6);
-
-    // Slightly slower base speed (reduced from 0.8 to 0.4)
     this.addAttributeModifier(EntityAttributes.GENERIC_MOVEMENT_SPEED,
         "710714E5-056E-446E-9E6D-E446E66A2318",
         0.4,
@@ -35,11 +33,8 @@ public class SwimInAirEffect extends StatusEffect {
 
       if (!player.isOnGround()) {
         player.setNoGravity(true);
-
-        // Directional Movement toward crosshair
         if (player.forwardSpeed > 0) {
           Vec3d look = player.getRotationVec(1.0F);
-          // Reduced swim power (from 0.25 to 0.12) for a "slightly slower" feel
           double swimPower = 0.1 * (amplifier + 1);
 
           player.addVelocity(
@@ -49,7 +44,6 @@ public class SwimInAirEffect extends StatusEffect {
           );
         }
 
-        // Vertical Overrides
         Vec3d velocity = player.getVelocity();
         double finalY = velocity.y;
 
@@ -59,7 +53,6 @@ public class SwimInAirEffect extends StatusEffect {
           finalY = -0.2 * (amplifier + 1);
         }
 
-        // Apply velocity with balanced friction
         player.setVelocity(velocity.x * 0.82, finalY * 0.82, velocity.z * 0.82);
         player.velocityDirty = true;
 

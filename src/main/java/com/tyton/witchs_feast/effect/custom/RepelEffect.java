@@ -23,12 +23,10 @@ public class RepelEffect extends StatusEffect {
   @Override
   public void applyUpdateEffect(LivingEntity entity, int amplifier) {
     if (entity instanceof PlayerEntity player) {
-      // REDUCED RADIUS: Now only affects undead within 5 blocks
       Box area = player.getBoundingBox().expand(5.0);
 
       player.getWorld().getEntitiesByClass(MobEntity.class, area, MobEntity::isUndead)
           .forEach(undead -> {
-            // 1. Break AI Target Lock
             if (undead.getTarget() == player || undead.getAttacker() == player) {
               undead.setTarget(null);
               undead.setAttacker(null);
@@ -36,11 +34,8 @@ public class RepelEffect extends StatusEffect {
                 undead.getNavigation().stop();
               }
             }
-
-            // 2. Calculate Flee Direction
             Vec3d pushDir = undead.getPos().subtract(player.getPos()).normalize();
 
-            // 3. JUMP DETECTION
             if (undead.isOnGround() && undead.horizontalCollision) {
               BlockPos frontBlockUpper = BlockPos.ofFloored(undead.getPos().add(pushDir.multiply(0.7))).up();
               if (undead.getWorld().getBlockState(frontBlockUpper).isAir()) {
@@ -48,8 +43,6 @@ public class RepelEffect extends StatusEffect {
                 undead.setVelocity(currentVel.x, 0.42, currentVel.z);
               }
             }
-
-            // 4. Controlled Movement (Speed Capped)
             Vec3d currentVel = undead.getVelocity();
             double horizontalSpeed = Math.sqrt(currentVel.x * currentVel.x + currentVel.z * currentVel.z);
 
@@ -59,7 +52,6 @@ public class RepelEffect extends StatusEffect {
               undead.velocityDirty = true;
             }
 
-            // 5. Face Direction of Flight
             Vec3d lookTarget = undead.getPos().add(pushDir.multiply(2.0));
             undead.lookAt(EntityAnchorArgumentType.EntityAnchor.EYES, lookTarget);
             undead.setYaw(undead.headYaw);

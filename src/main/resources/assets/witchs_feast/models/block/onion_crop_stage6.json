@@ -1,0 +1,6 @@
+{
+  "parent": "witchs_feast:block/tall_crop",
+  "textures": {
+    "crop": "witchs_feast:block/onion_crop_stage6"
+  }
+}

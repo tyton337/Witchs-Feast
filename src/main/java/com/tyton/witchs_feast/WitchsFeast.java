@@ -42,8 +42,8 @@ public class WitchsFeast implements ModInitializer {
       if (new Identifier("minecraft", "entities/squid").equals(id) ||
           new Identifier("minecraft", "entities/glow_squid").equals(id)) {
         LootPool.Builder poolBuilder = LootPool.builder()
-            .rolls(ConstantLootNumberProvider.create(1)) // Drops 1 tentacle
-            .conditionally(RandomChanceLootCondition.builder(0.5f)) // 50% drop rate
+            .rolls(ConstantLootNumberProvider.create(1))
+            .conditionally(RandomChanceLootCondition.builder(0.5f))
             .with(ItemEntry.builder(ModItems.SQUID_TENTACLE));
 
         tableBuilder.pool(poolBuilder);

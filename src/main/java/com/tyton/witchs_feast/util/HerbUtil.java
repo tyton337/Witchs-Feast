@@ -19,12 +19,9 @@ public class HerbUtil {
         .hunger(base.getHunger())
         .saturationModifier(base.getSaturationModifier());
 
-    base.getStatusEffects().forEach(pair -> {
-      builder.statusEffect(pair.getFirst(), pair.getSecond());
-    });
+    base.getStatusEffects().forEach(pair -> builder.statusEffect(pair.getFirst(), pair.getSecond()));
       List<StatusEffectInstance> newEffects = getEffects(herb, meal);
       for (StatusEffectInstance newEffect: newEffects) builder.statusEffect(newEffect, 1.0f);
-    // Maintain special flags
     if (base.isAlwaysEdible()) builder.alwaysEdible();
     if (base.isMeat()) builder.meat();
     if (base.isSnack()) builder.snack();

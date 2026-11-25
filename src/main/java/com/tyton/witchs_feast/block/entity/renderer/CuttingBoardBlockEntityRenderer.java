@@ -2,9 +2,9 @@ package com.tyton.witchs_feast.block.entity.renderer;
 
 import com.tyton.witchs_feast.block.entity.CuttingBoardBlockEntity;
 import net.minecraft.block.HorizontalFacingBlock;
-import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.OverlayTexture;
 import net.minecraft.client.render.VertexConsumerProvider;
+import net.minecraft.client.render.WorldRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactory;
 import net.minecraft.client.render.item.ItemRenderer;
@@ -16,58 +16,58 @@ import net.minecraft.util.math.RotationAxis;
 import net.minecraft.world.World;
 
 public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<CuttingBoardBlockEntity> {
+  private final ItemRenderer itemRenderer;
 
   public CuttingBoardBlockEntityRenderer(BlockEntityRendererFactory.Context context) {
-    // Constructor can stay empty or be used for text renderers
+    this.itemRenderer = context.getItemRenderer();
   }
 
   @Override
   public void render(CuttingBoardBlockEntity entity, float tickDelta, MatrixStack matrices,
                      VertexConsumerProvider vertexConsumers, int light, int overlay) {
-
-    ItemRenderer itemRenderer = MinecraftClient.getInstance().getItemRenderer();
     World world = entity.getWorld();
     if (world == null) return;
-
-    Direction facing = entity.getCachedState().get(HorizontalFacingBlock.FACING);
 
     ItemStack inputStack = entity.getStack(0);
     ItemStack knifeStack = entity.getStack(1);
     ItemStack outputStack = entity.getStack(2);
-    boolean isCrafting = entity.getPropertyDelegate().get(0) > 0 && !inputStack.isEmpty();
+    if (inputStack.isEmpty() && knifeStack.isEmpty() && outputStack.isEmpty()) return;
 
-    // 1. ALWAYS Render Input (Slot 0) - Position: LEFT
+    // The board is a solid block, so the light at its own position is 0 and the items looked dark.
+    // Use the light of the space just above it instead.
+    int boardLight = WorldRenderer.getLightmapCoordinates(world, entity.getPos().up());
+    int seed = (int) entity.getPos().asLong();
+
+    Direction facing = entity.getCachedState().get(HorizontalFacingBlock.FACING);
+    boolean isCrafting = entity.isWorking() && !inputStack.isEmpty();
+
     if (!inputStack.isEmpty()) {
       matrices.push();
       matrices.translate(0.5f, 0.1f, 0.5f);
       applyRotation(matrices, facing);
-      matrices.translate(-0.25f, 0, 0); // Offset to the left
+      matrices.translate(-0.25f, 0, 0);
       matrices.scale(0.3f, 0.3f, 0.3f);
       matrices.multiply(RotationAxis.POSITIVE_X.rotationDegrees(270));
-      itemRenderer.renderItem(inputStack, ModelTransformationMode.FIXED, light,
-          OverlayTexture.DEFAULT_UV, matrices, vertexConsumers, world, (int) entity.getPos().asLong());
+      itemRenderer.renderItem(inputStack, ModelTransformationMode.FIXED, boardLight,
+          OverlayTexture.DEFAULT_UV, matrices, vertexConsumers, world, seed);
       matrices.pop();
     }
 
-    // 2. ALWAYS Render Output (Slot 2) - Position: RIGHT
     if (!outputStack.isEmpty()) {
       matrices.push();
       matrices.translate(0.5f, 0.1f, 0.5f);
       applyRotation(matrices, facing);
-      matrices.translate(0.25f, 0, 0); // Offset to the right
+      matrices.translate(0.25f, 0, 0);
       matrices.scale(0.3f, 0.3f, 0.3f);
       matrices.multiply(RotationAxis.POSITIVE_X.rotationDegrees(270));
-      itemRenderer.renderItem(outputStack, ModelTransformationMode.FIXED, light,
-          OverlayTexture.DEFAULT_UV, matrices, vertexConsumers, world, (int) entity.getPos().asLong());
+      itemRenderer.renderItem(outputStack, ModelTransformationMode.FIXED, boardLight,
+          OverlayTexture.DEFAULT_UV, matrices, vertexConsumers, world, seed);
       matrices.pop();
     }
 
-    // 3. Render Knife (Slot 1) - Position: CENTER
     if (!knifeStack.isEmpty()) {
       matrices.push();
 
-      // Determine if we should center the knife
-      // Logic: If not crafting AND an output exists, use 0 offset. Otherwise, use input offset (-0.25f).
       boolean shouldCenter = !isCrafting && !outputStack.isEmpty();
       float horizontalOffset = shouldCenter ? 0.0f : -0.25f;
 
@@ -84,7 +84,6 @@ public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<Cutt
       matrices.translate(0.5f, baseY + chopHeight, 0.5f);
       applyRotation(matrices, facing);
 
-      // Apply the dynamic offset (Center vs Left)
       matrices.translate(horizontalOffset, 0, 0);
 
       matrices.scale(0.45f, 0.45f, 0.45f);
@@ -97,22 +96,18 @@ public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<Cutt
         matrices.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(90));
       }
 
-      itemRenderer.renderItem(knifeStack, ModelTransformationMode.FIXED, light,
-          OverlayTexture.DEFAULT_UV, matrices, vertexConsumers, world, (int) entity.getPos().asLong());
+      itemRenderer.renderItem(knifeStack, ModelTransformationMode.FIXED, boardLight,
+          OverlayTexture.DEFAULT_UV, matrices, vertexConsumers, world, seed);
       matrices.pop();
     }
   }
 
-  /**
-   * Helper to rotate the MatrixStack based on the block's Direction
-   */
   private void applyRotation(MatrixStack matrices, Direction facing) {
     switch (facing) {
       case NORTH -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(180));
-      case SOUTH -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(0));
       case WEST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
       case EAST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
-      default -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(0));
+      default -> { }   // SOUTH needs no rotation
     }
   }
 }

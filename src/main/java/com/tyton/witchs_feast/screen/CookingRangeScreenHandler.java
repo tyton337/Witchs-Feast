@@ -1,13 +1,12 @@
 package com.tyton.witchs_feast.screen;
 
 import com.tyton.witchs_feast.block.entity.CookingRangeBlockEntity;
-import net.minecraft.block.entity.AbstractFurnaceBlockEntity;
+import com.tyton.witchs_feast.util.RangeIngredients;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.inventory.Inventory;
 import net.minecraft.item.ItemStack;
-import net.minecraft.item.Items;
 import net.minecraft.network.PacketByteBuf;
 import net.minecraft.screen.ArrayPropertyDelegate;
 import net.minecraft.screen.PropertyDelegate;
@@ -15,85 +14,47 @@ import net.minecraft.screen.ScreenHandler;
 import net.minecraft.screen.slot.Slot;
 
 public class CookingRangeScreenHandler extends ScreenHandler {
+  private static final int SLOT_COUNT = 11;
+  private static final int PROPERTY_COUNT = 4;
+  private static final int FUEL_SLOT = 9;
+  private static final int OUTPUT_SLOT = 10;
+
   private final Inventory inventory;
   private final PropertyDelegate propertyDelegate;
   private final CookingRangeBlockEntity blockEntity;
 
   public CookingRangeScreenHandler(int syncId, PlayerInventory inventory, PacketByteBuf buf) {
     this(syncId, inventory, inventory.player.getWorld().getBlockEntity(buf.readBlockPos()),
-        new ArrayPropertyDelegate(11));
+        new ArrayPropertyDelegate(PROPERTY_COUNT));
   }
 
-  public CookingRangeScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity, PropertyDelegate arrayPropertyDelegate) {
+  public CookingRangeScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity,
+                                   PropertyDelegate propertyDelegate) {
     super(ModScreenHandlers.COOKING_RANGE_SCREEN_HANDLER, syncId);
-    checkSize((Inventory) blockEntity, 2);
+    checkSize((Inventory) blockEntity, SLOT_COUNT);
+    checkDataCount(propertyDelegate, PROPERTY_COUNT);
     this.inventory = (Inventory) blockEntity;
-    inventory.onOpen(playerInventory.player);
-    this.propertyDelegate = arrayPropertyDelegate;
+    this.inventory.onOpen(playerInventory.player);
+    this.propertyDelegate = propertyDelegate;
     this.blockEntity = (CookingRangeBlockEntity) blockEntity;
 
-    this.addSlot(new Slot(inventory, 0, 10, 17) {
+    for (int i = 0; i < 9; i++) {
+      this.addSlot(new Slot(inventory, i, 10 + 18 * (i % 3), 17 + 18 * (i / 3)) {
+        @Override
+        public boolean canInsert(ItemStack stack) {
+          return RangeIngredients.accepts(stack);
+        }
+      });
+    }
+
+    this.addSlot(new Slot(inventory, FUEL_SLOT, 83, 57) {
       @Override
       public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
+        return RangeIngredients.fuelTime(stack) > 0;
       }
     });
-    this.addSlot(new Slot(inventory, 1, 28, 17) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 2, 46, 17) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 3, 10, 35) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 4, 28, 35) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 5, 46, 35) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 6, 10, 53) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 7, 28, 53) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 8, 46, 53) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        return stack.getItem().isFood() || stack.isOf(Items.BOWL) || stack.isOf(Items.GLISTERING_MELON_SLICE);
-      }
-    });
-    this.addSlot(new Slot(inventory, 9, 83, 57) {
-      @Override
-      public boolean canInsert(ItemStack stack) {
-        // Player can ONLY drop items that burn in a furnace
-        return AbstractFurnaceBlockEntity.canUseAsFuel(stack);
-      }
-    });
-    this.addSlot(new Slot(inventory, 10, 124, 35) {
+
+    this.addSlot(new Slot(inventory, OUTPUT_SLOT, 124, 35) {
       @Override
       public boolean canInsert(ItemStack stack) {
         return false;
@@ -102,7 +63,7 @@ public class CookingRangeScreenHandler extends ScreenHandler {
 
     addPlayerInventory(playerInventory);
     addPlayerHotbar(playerInventory);
-    addProperties(arrayPropertyDelegate);
+    addProperties(propertyDelegate);
   }
 
   public boolean isCrafting() {

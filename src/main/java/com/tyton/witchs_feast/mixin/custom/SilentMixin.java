@@ -35,10 +35,6 @@ public abstract class SilentMixin {
     }
   }
 
-  /**
-   * NEW: Cancels the actual audible footstep sound packets.
-   * In 1.20.1, playStepSound is defined in Entity and overridden in LivingEntity.
-   */
   @Inject(method = "playStepSound", at = @At("HEAD"), cancellable = true)
   private void cancelStepSound(BlockPos pos, BlockState state, CallbackInfo ci) {
     if ((Object) this instanceof LivingEntity living && living.hasStatusEffect(ModEffects.SILENT)) {

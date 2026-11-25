@@ -33,9 +33,6 @@ public class CookingRecipeUtil {
       if (hasRoyalBounty(inv)) return new ItemStack(ModItems.ROYAL_BOUNTY);
       if (hasSeafoodSalad(inv)) return new ItemStack(ModItems.SEAFOOD_SALAD);
     }
-//    Mixing Bowl: Dough, Mashed Potatoes, Whipped Cream, Fairy Salad
-//    Pot: Apple Cider, Hearty Lamb Stew, Royal Bounty, Seafood Salad
-//    Oven: Apple Cider Pork Roast, Hot Dragon Pie, Savory Hand Pie, Rabbit Pot Pie, Roasted Stuffed Chicken, Sweet Berry Cream Pie, any normal cooked food
     return ItemStack.EMPTY;
   }
 
@@ -103,8 +100,8 @@ public class CookingRecipeUtil {
   private static boolean hasHotDragonPie(DefaultedList<ItemStack> inv) {
     return count(inv, ModItems.CHOPPED_BEEF) == 1 && count(inv, ModItems.CHOPPED_GARLIC) == 1 &&
         count(inv, ModItems.CHOPPED_ONIONS) == 1 && count(inv, ModItems.DOUGH) == 3 &&
-        count(inv, ModItems.HOT_PEPPER_SLICED) == 1 && // Fixed: Was chopped parsnips
-        count(inv, ModItems.TOMATO_PASTE) == 1;      // Fixed: Was mashed potatoes
+        count(inv, ModItems.HOT_PEPPER_SLICED) == 1 &&
+        count(inv, ModItems.TOMATO_PASTE) == 1;
   }
 
   public static List<Item> getMashedPotatoes() {
@@ -242,7 +239,6 @@ public class CookingRecipeUtil {
         actualItemCount++;
       }
     }
-    // Compare total slots filled vs what the recipe needs
     return actualItemCount == getRequiredCount(result);
   }
 

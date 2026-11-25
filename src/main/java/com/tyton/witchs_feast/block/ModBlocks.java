@@ -2,7 +2,6 @@ package com.tyton.witchs_feast.block;
 
 import com.tyton.witchs_feast.WitchsFeast;
 import com.tyton.witchs_feast.block.custom.*;
-import com.tyton.witchs_feast.block.entity.ModBlockEntities;
 import com.tyton.witchs_feast.effect.ModEffects;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
@@ -17,7 +16,6 @@ import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 
-import java.lang.reflect.Field;
 
 public class ModBlocks {
   //Crops
@@ -43,40 +41,31 @@ public class ModBlocks {
       new Identifier(WitchsFeast.MOD_ID, "tomato_crop"),
       new TomatoCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
 
+  //Cutting Boards
   public static final Block ACACIA_CUTTING_BOARD = registerBlock("acacia_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.ACACIA_PLANKS),
-          () -> ModBlockEntities.ACACIA_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.ACACIA_PLANKS)));
   public static final Block BAMBOO_CUTTING_BOARD = registerBlock("bamboo_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.BAMBOO_PLANKS),
-          () -> ModBlockEntities.BAMBOO_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.BAMBOO_PLANKS)));
   public static final Block BIRCH_CUTTING_BOARD = registerBlock("birch_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.BIRCH_PLANKS),
-          () -> ModBlockEntities.BIRCH_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.BIRCH_PLANKS)));
   public static final Block CHERRY_CUTTING_BOARD = registerBlock("cherry_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.CHERRY_PLANKS),
-          () -> ModBlockEntities.CHERRY_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.CHERRY_PLANKS)));
   public static final Block CRIMSON_CUTTING_BOARD = registerBlock("crimson_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.CRIMSON_PLANKS),
-          () -> ModBlockEntities.CRIMSON_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.CRIMSON_PLANKS)));
   public static final Block DARK_OAK_CUTTING_BOARD = registerBlock("dark_oak_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.DARK_OAK_PLANKS),
-          () -> ModBlockEntities.DARK_OAK_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.DARK_OAK_PLANKS)));
   public static final Block JUNGLE_CUTTING_BOARD = registerBlock("jungle_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.JUNGLE_PLANKS),
-          () -> ModBlockEntities.JUNGLE_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.JUNGLE_PLANKS)));
   public static final Block MANGROVE_CUTTING_BOARD = registerBlock("mangrove_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.MANGROVE_PLANKS),
-          () -> ModBlockEntities.MANGROVE_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.MANGROVE_PLANKS)));
   public static final Block OAK_CUTTING_BOARD = registerBlock("oak_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS),
-          () -> ModBlockEntities.OAK_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
   public static final Block SPRUCE_CUTTING_BOARD = registerBlock("spruce_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS),
-          () -> ModBlockEntities.SPRUCE_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS)));
   public static final Block WARPED_CUTTING_BOARD = registerBlock("warped_cutting_board",
-      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.WARPED_PLANKS),
-          () -> ModBlockEntities.WARPED_CUTTING_BOARD_BLOCK_ENTITY));
+      new CuttingBoardBlock(FabricBlockSettings.copyOf(Blocks.WARPED_PLANKS)));
 
+  //Mortar and Pestles
   public static final Block ANDESITE_MORTAR = registerBlock("andesite_mortar",
       new MortarBlock(FabricBlockSettings.copyOf(Blocks.STONE).nonOpaque()));
   public static final Block BASALT_MORTAR = registerBlock("basalt_mortar",
@@ -104,6 +93,7 @@ public class ModBlocks {
   public static final Block TUFF_MORTAR = registerBlock("tuff_mortar",
       new MortarBlock(FabricBlockSettings.copyOf(Blocks.STONE).nonOpaque()));
 
+  //Cooking Ranges
   public static final Block BLACK_BRICK_COOKING_RANGE = registerBlock("black_brick_cooking_range",
       new CookingRangeBlock(CookingRangeBlock.RangeVariant.BLACK_BRICK,
           FabricBlockSettings.copyOf(Blocks.STONE).nonOpaque()));
@@ -120,6 +110,7 @@ public class ModBlocks {
       new CookingRangeBlock(CookingRangeBlock.RangeVariant.WHITE_BRICK,
           FabricBlockSettings.copyOf(Blocks.STONE).nonOpaque()));
 
+  //Mixing Bowls
   public static final Block BLACK_MIXING_BOWL = registerBlock("black_mixing_bowl",
       new MixingBowlBlock(MixingBowlBlock.BowlVariant.BLACK,
           FabricBlockSettings.copyOf(Blocks.CLAY).nonOpaque()));
@@ -172,74 +163,65 @@ public class ModBlocks {
       new MixingBowlBlock(MixingBowlBlock.BowlVariant.YELLOW,
           FabricBlockSettings.copyOf(Blocks.CLAY).nonOpaque()));
 
-
   public static final Block COOKING_POT = registerBlock("cooking_pot",
       new CookingPotBlock(FabricBlockSettings.copyOf(Blocks.STONE).nonOpaque()));
 
+  //Herbs
   public static final Block FAR_REALM_FERN = registerBlock("far_realm_fern",
       new FarRealmFernBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
   public static final Block POTTED_FAR_REALM_FERN = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_far_realm_fern"),
       new FlowerPotBlock(FAR_REALM_FERN, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block FAIRYBLOSSOM = registerBlock("fairyblossom",
       new FlowerBlock(ModEffects.BONE_MEAL, 10,
           FabricBlockSettings.copyOf(Blocks.ALLIUM).nonOpaque().noCollision()));
   public static final Block POTTED_FAIRYBLOSSOM = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_fairyblossom"),
       new FlowerPotBlock(FAIRYBLOSSOM, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block NETHERTHORN = registerBlock("netherthorn",
-      new NetherrackFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
+      new NetherthornFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
   public static final Block POTTED_NETHERTHORN = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_netherthorn"),
       new FlowerPotBlock(NETHERTHORN, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block SKULKBUD = registerBlock("skulkbud",
       new DeepDarkFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision().luminance(state -> 10)));
   public static final Block POTTED_SKULKBUD = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_skulkbud"),
       new FlowerPotBlock(SKULKBUD, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque().luminance(state -> 10)));
-
   public static final Block CLOUDTOP_HEDGE = registerBlock("cloudtop_hedge",
       new FlowerBlock(StatusEffects.SLOW_FALLING, 10,
           FabricBlockSettings.copyOf(Blocks.ALLIUM).nonOpaque().noCollision()));
   public static final Block POTTED_CLOUDTOP_HEDGE = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_cloudtop_hedge"),
       new FlowerPotBlock(CLOUDTOP_HEDGE, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block RIMESTAR = registerBlock("rimestar",
-      new FrozenFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
+      new RimestarFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
   public static final Block POTTED_RIMESTAR = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_rimestar"),
       new FlowerPotBlock(RIMESTAR, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block CRYSTAL_CLUSTER = registerBlock("crystal_cluster",
-      new LushCaveFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
+      new CrystalClusterFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
   public static final Block POTTED_CRYSTAL_CLUSTER = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_crystal_cluster"),
       new FlowerPotBlock(CRYSTAL_CLUSTER, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block WITCHES_TONGUE = registerBlock("witches_tongue",
       new FlowerBlock(ModEffects.PURIFY, 1,
           FabricBlockSettings.copyOf(Blocks.ALLIUM).nonOpaque().noCollision()));
   public static final Block POTTED_WITCHES_TONGUE = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_witches_tongue"),
       new FlowerPotBlock(WITCHES_TONGUE, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block SIRENS_LURE = registerBlock("sirens_lure",
       new AquaFlowerBlock(AbstractBlock.Settings.copy(Blocks.ALLIUM)
-          .nonOpaque()      // Required for flowers
-          .noCollision()    // Allows players to walk through it
-          .breakInstantly() // Typical for flowers
+          .nonOpaque()
+          .noCollision()
+          .breakInstantly()
           .sounds(BlockSoundGroup.GRASS)
           .pistonBehavior(PistonBehavior.DESTROY)));
   public static final Block POTTED_SIRENS_LURE = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_sirens_lure"),
       new FlowerPotBlock(SIRENS_LURE, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
-
   public static final Block CORPSE_GRACE = registerBlock("corpse_grace",
-      new SoulFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
+      new CorpseGraceFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision()));
   public static final Block POTTED_CORPSE_GRACE = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_corpse_grace"),
       new FlowerPotBlock(CORPSE_GRACE, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
@@ -259,22 +241,11 @@ public class ModBlocks {
   }
 
   public static void addBlocksToGroup(ItemGroup.DisplayContext context, ItemGroup.Entries entries) {
-    // Get all public static fields from ModBlocks
-    Field[] fields = ModBlocks.class.getFields();
-
-    for (Field field : fields) {
-      try {
-        Object obj = field.get(null); // Get static field value
-        if (obj instanceof Block block) {
-          if (block instanceof CookingRangeBlock || block instanceof CuttingBoardBlock ||
-              block instanceof MortarBlock || block instanceof CookingPotBlock || block instanceof MixingBowlBlock ||
-              block instanceof FlowerBlock) {
-            entries.add(block);
-          }
-        }
-      } catch (IllegalAccessException e) {
-        WitchsFeast.LOGGER.error("Failed to access block field: {}", field.getName(), e);
-      }
-    }
+    for (Block block : ModBlockGroups.CUTTING_BOARDS) entries.add(block);
+    for (Block block : ModBlockGroups.MORTARS) entries.add(block);
+    for (Block block : ModBlockGroups.COOKING_RANGES) entries.add(block);
+    for (Block block : ModBlockGroups.MIXING_BOWLS) entries.add(block);
+    entries.add(COOKING_POT);
+    for (ModBlockGroups.PlantPair pair : ModBlockGroups.POTTED_PLANTS) entries.add(pair.plant());
   }
 }

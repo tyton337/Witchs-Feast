@@ -16,9 +16,7 @@ public class ExperienceOrbEntityMixin {
       ordinal = 0
   )
   private int multiplyExperience(int originalAmount, PlayerEntity player) {
-    // Check if the player has your custom status effect
     if (player.hasStatusEffect(ModEffects.XP_BOOST)) {
-      // Returns double the original value
       return originalAmount * 2;
     }
     return originalAmount;

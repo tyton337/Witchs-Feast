@@ -2,6 +2,7 @@ package com.tyton.witchs_feast.world;
 
 import com.tyton.witchs_feast.WitchsFeast;
 import com.tyton.witchs_feast.block.ModBlocks;
+import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.registry.Registerable;
 import net.minecraft.registry.RegistryKey;
@@ -12,6 +13,9 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.gen.blockpredicate.BlockPredicate;
 import net.minecraft.world.gen.feature.*;
 import net.minecraft.world.gen.stateprovider.BlockStateProvider;
+
+import java.util.ArrayList;
+import java.util.List;
 
 public class ModConfiguredFeatures {
   public static final RegistryKey<ConfiguredFeature<?, ?>> FAR_REALM_FERN_KEY = registerKey("far_realm_fern");
@@ -25,51 +29,28 @@ public class ModConfiguredFeatures {
   public static final RegistryKey<ConfiguredFeature<?, ?>> SIRENS_LURE_KEY = registerKey("sirens_lure");
   public static final RegistryKey<ConfiguredFeature<?, ?>> CORPSE_GRACE_KEY = registerKey("corpse_grace");
 
+  private static final BlockPos BELOW = new BlockPos(0, -1, 0);
+  private static final BlockPos ABOVE = new BlockPos(0, 1, 0);
+
   public static void bootstrap(Registerable<ConfiguredFeature<?, ?>> context) {
     register(context, FAR_REALM_FERN_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(
-                Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.FAR_REALM_FERN)),
-                BlockPredicate.matchingBlocks(new BlockPos(0, -1, 0), Blocks.END_STONE)
-            )
-        )
-    );
+        patch(8, 8, ModBlocks.FAR_REALM_FERN.getDefaultState(),
+            BlockPredicate.matchingBlocks(BELOW, Blocks.END_STONE)));
 
     register(context, FAIRYBLOSSOM_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.FAIRYBLOSSOM)))));
+        patch(8, 8, ModBlocks.FAIRYBLOSSOM.getDefaultState()));
 
     register(context, NETHERTHORN_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(
-                Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.NETHERTHORN)),
-                BlockPredicate.matchingBlocks(new BlockPos(0, -1, 0), Blocks.NETHERRACK)
-            )
-        )
-    );
+        patch(8, 8, ModBlocks.NETHERTHORN.getDefaultState(),
+            BlockPredicate.matchingBlocks(BELOW, Blocks.NETHERRACK)));
 
     register(context, SKULKBUD_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(32, 6, 2,
-            PlacedFeatures.createEntry(
-                Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.SKULKBUD)),
-                // THE FIX: Check for air at current pos AND valid floor below
-                BlockPredicate.allOf(
-                    BlockPredicate.IS_AIR, // Current position must be empty
-                    BlockPredicate.matchingBlocks(new BlockPos(0, 1, 0), Blocks.AIR),
-                    BlockPredicate.matchingBlocks(new BlockPos(0, -1, 0), Blocks.DEEPSLATE, Blocks.SCULK)
-                )
-            )
-        )
-    );
+        patch(32, 6, ModBlocks.SKULKBUD.getDefaultState(),
+            BlockPredicate.matchingBlocks(ABOVE, Blocks.AIR),
+            BlockPredicate.matchingBlocks(BELOW, Blocks.DEEPSLATE, Blocks.SCULK)));
 
     register(context, CLOUDTOP_HEDGE_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.CLOUDTOP_HEDGE)))));
+        patch(8, 8, ModBlocks.CLOUDTOP_HEDGE.getDefaultState()));
 
     register(context, RIMESTAR_KEY, Feature.FLOWER,
         new RandomPatchFeatureConfig(8, 8, 2,
@@ -78,21 +59,13 @@ public class ModConfiguredFeatures {
                 new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.RIMESTAR)),
                 BlockPredicate.anyOf(
                     BlockPredicate.IS_AIR,
-                    BlockPredicate.matchingBlocks(Blocks.POWDER_SNOW)
-                )
-            )
-        )
-    );
+                    BlockPredicate.matchingBlocks(Blocks.POWDER_SNOW)))));
 
     register(context, CRYSTAL_CLUSTER_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.CRYSTAL_CLUSTER)))));
+        patch(8, 8, ModBlocks.CRYSTAL_CLUSTER.getDefaultState()));
 
     register(context, WITCHES_TONGUE_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.WITCHES_TONGUE)))));
+        patch(8, 8, ModBlocks.WITCHES_TONGUE.getDefaultState()));
 
     register(context, SIRENS_LURE_KEY, Feature.FLOWER,
         new RandomPatchFeatureConfig(8, 8, 2,
@@ -100,20 +73,24 @@ public class ModConfiguredFeatures {
                 Feature.SIMPLE_BLOCK,
                 new SimpleBlockFeatureConfig(BlockStateProvider.of(
                     ModBlocks.SIRENS_LURE.getDefaultState().with(Properties.WATERLOGGED, true))),
-                BlockPredicate.matchingBlocks(new BlockPos(0, -1, 0), Blocks.SAND, Blocks.GRAVEL, Blocks.DIRT)
-            )
-        )
-    );
+                BlockPredicate.allOf(
+                    BlockPredicate.matchingBlocks(Blocks.WATER),
+                    BlockPredicate.matchingBlocks(BELOW, Blocks.SAND, Blocks.GRAVEL, Blocks.DIRT)))));
 
     register(context, CORPSE_GRACE_KEY, Feature.FLOWER,
-        new RandomPatchFeatureConfig(8, 8, 2,
-            PlacedFeatures.createEntry(
-                Feature.SIMPLE_BLOCK,
-                new SimpleBlockFeatureConfig(BlockStateProvider.of(ModBlocks.CORPSE_GRACE)),
-                BlockPredicate.matchingBlocks(new BlockPos(0, -1, 0), Blocks.SOUL_SAND, Blocks.SOUL_SOIL)
-            )
-        )
-    );
+        patch(8, 8, ModBlocks.CORPSE_GRACE.getDefaultState(),
+            BlockPredicate.matchingBlocks(BELOW, Blocks.SOUL_SAND, Blocks.SOUL_SOIL)));
+  }
+
+  private static RandomPatchFeatureConfig patch(int tries, int spread, BlockState plant, BlockPredicate... also) {
+    List<BlockPredicate> conditions = new ArrayList<>();
+    conditions.add(BlockPredicate.IS_AIR);
+    conditions.addAll(List.of(also));
+    return new RandomPatchFeatureConfig(tries, spread, 2,
+        PlacedFeatures.createEntry(
+            Feature.SIMPLE_BLOCK,
+            new SimpleBlockFeatureConfig(BlockStateProvider.of(plant)),
+            BlockPredicate.allOf(conditions)));
   }
 
   public static RegistryKey<ConfiguredFeature<?, ?>> registerKey(String name) {

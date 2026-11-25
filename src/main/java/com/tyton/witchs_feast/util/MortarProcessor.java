@@ -1,7 +1,6 @@
 package com.tyton.witchs_feast.util;
 
 import com.tyton.witchs_feast.WitchsFeast;
-import net.minecraft.client.MinecraftClient;
 import net.minecraft.item.ItemStack;
 import net.minecraft.recipe.Recipe;
 import net.minecraft.util.Identifier;
@@ -35,7 +34,6 @@ public class MortarProcessor implements IComponentProcessor {
       try {
         int index = Integer.parseInt(key.substring(5));
         if (index < recipe.getIngredients().size()) {
-          // Return matching stacks array so it cycles if multiple items match
           return IVariable.from(recipe.getIngredients().get(index).getMatchingStacks());
         }
       } catch (NumberFormatException ignored) {}

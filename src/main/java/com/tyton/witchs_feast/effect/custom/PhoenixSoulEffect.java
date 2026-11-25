@@ -14,16 +14,12 @@ public class PhoenixSoulEffect extends StatusEffect {
 
   @Override
   public boolean canApplyUpdateEffect(int duration, int amplifier) {
-    // Return true to check the player's status every single tick
     return true;
   }
 
   @Override
   public void applyUpdateEffect(LivingEntity entity, int amplifier) {
-    // Check if the entity is in lava or currently on fire
     if (entity.isInLava() || entity.isOnFire()) {
-      // Heals 1/2 heart (1.0f) every tick.
-      // Adjust this value or use (amplifier + 1) for scaling.
       entity.heal(0.1f);
       entity.addStatusEffect(new StatusEffectInstance(StatusEffects.FIRE_RESISTANCE, 400, 0));
     }

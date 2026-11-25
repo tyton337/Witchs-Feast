@@ -18,11 +18,8 @@ public abstract class LivingEntityMixin {
   private void jockeyJumpCheck(CallbackInfo ci) {
     LivingEntity vehicle = (LivingEntity) (Object) this;
 
-    // Check if the passenger is a player with the Jockey effect
     if (vehicle.getFirstPassenger() instanceof PlayerEntity player) {
       if (player.hasStatusEffect(ModEffects.CHICKEN_JOCKEY)) {
-
-        // Use the Accessor to check the player's 'jumping' field
         if (((LivingEntityAccessor) player).isJumping() && vehicle.isOnGround()) {
           this.jump();
         }

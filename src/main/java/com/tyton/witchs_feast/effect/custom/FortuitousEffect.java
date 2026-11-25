@@ -10,6 +10,6 @@ public class FortuitousEffect extends StatusEffect {
 
   @Override
   public boolean canApplyUpdateEffect(int duration, int amplifier) {
-    return false; // No tick-based logic needed
+    return false;
   }
 }

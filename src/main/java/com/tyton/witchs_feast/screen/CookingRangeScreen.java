@@ -45,29 +45,17 @@ public class CookingRangeScreen extends HandledScreen<CookingRangeScreenHandler>
 
   private void renderFlame(DrawContext context, int x, int y) {
     if (handler.isBurning()) {
-      int k = getScaledBurnTime(); // Should return 0-13 pixels
-
-      // We draw the lit flame by cropping it from the top
-      // x + 84, y + 41: Your requested coordinates
-      // 176, 12 - k: The UV coordinates on your texture (usually 176, 0)
-      context.drawTexture(TEXTURE,
-          x + 84,           // GUI X
-          y + 41 + 12 - k,  // GUI Y (Moves up as it fills)
-          198,              // Texture U
-          12 - k,           // Texture V
-          14,               // Width
-          k + 1             // Height
-      );
+      int k = getScaledBurnTime();
+      context.drawTexture(TEXTURE, x + 84, y + 41 + 12 - k, 198, 12 - k, 14, k + 1);
     }
   }
 
   private int getScaledBurnTime() {
     int burnTime = this.handler.getBurnTime();
     int maxBurnTime = this.handler.getMaxBurnTime();
-    int pixels = 13; // Height of the flame texture in pixels
+    int pixels = 13;
 
     if (maxBurnTime != 0 && burnTime != 0) {
-      // Multiply by pixels first to avoid integer division rounding to zero
       return burnTime * pixels / maxBurnTime;
     }
     return 0;

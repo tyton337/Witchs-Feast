@@ -1,5 +1,6 @@
 package com.tyton.witchs_feast.block.entity.renderer;
 
+import com.tyton.witchs_feast.block.custom.CookingRangeBlock;
 import com.tyton.witchs_feast.block.entity.CookingRangeBlockEntity;
 import net.minecraft.client.render.OverlayTexture;
 import net.minecraft.client.render.RenderLayer;
@@ -20,7 +21,8 @@ public class CookingRangeBlockEntityRenderer implements BlockEntityRenderer<Cook
   public void render(CookingRangeBlockEntity entity, float tickDelta, MatrixStack matrices,
                      VertexConsumerProvider vertexConsumers, int light, int overlay) {
 
-    if (entity.isBurning()) {
+    // LIT is always in sync with the client; the block entity's own burn timer is not
+    if (entity.getWorld() != null && entity.getCachedState().get(CookingRangeBlock.LIT)) {
       VertexConsumer buffer = vertexConsumers.getBuffer(RenderLayer.getEntityCutout(FIRE_TEXTURE));
       int glowLight = 15728880;
       int totalFrames = 32;

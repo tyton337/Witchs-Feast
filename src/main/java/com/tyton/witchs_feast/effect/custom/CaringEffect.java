@@ -17,19 +17,16 @@ public class CaringEffect extends StatusEffect {
 
   @Override
   public void applyUpdateEffect(LivingEntity entity, int amplifier) {
-    // Only run on server
     if (entity.getWorld().isClient) return;
     ServerWorld world = (ServerWorld) entity.getWorld();
 
-    // Define radius
     double radius = 5.0;
     Box box = entity.getBoundingBox().expand(radius);
 
-    // Find nearby living entities
     List<LivingEntity> nearbyEntities = world.getEntitiesByClass(
         LivingEntity.class,
         box,
-        e -> e != entity // Don't heal yourself
+        e -> e != entity
     );
 
     for (LivingEntity nearbyEntity : nearbyEntities) {
@@ -41,7 +38,6 @@ public class CaringEffect extends StatusEffect {
 
   @Override
   public boolean canApplyUpdateEffect(int duration, int amplifier) {
-    // Apply every 20 ticks (1 second)
     return duration % 20 == 0;
   }
 }

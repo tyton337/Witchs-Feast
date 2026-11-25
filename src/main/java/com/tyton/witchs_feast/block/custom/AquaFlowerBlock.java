@@ -8,12 +8,13 @@ import net.minecraft.item.ItemPlacementContext;
 import net.minecraft.state.StateManager;
 import net.minecraft.state.property.Properties;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.BlockView;
+import net.minecraft.util.math.Direction;
+import net.minecraft.world.WorldAccess;
 import org.jetbrains.annotations.Nullable;
 
-public class AquaFlowerBlock extends FlowerBlock implements Waterloggable {
+public class AquaFlowerBlock extends HabitatFlowerBlock implements Waterloggable {
   public AquaFlowerBlock(Settings settings) {
-    super(StatusEffects.DOLPHINS_GRACE, 8, settings);
+    super(StatusEffects.DOLPHINS_GRACE, 8, settings, Blocks.SAND, Blocks.GRAVEL);
     this.setDefaultState(this.stateManager.getDefaultState().with(Properties.WATERLOGGED, false));
   }
 
@@ -35,9 +36,11 @@ public class AquaFlowerBlock extends FlowerBlock implements Waterloggable {
   }
 
   @Override
-  protected boolean canPlantOnTop(BlockState floor, BlockView world, BlockPos pos) {
-    return super.canPlantOnTop(floor, world, pos)
-        || floor.isOf(Blocks.SAND)
-        || floor.isOf(Blocks.GRAVEL);
+  public BlockState getStateForNeighborUpdate(BlockState state, Direction dir, BlockState neighbor,
+                                              WorldAccess world, BlockPos pos, BlockPos neighborPos) {
+    if (state.get(Properties.WATERLOGGED)) {
+      world.scheduleFluidTick(pos, Fluids.WATER, Fluids.WATER.getTickRate(world));
+    }
+    return super.getStateForNeighborUpdate(state, dir, neighbor, world, pos, neighborPos);
   }
 }

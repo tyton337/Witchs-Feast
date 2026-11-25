@@ -11,7 +11,7 @@ import net.minecraft.loot.context.LootContextParameters;
 public class FortuitousLootCondition implements LootCondition {
   @Override
   public LootConditionType getType() {
-    return null; // For 1.20.1 simplified logic
+    return null;
   }
 
   @Override

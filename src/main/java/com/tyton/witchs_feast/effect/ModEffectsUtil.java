@@ -24,19 +24,15 @@ import org.spongepowered.include.com.google.common.collect.ImmutableMap;
 
 public class ModEffectsUtil {
   public static void setupChickenJockeyEffect() {
-    //Chicken Jockey
     ServerLifecycleEvents.SERVER_STARTED.register(server -> {
       Scoreboard scoreboard = server.getScoreboard();
       if (scoreboard.getNullableObjective("jumps") == null) {
-        // Use the proper identifier for 1.20.1 jump statistics
-        scoreboard.addObjective("jumps",
-            ScoreboardCriterion.getOrCreateStatCriterion("minecraft.custom:minecraft.jump").get(),
-            Text.literal("jumps"),
+        scoreboard.addObjective("jumps", ScoreboardCriterion.getOrCreateStatCriterion(
+            "minecraft.custom:minecraft.jump").get(), Text.literal("jumps"),
             ScoreboardCriterion.RenderType.INTEGER);
       }
     });
     UseEntityCallback.EVENT.register((player, world, hand, entity, hitResult) -> {
-      // Check if player has the effect and entity is a chicken
       if (!world.isClient() && player.hasStatusEffect(ModEffects.CHICKEN_JOCKEY)) {
         if (entity instanceof ChickenEntity chicken && !chicken.hasPassengers()) {
           player.startRiding(chicken);
@@ -48,31 +44,19 @@ public class ModEffectsUtil {
   }
 
   public static void setupFortuitousEffect() {
-    //Fortuitous
-    LootTableEvents.MODIFY.register((resourceManager, lootManager, id, tableBuilder, source) -> {
+    LootTableEvents.MODIFY.register((
+        resourceManager, lootManager, id, tableBuilder, source) -> {
       if (id.equals(Blocks.DIAMOND_ORE.getLootTableId()) || id.equals(Blocks.DEEPSLATE_DIAMOND_ORE.getLootTableId())) {
-
-        // 1.20.1: Create EffectData using ANY ranges for amplifier, duration, etc.
-        // This signifies "we only care that the effect exists"
         EntityEffectPredicate.EffectData effectData = new EntityEffectPredicate.EffectData(
-            NumberRange.IntRange.ANY, // Amplifier
-            NumberRange.IntRange.ANY, // Duration
-            null,                     // Ambient
-            null                      // Visible
-        );
+            NumberRange.IntRange.ANY, NumberRange.IntRange.ANY, null, null);
 
         EntityEffectPredicate effectPredicate = new EntityEffectPredicate(
-            ImmutableMap.of(ModEffects.FORTUITOUS, effectData)
-        );
+            ImmutableMap.of(ModEffects.FORTUITOUS, effectData));
 
-        tableBuilder.pool(LootPool.builder()
-            .rolls(ConstantLootNumberProvider.create(1.0f))
+        tableBuilder.pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0f))
             .conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS,
                 EntityPredicate.Builder.create().effects(effectPredicate).build()))
-            .with(ItemEntry.builder(Items.DIAMOND))
-            // Adds bonus diamonds based on the player's Fortune level
-            .apply(ApplyBonusLootFunction.oreDrops(Enchantments.FORTUNE))
-        );
+            .with(ItemEntry.builder(Items.DIAMOND)).apply(ApplyBonusLootFunction.oreDrops(Enchantments.FORTUNE)));
       }
     });
   }

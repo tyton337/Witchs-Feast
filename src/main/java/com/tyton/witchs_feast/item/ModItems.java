@@ -170,7 +170,7 @@ public class ModItems {
     Field[] fields = ModItems.class.getFields();
     for (Field field : fields) {
       try {
-        Object obj = field.get(null); // Get static field value
+        Object obj = field.get(null);
         if (obj instanceof Item item) {
           if (item == ModItems.TAB_ICON || item == ModItems.ANDESITE_PESTLE ||
               item == ModItems.BASALT_PESTLE || item == ModItems.BLACKSTONE_PESTLE ||
@@ -198,21 +198,15 @@ public class ModItems {
     WitchsFeast.LOGGER.info("Registering Mod Items for {}", WitchsFeast.MOD_ID);
     ItemGroupEvents.modifyEntriesEvent(ItemGroups.FOOD_AND_DRINK).register(ModItems::addItemsToIngredientItemGroup);
     for (String meal : mealNames) {
-      // Get the vanilla or modded base component to "copy" from
       FoodComponent baseComponent = getBaseComponent(meal);
 
       for (String herb : HerbUtil.HERBS) {
         String idName = meal + "_" + herb;
         idName = idName.toLowerCase().replaceAll(" ", "_").replace("'","");
 
-        // 2. Build the specific FoodComponent for this variation
         if (baseComponent != null) {
           FoodComponent finalComponent = HerbUtil.appendEffect(herb, meal, baseComponent);
-
-          // 3. Create the Item instance using your custom class
           HerbMealItem item = new HerbMealItem(new FabricItemSettings().food(finalComponent), herb, meal);
-
-          // 4. Register and Put in Map
           Registry.register(Registries.ITEM, new Identifier(WitchsFeast.MOD_ID, idName), item);
           HERB_MEAL_VARIANTS.put(idName, item);
         }
