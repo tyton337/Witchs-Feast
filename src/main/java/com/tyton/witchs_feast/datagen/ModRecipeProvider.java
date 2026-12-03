@@ -42,8 +42,14 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     GRINDING(() -> ModRecipes.GRINDING_SERIALIZER);
 
     private final Supplier<RecipeSerializer<?>> serializer;
-    Station(Supplier<RecipeSerializer<?>> serializer) { this.serializer = serializer; }
-    RecipeSerializer<?> serializer() { return serializer.get(); }
+
+    Station(Supplier<RecipeSerializer<?>> serializer) {
+      this.serializer = serializer;
+    }
+
+    RecipeSerializer<?> serializer() {
+      return serializer.get();
+    }
   }
 
   public ModRecipeProvider(FabricDataOutput output) {
@@ -143,7 +149,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         .offerTo(exporter, new Identifier(getRecipeName(result)));
   }
 
-  private void addRoastingRecipes(Consumer<RecipeJsonProvider> exporter, ItemConvertible input, ItemConvertible output) {
+  private void addRoastingRecipes(Consumer<RecipeJsonProvider> exporter, ItemConvertible input,
+                                  ItemConvertible output) {
     offerSmelting(exporter, List.of(input), RecipeCategory.FOOD, output, 0.1f, 200, "food");
     offerFoodCookingRecipe(exporter, "smoking", RecipeSerializer.SMOKING, 100, input, output, 0.1f);
   }

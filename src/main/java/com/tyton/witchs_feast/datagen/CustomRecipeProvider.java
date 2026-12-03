@@ -16,11 +16,24 @@ public record CustomRecipeProvider(Identifier id, RecipeSerializer<?> serializer
   }
 
   @Override
-  public RecipeSerializer<?> getSerializer() { return serializer; }
+  public RecipeSerializer<?> getSerializer() {
+    return serializer;
+  }
 
   @Override
-  public Identifier getRecipeId() { return id; }
+  public Identifier getRecipeId() {
+    return id;
+  }
 
-  @Nullable @Override public JsonObject toAdvancementJson() { return null; }
-  @Nullable @Override public Identifier getAdvancementId() { return null; }
+  @Nullable
+  @Override
+  public JsonObject toAdvancementJson() {
+    return null;
+  }
+
+  @Nullable
+  @Override
+  public Identifier getAdvancementId() {
+    return null;
+  }
 }

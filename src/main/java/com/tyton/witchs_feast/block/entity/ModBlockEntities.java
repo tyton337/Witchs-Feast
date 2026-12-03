@@ -18,17 +18,28 @@ public class ModBlockEntities {
               ModBlockGroups.CUTTING_BOARDS.toArray(new Block[0])).build()
       );
 
-  public static final BlockEntityType<CuttingBoardBlockEntity> ACACIA_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> BAMBOO_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> BIRCH_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> CHERRY_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> CRIMSON_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> DARK_OAK_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> JUNGLE_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> MANGROVE_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> OAK_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> SPRUCE_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
-  public static final BlockEntityType<CuttingBoardBlockEntity> WARPED_CUTTING_BOARD_BLOCK_ENTITY = CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> ACACIA_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> BAMBOO_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> BIRCH_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> CHERRY_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> CRIMSON_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> DARK_OAK_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> JUNGLE_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> MANGROVE_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> OAK_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> SPRUCE_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
+  public static final BlockEntityType<CuttingBoardBlockEntity> WARPED_CUTTING_BOARD_BLOCK_ENTITY =
+      CUTTING_BOARD_BLOCK_ENTITY;
 
   public static final BlockEntityType<MortarBlockEntity> MORTAR_BLOCK_ENTITY =
       Registry.register(Registries.BLOCK_ENTITY_TYPE,

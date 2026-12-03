@@ -3,8 +3,14 @@
     {
       "type": "patchouli:image",
       "image": "minecraft:textures/gui/container/crafting_table.png",
-      "x": 22, "y": 18, "u": 29, "v": 16,
-      "width": 54, "height": 54, "texture_width": 256, "texture_height": 256
+      "x": 22,
+      "y": 18,
+      "u": 29,
+      "v": 16,
+      "width": 54,
+      "height": 54,
+      "texture_width": 256,
+      "texture_height": 256
     },
     {
       "type": "patchouli:item_stack",

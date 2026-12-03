@@ -36,7 +36,8 @@ public class MortarProcessor implements IComponentProcessor {
         if (index < recipe.getIngredients().size()) {
           return IVariable.from(recipe.getIngredients().get(index).getMatchingStacks());
         }
-      } catch (NumberFormatException ignored) {}
+      } catch (NumberFormatException ignored) {
+      }
     }
 
     if (key.equals("result")) {

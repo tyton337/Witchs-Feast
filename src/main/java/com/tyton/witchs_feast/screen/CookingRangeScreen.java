@@ -38,7 +38,7 @@ public class CookingRangeScreen extends HandledScreen<CookingRangeScreenHandler>
   }
 
   private void renderProgressArrow(DrawContext context, int x, int y) {
-    if(handler.isCrafting()) {
+    if (handler.isCrafting()) {
       context.drawTexture(TEXTURE, x + 81, y + 18, 176, 0, handler.getScaledProgress(), 16);
     }
   }

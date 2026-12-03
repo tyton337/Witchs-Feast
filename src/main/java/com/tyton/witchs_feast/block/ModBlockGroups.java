@@ -1,13 +1,16 @@
 package com.tyton.witchs_feast.block;
 
 import net.minecraft.block.Block;
+
 import java.util.List;
 
 
 public final class ModBlockGroups {
-  private ModBlockGroups() {}
+  private ModBlockGroups() {
+  }
 
-  public record PlantPair(Block plant, Block potted) {}
+  public record PlantPair(Block plant, Block potted) {
+  }
 
   public static final List<Block> COOKING_RANGES = List.of(
       ModBlocks.BLACK_BRICK_COOKING_RANGE, ModBlocks.RED_BRICK_COOKING_RANGE,

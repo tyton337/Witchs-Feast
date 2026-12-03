@@ -12,7 +12,8 @@ import java.util.Map;
  * blocks, datagen, the book and recipe viewers all use the same data instead of separate copies.
  */
 public final class StationRecipes {
-  private StationRecipes() {}
+  private StationRecipes() {
+  }
 
   public static final List<String> CHOPPING_IDS = List.of("chopped_apples", "chopped_beef", "chopped_beetroot",
       "chopped_bread", "chopped_carrots", "chopped_celery", "chopped_chicken", "chopped_cod", "chopped_garlic",
@@ -25,12 +26,16 @@ public final class StationRecipes {
   private static volatile Map<Item, Item> chopping;
   private static volatile Map<Item, Item> grinding;
 
-  /** The chopped version of this item, or null if the cutting board can't chop it. */
+  /**
+   * The chopped version of this item, or null if the cutting board can't chop it.
+   */
   public static Item choppingResult(Item input) {
     return chopping().get(input);
   }
 
-  /** The ground version of this item, or null if the mortar can't grind it. */
+  /**
+   * The ground version of this item, or null if the mortar can't grind it.
+   */
   public static Item grindingResult(Item input) {
     return grinding().get(input);
   }

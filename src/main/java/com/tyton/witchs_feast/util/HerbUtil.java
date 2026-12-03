@@ -20,8 +20,8 @@ public class HerbUtil {
         .saturationModifier(base.getSaturationModifier());
 
     base.getStatusEffects().forEach(pair -> builder.statusEffect(pair.getFirst(), pair.getSecond()));
-      List<StatusEffectInstance> newEffects = getEffects(herb, meal);
-      for (StatusEffectInstance newEffect: newEffects) builder.statusEffect(newEffect, 1.0f);
+    List<StatusEffectInstance> newEffects = getEffects(herb, meal);
+    for (StatusEffectInstance newEffect : newEffects) builder.statusEffect(newEffect, 1.0f);
     if (base.isAlwaysEdible()) builder.alwaysEdible();
     if (base.isMeat()) builder.meat();
     if (base.isSnack()) builder.snack();
@@ -31,7 +31,7 @@ public class HerbUtil {
 
   private static List<StatusEffectInstance> getEffects(String herb, String meal) {
     List<StatusEffectInstance> effects = new ArrayList<>();
-    switch(herb) {
+    switch (herb) {
       case "Far Realm Fern" -> {
         if (meal.equals("Savory Hand Pie")) effects.add(new StatusEffectInstance(ModEffects.SILENT, 2700));
         effects.add(new StatusEffectInstance(StatusEffects.INVISIBILITY, 2700));
@@ -49,7 +49,8 @@ public class HerbUtil {
         effects.add(new StatusEffectInstance(StatusEffects.LUCK, 1200));
       }
       case "Cloudtop Hedge" -> {
-        if (meal.equals("Roasted Stuffed Chicken")) effects.add(new StatusEffectInstance(ModEffects.CHICKEN_JOCKEY, 1200));
+        if (meal.equals("Roasted Stuffed Chicken"))
+          effects.add(new StatusEffectInstance(ModEffects.CHICKEN_JOCKEY, 1200));
         effects.add(new StatusEffectInstance(StatusEffects.SLOW_FALLING, 1200));
       }
       case "Rimestar" -> {
@@ -61,7 +62,8 @@ public class HerbUtil {
         effects.add(new StatusEffectInstance(StatusEffects.GLOWING, 3600));
       }
       case "Witches' Tongue" -> {
-        if (meal.equals("Hearty Lamb Stew")) effects.add(new StatusEffectInstance(ModEffects.WITCH, 1, 0, false, false, false));
+        if (meal.equals("Hearty Lamb Stew"))
+          effects.add(new StatusEffectInstance(ModEffects.WITCH, 1, 0, false, false, false));
         effects.add(new StatusEffectInstance(ModEffects.PURIFY, 1, 0, false, false, false));
       }
       case "Siren's Lure" -> {
@@ -77,17 +79,17 @@ public class HerbUtil {
   }
 
   public static Item getHerb(String id) {
-    return switch(id) {
-      case"far_realm_fern" -> ModBlocks.FAR_REALM_FERN.asItem();
-      case"fairyblossom" -> ModBlocks.FAIRYBLOSSOM.asItem();
-      case"netherthorn" -> ModBlocks.NETHERTHORN.asItem();
-      case"skulkbud" -> ModBlocks.SKULKBUD.asItem();
-      case"cloudtop_hedge" -> ModBlocks.CLOUDTOP_HEDGE.asItem();
-      case"rimestar" -> ModBlocks.RIMESTAR.asItem();
-      case"crystal_cluster" -> ModBlocks.CRYSTAL_CLUSTER.asItem();
-      case"witches_tongue" -> ModBlocks.WITCHES_TONGUE.asItem();
-      case"sirens_lure" -> ModBlocks.SIRENS_LURE.asItem();
-      case"corpse_grace" -> ModBlocks.CORPSE_GRACE.asItem();
+    return switch (id) {
+      case "far_realm_fern" -> ModBlocks.FAR_REALM_FERN.asItem();
+      case "fairyblossom" -> ModBlocks.FAIRYBLOSSOM.asItem();
+      case "netherthorn" -> ModBlocks.NETHERTHORN.asItem();
+      case "skulkbud" -> ModBlocks.SKULKBUD.asItem();
+      case "cloudtop_hedge" -> ModBlocks.CLOUDTOP_HEDGE.asItem();
+      case "rimestar" -> ModBlocks.RIMESTAR.asItem();
+      case "crystal_cluster" -> ModBlocks.CRYSTAL_CLUSTER.asItem();
+      case "witches_tongue" -> ModBlocks.WITCHES_TONGUE.asItem();
+      case "sirens_lure" -> ModBlocks.SIRENS_LURE.asItem();
+      case "corpse_grace" -> ModBlocks.CORPSE_GRACE.asItem();
       default -> null;
     };
   }

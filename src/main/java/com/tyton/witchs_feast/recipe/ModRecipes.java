@@ -13,7 +13,10 @@ public class ModRecipes {
   public static final RecipeType<CookingRangeRecipe> COOKING_RANGE_TYPE =
       Registry.register(Registries.RECIPE_TYPE, new Identifier(WitchsFeast.MOD_ID, "cooking_food_in_range"),
           new RecipeType<CookingRangeRecipe>() {
-            @Override public String toString() { return "cooking_food_in_range"; }
+            @Override
+            public String toString() {
+              return "cooking_food_in_range";
+            }
           });
 
   public static final RecipeSerializer<CookingRangeRecipe> COOKING_RANGE_SERIALIZER =
@@ -24,7 +27,9 @@ public class ModRecipes {
       Registry.register(Registries.RECIPE_TYPE, new Identifier(WitchsFeast.MOD_ID, "chopping_food"),
           new RecipeType<ChoppingRecipe>() {
             @Override
-            public String toString() { return "chopping_food"; }
+            public String toString() {
+              return "chopping_food";
+            }
           });
 
   public static final RecipeSerializer<ChoppingRecipe> CHOPPING_SERIALIZER =
@@ -34,7 +39,10 @@ public class ModRecipes {
   public static final RecipeType<GrindingRecipe> GRINDING_TYPE =
       Registry.register(Registries.RECIPE_TYPE, new Identifier(WitchsFeast.MOD_ID, "grinding_food"),
           new RecipeType<GrindingRecipe>() {
-            @Override public String toString() { return "grinding_food"; }
+            @Override
+            public String toString() {
+              return "grinding_food";
+            }
           });
 
   public static final RecipeSerializer<GrindingRecipe> GRINDING_SERIALIZER =
@@ -45,7 +53,9 @@ public class ModRecipes {
       Registry.register(Registries.RECIPE_TYPE, new Identifier(WitchsFeast.MOD_ID, "boiling_food"),
           new RecipeType<BoilingRecipe>() {
             @Override
-            public String toString() { return "boiling_food"; }
+            public String toString() {
+              return "boiling_food";
+            }
           });
 
   public static final RecipeSerializer<BoilingRecipe> BOILING_SERIALIZER =
@@ -56,7 +66,9 @@ public class ModRecipes {
       Registry.register(Registries.RECIPE_TYPE, new Identifier(WitchsFeast.MOD_ID, "mixing_food"),
           new RecipeType<MixingRecipe>() {
             @Override
-            public String toString() { return "mixing_food"; }
+            public String toString() {
+              return "mixing_food";
+            }
           });
 
   public static final RecipeSerializer<MixingRecipe> MIXING_SERIALIZER =

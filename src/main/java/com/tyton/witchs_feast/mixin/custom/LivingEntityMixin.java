@@ -12,7 +12,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(LivingEntity.class)
 public abstract class LivingEntityMixin {
 
-  @Shadow public abstract void jump();
+  @Shadow
+  public abstract void jump();
 
   @Inject(method = "tick", at = @At("TAIL"))
   private void jockeyJumpCheck(CallbackInfo ci) {

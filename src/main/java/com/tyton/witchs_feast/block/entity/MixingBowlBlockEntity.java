@@ -33,7 +33,9 @@ public class MixingBowlBlockEntity extends BlockEntity implements ExtendedScreen
   public int progress = 0;
   private int maxProgress = 72;
 
-  /** True while a mix is running. Synced to the client only when it changes, so animations can follow it. */
+  /**
+   * True while a mix is running. Synced to the client only when it changes, so animations can follow it.
+   */
   private boolean working = false;
 
   // The recipe is looked up when the ingredients change, not on every tick

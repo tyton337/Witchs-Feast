@@ -187,7 +187,8 @@ public class ModBlocks {
       new DeepDarkFlowerBlock(AbstractBlock.Settings.copy(Blocks.GRASS).nonOpaque().noCollision().luminance(state -> 10)));
   public static final Block POTTED_SKULKBUD = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "potted_skulkbud"),
-      new FlowerPotBlock(SKULKBUD, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque().luminance(state -> 10)));
+      new FlowerPotBlock(SKULKBUD,
+          FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque().luminance(state -> 10)));
   public static final Block CLOUDTOP_HEDGE = registerBlock("cloudtop_hedge",
       new FlowerBlock(StatusEffects.SLOW_FALLING, 10,
           FabricBlockSettings.copyOf(Blocks.ALLIUM).nonOpaque().noCollision()));

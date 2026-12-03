@@ -26,9 +26,15 @@ public class CookingRangeBlock extends StationBlock {
     WHITE_BRICK("white_brick");
 
     private final String name;
-    RangeVariant(String name) { this.name = name; }
+
+    RangeVariant(String name) {
+      this.name = name;
+    }
+
     @Override
-    public String asString() { return this.name; }
+    public String asString() {
+      return this.name;
+    }
   }
 
   public CookingRangeBlock(RangeVariant variant, Settings settings) {
@@ -59,7 +65,8 @@ public class CookingRangeBlock extends StationBlock {
 
   @Nullable
   @Override
-  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
+  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,
+                                                                BlockEntityType<T> type) {
     return serverTicker(world, type, ModBlockEntities.COOKING_RANGE_BLOCK_ENTITY,
         (w, pos, s, be) -> be.tick(w, pos, s));
   }

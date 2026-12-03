@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(MinecraftServer.class)
 public class WitchsFeastMixin {
-	@Inject(at = @At("HEAD"), method = "loadWorld")
-	private void init(CallbackInfo info) {
-	}
+  @Inject(at = @At("HEAD"), method = "loadWorld")
+  private void init(CallbackInfo info) {
+  }
 }

@@ -22,7 +22,8 @@ public class CuttingBoardScreenHandler extends ScreenHandler {
         new ArrayPropertyDelegate(3));
   }
 
-  public CuttingBoardScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity, PropertyDelegate arrayPropertyDelegate) {
+  public CuttingBoardScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity,
+                                   PropertyDelegate arrayPropertyDelegate) {
     super(ModScreenHandlers.CUTTING_BOARD_SCREEN_HANDLER, syncId);
     checkSize((Inventory) blockEntity, 3);
     this.inventory = (Inventory) blockEntity;
@@ -37,7 +38,7 @@ public class CuttingBoardScreenHandler extends ScreenHandler {
     addPlayerInventory(playerInventory);
     addPlayerHotbar(playerInventory);
 
-  addProperties(arrayPropertyDelegate);
+    addProperties(arrayPropertyDelegate);
   }
 
   public boolean isCrafting() {

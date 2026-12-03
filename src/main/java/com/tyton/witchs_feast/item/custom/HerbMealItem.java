@@ -23,6 +23,7 @@ import java.util.List;
 public class HerbMealItem extends Item {
   private final String herb;
   public final String meal;
+
   public HerbMealItem(Settings settings, String herb, String meal) {
     super(settings);
     this.herb = herb;
@@ -56,7 +57,8 @@ public class HerbMealItem extends Item {
     potionEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 1.5F, 1.0F);
     world.spawnEntity(potionEntity);
     world.playSound(null, user.getX(), user.getY(), user.getZ(),
-        SoundEvents.ENTITY_SPLASH_POTION_THROW, SoundCategory.PLAYERS, 0.5F, 0.4F / (world.getRandom().nextFloat() * 0.4F + 0.8F));
+        SoundEvents.ENTITY_SPLASH_POTION_THROW, SoundCategory.PLAYERS, 0.5F,
+        0.4F / (world.getRandom().nextFloat() * 0.4F + 0.8F));
   }
 
   private void applyInstantGrowth(World world, LivingEntity user) {

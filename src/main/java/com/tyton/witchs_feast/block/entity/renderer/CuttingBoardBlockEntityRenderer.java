@@ -107,7 +107,8 @@ public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<Cutt
       case NORTH -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(180));
       case WEST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
       case EAST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
-      default -> { }   // SOUTH needs no rotation
+      default -> {
+      }   // SOUTH needs no rotation
     }
   }
 }

@@ -11,6 +11,7 @@ import net.minecraft.util.Identifier;
 
 public class CookingPotScreen extends HandledScreen<CookingPotScreenHandler> {
   private static final Identifier TEXTURE = new Identifier(WitchsFeast.MOD_ID, "textures/gui/cooking_pot_gui.png");
+
   public CookingPotScreen(CookingPotScreenHandler handler, PlayerInventory inventory, Text title) {
     super(handler, inventory, title);
   }
@@ -36,7 +37,7 @@ public class CookingPotScreen extends HandledScreen<CookingPotScreenHandler> {
   }
 
   private void renderProgressArrow(DrawContext context, int x, int y) {
-    if(handler.isCrafting()) {
+    if (handler.isCrafting()) {
       context.drawTexture(TEXTURE, x + 90, y + 35, 176, 0, handler.getScaledProgress(), 16);
     }
   }

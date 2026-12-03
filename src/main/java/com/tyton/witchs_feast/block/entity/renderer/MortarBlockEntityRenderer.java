@@ -80,7 +80,9 @@ public class MortarBlockEntityRenderer implements BlockEntityRenderer<MortarBloc
     matrices.pop();
   }
 
-  /** One cached stack per mortar type, instead of a new ItemStack and a 13-step if chain every frame. */
+  /**
+   * One cached stack per mortar type, instead of a new ItemStack and a 13-step if chain every frame.
+   */
   private static ItemStack pestleFor(Block block) {
     if (PESTLES.isEmpty()) {
       PESTLES.put(ModBlocks.ANDESITE_MORTAR, new ItemStack(ModItems.ANDESITE_PESTLE));
@@ -104,9 +106,10 @@ public class MortarBlockEntityRenderer implements BlockEntityRenderer<MortarBloc
   private void applyRotation(MatrixStack matrices, Direction facing) {
     switch (facing) {
       case SOUTH -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(180));
-      case WEST  -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
-      case EAST  -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
-      default    -> { }
+      case WEST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
+      case EAST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
+      default -> {
+      }
     }
   }
 }

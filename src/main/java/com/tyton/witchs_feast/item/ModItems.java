@@ -153,7 +153,8 @@ public class ModItems {
   public static final Item ANDESITE_PESTLE = registerItem("andesite_pestle", new Item(new FabricItemSettings()));
   public static final Item BASALT_PESTLE = registerItem("basalt_pestle", new Item(new FabricItemSettings()));
   public static final Item BLACKSTONE_PESTLE = registerItem("blackstone_pestle", new Item(new FabricItemSettings()));
-  public static final Item DARK_PRISMARINE_PESTLE = registerItem("dark_prismarine_pestle", new Item(new FabricItemSettings()));
+  public static final Item DARK_PRISMARINE_PESTLE = registerItem("dark_prismarine_pestle",
+      new Item(new FabricItemSettings()));
   public static final Item DEEPSLATE_PESTLE = registerItem("deepslate_pestle", new Item(new FabricItemSettings()));
   public static final Item DIORITE_PESTLE = registerItem("diorite_pestle", new Item(new FabricItemSettings()));
   public static final Item ENDSTONE_PESTLE = registerItem("endstone_pestle", new Item(new FabricItemSettings()));
@@ -202,7 +203,7 @@ public class ModItems {
 
       for (String herb : HerbUtil.HERBS) {
         String idName = meal + "_" + herb;
-        idName = idName.toLowerCase().replaceAll(" ", "_").replace("'","");
+        idName = idName.toLowerCase().replaceAll(" ", "_").replace("'", "");
 
         if (baseComponent != null) {
           FoodComponent finalComponent = HerbUtil.appendEffect(herb, meal, baseComponent);

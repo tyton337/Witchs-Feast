@@ -42,7 +42,9 @@ public class CookingPotBlock extends StationBlock {
 
   @Nullable
   @Override
-  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
-    return checkType(type, ModBlockEntities.COOKING_POT_BLOCK_ENTITY, CookingPotBlockEntity::tick);   // both sides: client spawns the particles
+  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,
+                                                                BlockEntityType<T> type) {
+    return checkType(type, ModBlockEntities.COOKING_POT_BLOCK_ENTITY, CookingPotBlockEntity::tick);   // both sides:
+    // client spawns the particles
   }
 }

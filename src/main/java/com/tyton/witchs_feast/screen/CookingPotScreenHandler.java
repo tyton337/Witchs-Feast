@@ -17,11 +17,13 @@ public class CookingPotScreenHandler extends ScreenHandler {
   public final CookingPotBlockEntity blockEntity;
 
   public CookingPotScreenHandler(int syncId, PlayerInventory inventory, PacketByteBuf packetByteBuf) {
-    this(syncId, inventory, (CookingPotBlockEntity) inventory.player.getWorld().getBlockEntity(packetByteBuf.readBlockPos()),
+    this(syncId, inventory,
+        (CookingPotBlockEntity) inventory.player.getWorld().getBlockEntity(packetByteBuf.readBlockPos()),
         new ArrayPropertyDelegate(2));
   }
 
-  public CookingPotScreenHandler(int syncId, PlayerInventory playerInventory, Inventory inventory, PropertyDelegate propertyDelegate) {
+  public CookingPotScreenHandler(int syncId, PlayerInventory playerInventory, Inventory inventory,
+                                 PropertyDelegate propertyDelegate) {
     super(ModScreenHandlers.COOKING_POT_SCREEN_HANDLER, syncId);
     checkSize(inventory, 10);
     this.inventory = inventory;
@@ -38,7 +40,9 @@ public class CookingPotScreenHandler extends ScreenHandler {
     }
     this.addSlot(new Slot(inventory, 9, 124, 35) {
       @Override
-      public boolean canInsert(ItemStack stack) { return false; }
+      public boolean canInsert(ItemStack stack) {
+        return false;
+      }
     });
 
     addPlayerInventory(playerInventory);

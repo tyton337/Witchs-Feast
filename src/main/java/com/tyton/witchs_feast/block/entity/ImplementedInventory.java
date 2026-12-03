@@ -16,10 +16,12 @@ import java.util.List;
  * A simple {@code SidedInventory} implementation with only default methods + an item list getter.
  *
  * <h2>Reading and writing to tags</h2>
- * Use {@link Inventories#writeNbt(NbtCompound, DefaultedList)} and {@link Inventories#readNbt(NbtCompound, DefaultedList)}
+ * Use {@link Inventories#writeNbt(NbtCompound, DefaultedList)} and
+ * {@link Inventories#readNbt(NbtCompound, DefaultedList)}
  * on {@linkplain #getItems() the item list}.
- *
+ * <p>
  * License: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>
+ *
  * @author Juuz
  */
 @FunctionalInterface
@@ -78,9 +80,9 @@ public interface ImplementedInventory extends SidedInventory {
    *
    * <p>The default implementation returns true.
    *
-   * @param slot the slot
+   * @param slot  the slot
    * @param stack the stack
-   * @param side the side
+   * @param side  the side
    * @return true if the stack can be inserted
    */
   @Override
@@ -93,9 +95,9 @@ public interface ImplementedInventory extends SidedInventory {
    *
    * <p>The default implementation returns true.
    *
-   * @param slot the slot
+   * @param slot  the slot
    * @param stack the stack
-   * @param side the side
+   * @param side  the side
    * @return true if the stack can be extracted
    */
   @Override
@@ -149,7 +151,7 @@ public interface ImplementedInventory extends SidedInventory {
    * <p>(default implementation) If there are less items in the slot than what are requested,
    * takes all items in that slot.
    *
-   * @param slot the slot
+   * @param slot  the slot
    * @param count the item count
    * @return a stack
    */
@@ -182,7 +184,7 @@ public interface ImplementedInventory extends SidedInventory {
    * <p>If the stack is too big for this inventory ({@link Inventory#getMaxCountPerStack()}),
    * it gets resized to this inventory's maximum amount.
    *
-   * @param slot the slot
+   * @param slot  the slot
    * @param stack the stack
    */
   @Override

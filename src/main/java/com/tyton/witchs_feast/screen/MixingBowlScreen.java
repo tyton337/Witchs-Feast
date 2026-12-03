@@ -11,6 +11,7 @@ import net.minecraft.util.Identifier;
 
 public class MixingBowlScreen extends HandledScreen<MixingBowlScreenHandler> {
   private static final Identifier TEXTURE = new Identifier(WitchsFeast.MOD_ID, "textures/gui/mixing_bowl_gui.png");
+
   public MixingBowlScreen(MixingBowlScreenHandler handler, PlayerInventory inventory, Text title) {
     super(handler, inventory, title);
   }
@@ -36,7 +37,7 @@ public class MixingBowlScreen extends HandledScreen<MixingBowlScreenHandler> {
   }
 
   private void renderProgressArrow(DrawContext context, int x, int y) {
-    if(handler.isCrafting()) {
+    if (handler.isCrafting()) {
       context.drawTexture(TEXTURE, x + 90, y + 35, 176, 0, handler.getScaledProgress(), 16);
     }
   }

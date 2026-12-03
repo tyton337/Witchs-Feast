@@ -98,7 +98,8 @@ public class CraftingRecipeComponent implements ICustomComponent {
     }
     cache.put(item, Optional.empty());
     if (WARNED.add(item)) {
-      WitchsFeast.LOGGER.warn("CraftingRecipeComponent: no crafting recipe found that makes {}", Registries.ITEM.getId(item));
+      WitchsFeast.LOGGER.warn("CraftingRecipeComponent: no crafting recipe found that makes {}",
+          Registries.ITEM.getId(item));
     }
     return null;
   }

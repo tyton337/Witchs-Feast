@@ -77,6 +77,7 @@ public abstract class WitchCraftingRecipe implements Recipe<SimpleInventory> {
 
   @Override
   public abstract RecipeSerializer<?> getSerializer();
+
   @Override
   public abstract RecipeType<?> getType();
 

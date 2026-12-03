@@ -244,10 +244,15 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
       double z = pos.getZ() + 0.5;
 
       Direction facing = this.getCachedState().get(HorizontalFacingBlock.FACING);
-      if (facing == Direction.NORTH) { x += offset; }
-      else if (facing == Direction.SOUTH) { x -= offset; }
-      else if (facing == Direction.WEST) { z -= offset; }
-      else if (facing == Direction.EAST) { z += offset; }
+      if (facing == Direction.NORTH) {
+        x += offset;
+      } else if (facing == Direction.SOUTH) {
+        x -= offset;
+      } else if (facing == Direction.WEST) {
+        z -= offset;
+      } else if (facing == Direction.EAST) {
+        z += offset;
+      }
       x += (world.random.nextDouble() - 0.5) * 0.2;
       z += (world.random.nextDouble() - 0.5) * 0.2;
       world.addParticle(ParticleTypes.WITCH, x, y, z, 0.0, 0.1, 0.0);

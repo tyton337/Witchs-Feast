@@ -27,7 +27,8 @@ public class ModFoodComponents {
   public static final FoodComponent RabbitPotPie = new FoodComponent.Builder().hunger(8).saturationModifier(0.6f)
       .statusEffect(new StatusEffectInstance(StatusEffects.HEALTH_BOOST, 6000, 3), 1f)
       .alwaysEdible().meat().build();
-  public static final FoodComponent RoastedStuffedChicken = new FoodComponent.Builder().hunger(8).saturationModifier(1.3f)
+  public static final FoodComponent RoastedStuffedChicken =
+      new FoodComponent.Builder().hunger(8).saturationModifier(1.3f)
       .statusEffect(new StatusEffectInstance(StatusEffects.ABSORPTION, 1800), 1f)
       .alwaysEdible().meat().build();
   public static final FoodComponent SeafoodSalad = new FoodComponent.Builder().hunger(7).saturationModifier(1f)
@@ -101,7 +102,8 @@ public class ModFoodComponents {
       .build();
   public static final FoodComponent SunflowerKernels = new FoodComponent.Builder().hunger(1).saturationModifier(0.1f)
       .build();
-  public static final FoodComponent SunflowerKernelsRoasted = new FoodComponent.Builder().hunger(2).saturationModifier(0.4f)
+  public static final FoodComponent SunflowerKernelsRoasted =
+      new FoodComponent.Builder().hunger(2).saturationModifier(0.4f)
       .build();
   public static final FoodComponent SunflowerSeeds = new FoodComponent.Builder().hunger(1).saturationModifier(0.2f)
       .build();
@@ -109,5 +111,6 @@ public class ModFoodComponents {
       .build();
   public static final FoodComponent TomatoPaste = new FoodComponent.Builder().hunger(2).saturationModifier(0.1f)
       .build();
-  public static final FoodComponent WhippedCream = new FoodComponent.Builder().hunger(4).saturationModifier(0.2F).build();
+  public static final FoodComponent WhippedCream =
+      new FoodComponent.Builder().hunger(4).saturationModifier(0.2F).build();
 }

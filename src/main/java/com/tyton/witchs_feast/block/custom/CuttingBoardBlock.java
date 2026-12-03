@@ -27,7 +27,8 @@ public class CuttingBoardBlock extends StationBlock {
   // Runs on both sides: the server does the work, the client spawns the chopping particles
   @Nullable
   @Override
-  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
+  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,
+                                                                BlockEntityType<T> type) {
     return checkType(type, ModBlockEntities.CUTTING_BOARD_BLOCK_ENTITY, (w, pos, s, be) -> be.tick(w, pos, s));
   }
 }

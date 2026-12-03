@@ -85,11 +85,14 @@ public class MixingBowlBlockEntityRenderer implements BlockEntityRenderer<Mixing
     applyRotation(matrices, facing);
     matrices.multiply(RotationAxis.POSITIVE_X.rotationDegrees(90));
     matrices.scale(0.35f, 0.35f, 0.35f);
-    itemRenderer.renderItem(stack, ModelTransformationMode.FIXED, light, overlay, matrices, consumers, world, (int) seed);
+    itemRenderer.renderItem(stack, ModelTransformationMode.FIXED, light, overlay, matrices, consumers, world,
+        (int) seed);
     matrices.pop();
   }
 
-  /** A stable pseudo-random offset in [-0.15, 0.15] for each slot, with no object created per frame. */
+  /**
+   * A stable pseudo-random offset in [-0.15, 0.15] for each slot, with no object created per frame.
+   */
   private static float scatter(long seed, int slot, int axis) {
     long h = seed * 31L + slot * 1000L + axis * 7919L;
     h ^= (h >>> 33);
@@ -103,9 +106,10 @@ public class MixingBowlBlockEntityRenderer implements BlockEntityRenderer<Mixing
   private void applyRotation(MatrixStack matrices, Direction facing) {
     switch (facing) {
       case SOUTH -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(180));
-      case WEST  -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
-      case EAST  -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
-      default    -> { }
+      case WEST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
+      case EAST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
+      default -> {
+      }
     }
   }
 }

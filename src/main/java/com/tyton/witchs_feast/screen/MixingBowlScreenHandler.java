@@ -17,11 +17,13 @@ public class MixingBowlScreenHandler extends ScreenHandler {
   public final MixingBowlBlockEntity blockEntity;
 
   public MixingBowlScreenHandler(int syncId, PlayerInventory inventory, PacketByteBuf packetByteBuf) {
-    this(syncId, inventory, (MixingBowlBlockEntity) inventory.player.getWorld().getBlockEntity(packetByteBuf.readBlockPos()),
+    this(syncId, inventory,
+        (MixingBowlBlockEntity) inventory.player.getWorld().getBlockEntity(packetByteBuf.readBlockPos()),
         new ArrayPropertyDelegate(2));
   }
 
-  public MixingBowlScreenHandler(int syncId, PlayerInventory playerInventory, Inventory inventory, PropertyDelegate propertyDelegate) {
+  public MixingBowlScreenHandler(int syncId, PlayerInventory playerInventory, Inventory inventory,
+                                 PropertyDelegate propertyDelegate) {
     super(ModScreenHandlers.MIXING_BOWL_SCREEN_HANDLER, syncId);
     checkSize(inventory, 10);
     this.inventory = inventory;
@@ -37,7 +39,9 @@ public class MixingBowlScreenHandler extends ScreenHandler {
     }
     this.addSlot(new Slot(inventory, 9, 124, 35) {
       @Override
-      public boolean canInsert(ItemStack stack) { return false; }
+      public boolean canInsert(ItemStack stack) {
+        return false;
+      }
     });
 
     addPlayerInventory(playerInventory);

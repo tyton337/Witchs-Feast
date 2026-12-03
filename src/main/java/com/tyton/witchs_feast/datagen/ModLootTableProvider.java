@@ -40,15 +40,15 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     addDrop(ModBlocks.CELERY_CROP, cropDrop(ModBlocks.CELERY_CROP, ModItems.CELERY_SEEDS,
         ModItems.CELERY, CeleryCropBlock.AGE, 7, 1, 2, 2));
     addDrop(ModBlocks.HOT_PEPPER_CROP, cropDrop(ModBlocks.HOT_PEPPER_CROP, ModItems.HOT_PEPPER_SEEDS,
-        ModItems.HOT_PEPPER, HotPepperCropBlock.AGE,  7, 1, 2, 2));
+        ModItems.HOT_PEPPER, HotPepperCropBlock.AGE, 7, 1, 2, 2));
     addDrop(ModBlocks.LETTUCE_CROP, cropDrop(ModBlocks.LETTUCE_CROP, ModItems.LETTUCE_SEEDS,
         ModItems.LETTUCE, LettuceCropBlock.AGE, 7, 1, 2, 2));
     addDrop(ModBlocks.ONION_CROP, cropDrop(ModBlocks.ONION_CROP, ModItems.ONION_SEEDS,
-        ModItems.ONION, OnionCropBlock.AGE,   7, 1, 2, 2));
+        ModItems.ONION, OnionCropBlock.AGE, 7, 1, 2, 2));
     addDrop(ModBlocks.STRAWBERRY_CROP, cropDrop(ModBlocks.STRAWBERRY_CROP, ModItems.STRAWBERRY_SEEDS,
-        ModItems.STRAWBERRIES,  StrawberryCropBlock.AGE, 7, 3, 5, 3));
-    addDrop(ModBlocks.TOMATO_CROP,  cropDrop(ModBlocks.TOMATO_CROP,  ModItems.TOMATO_SEEDS,
-        ModItems.TOMATO, TomatoCropBlock.AGE,  8, 1, 2, 2));
+        ModItems.STRAWBERRIES, StrawberryCropBlock.AGE, 7, 3, 5, 3));
+    addDrop(ModBlocks.TOMATO_CROP, cropDrop(ModBlocks.TOMATO_CROP, ModItems.TOMATO_SEEDS,
+        ModItems.TOMATO, TomatoCropBlock.AGE, 8, 1, 2, 2));
     addDrop(ModBlocks.PARSNIP_CROP, cropDrop(ModBlocks.PARSNIP_CROP, null,
         ModItems.PARSNIP, TomatoCropBlock.AGE, 7, 1, 4, 3));
   }

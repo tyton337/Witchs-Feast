@@ -4,7 +4,6 @@
   "block.witchs_feast.sand_brick_cooking_range": "Sand Brick Cooking Range",
   "block.witchs_feast.stone_brick_cooking_range": "Stone Brick Cooking Range",
   "block.witchs_feast.white_brick_cooking_range": "White Brick Cooking Range",
-
   "block.witchs_feast.acacia_cutting_board": "Acacia Cutting Board",
   "block.witchs_feast.bamboo_cutting_board": "Bamboo Cutting Board",
   "block.witchs_feast.birch_cutting_board": "Birch Cutting Board",
@@ -16,7 +15,6 @@
   "block.witchs_feast.oak_cutting_board": "Oak Cutting Board",
   "block.witchs_feast.spruce_cutting_board": "Spruce Cutting Board",
   "block.witchs_feast.warped_cutting_board": "Warped Cutting Board",
-
   "block.witchs_feast.andesite_mortar": "Andesite Mortar & Pestle",
   "block.witchs_feast.basalt_mortar": "Basalt Mortar & Pestle",
   "block.witchs_feast.blackstone_mortar": "Blackstone Mortar & Pestle",
@@ -30,7 +28,6 @@
   "block.witchs_feast.quartz_mortar": "Quartz Mortar & Pestle",
   "block.witchs_feast.stone_mortar": "Stone Mortar & Pestle",
   "block.witchs_feast.tuff_mortar": "Tuff Mortar & Pestle",
-
   "block.witchs_feast.black_mixing_bowl": "Black Mixing Bowl",
   "block.witchs_feast.blue_mixing_bowl": "Blue Mixing Bowl",
   "block.witchs_feast.brown_mixing_bowl": "Brown Mixing Bowl",
@@ -48,9 +45,7 @@
   "block.witchs_feast.red_mixing_bowl": "Red Mixing Bowl",
   "block.witchs_feast.white_mixing_bowl": "White Mixing Bowl",
   "block.witchs_feast.yellow_mixing_bowl": "Yellow Mixing Bowl",
-
   "block.witchs_feast.cooking_pot": "Cooking Pot",
-
   "block.witchs_feast.far_realm_fern": "Far Realm Fern",
   "block.witchs_feast.fairyblossom": "Fairyblossom",
   "block.witchs_feast.netherthorn": "Netherthorn",
@@ -61,7 +56,6 @@
   "block.witchs_feast.witches_tongue": "Witches' Tongue",
   "block.witchs_feast.sirens_lure": "Siren's Lure",
   "block.witchs_feast.corpse_grace": "Corpse Grace",
-
   "effect.witchs_feast.caring": "Caring",
   "effect.witchs_feast.chicken_jockey": "Chicken Jockey",
   "effect.witchs_feast.fortuitous": "Fortuitous",
@@ -71,7 +65,6 @@
   "effect.witchs_feast.silent": "Silent",
   "effect.witchs_feast.swimming_in_air": "Swimming in Air",
   "effect.witchs_feast.xp_boost": "Experience Boost",
-
   "item.witchs_feast.apple_cider_pork_roast": "Apple Cider Pork Roast",
   "item.witchs_feast.apple_cider_pork_roast_far_realm_fern": "Apple Cider Pork Roast",
   "item.witchs_feast.apple_cider_pork_roast_fairyblossom": "Apple Cider Pork Roast",
@@ -83,7 +76,6 @@
   "item.witchs_feast.apple_cider_pork_roast_witches_tongue": "Apple Cider Pork Roast",
   "item.witchs_feast.apple_cider_pork_roast_sirens_lure": "Apple Cider Pork Roast",
   "item.witchs_feast.apple_cider_pork_roast_corpse_grace": "Apple Cider Pork Roast",
-
   "item.witchs_feast.fairy_salad": "Fairy Salad",
   "item.witchs_feast.fairy_salad_far_realm_fern": "Fairy Salad",
   "item.witchs_feast.fairy_salad_fairyblossom": "Fairy Salad",
@@ -95,7 +87,6 @@
   "item.witchs_feast.fairy_salad_witches_tongue": "Fairy Salad",
   "item.witchs_feast.fairy_salad_sirens_lure": "Fairy Salad",
   "item.witchs_feast.fairy_salad_corpse_grace": "Fairy Salad",
-
   "item.witchs_feast.hearty_lamb_stew": "Hearty Lamb Stew",
   "item.witchs_feast.hearty_lamb_stew_far_realm_fern": "Hearty Lamb Stew",
   "item.witchs_feast.hearty_lamb_stew_fairyblossom": "Hearty Lamb Stew",
@@ -107,7 +98,6 @@
   "item.witchs_feast.hearty_lamb_stew_witches_tongue": "Hearty Lamb Stew",
   "item.witchs_feast.hearty_lamb_stew_sirens_lure": "Hearty Lamb Stew",
   "item.witchs_feast.hearty_lamb_stew_corpse_grace": "Hearty Lamb Stew",
-
   "item.witchs_feast.hot_dragon_pie": "Hot Dragon Pie",
   "item.witchs_feast.hot_dragon_pie_far_realm_fern": "Hot Dragon Pie",
   "item.witchs_feast.hot_dragon_pie_fairyblossom": "Hot Dragon Pie",
@@ -119,7 +109,6 @@
   "item.witchs_feast.hot_dragon_pie_witches_tongue": "Hot Dragon Pie",
   "item.witchs_feast.hot_dragon_pie_sirens_lure": "Hot Dragon Pie",
   "item.witchs_feast.hot_dragon_pie_corpse_grace": "Hot Dragon Pie",
-
   "item.witchs_feast.royal_bounty": "Royal Bounty",
   "item.witchs_feast.royal_bounty_far_realm_fern": "Royal Bounty",
   "item.witchs_feast.royal_bounty_fairyblossom": "Royal Bounty",
@@ -131,7 +120,6 @@
   "item.witchs_feast.royal_bounty_witches_tongue": "Royal Bounty",
   "item.witchs_feast.royal_bounty_sirens_lure": "Royal Bounty",
   "item.witchs_feast.royal_bounty_corpse_grace": "Royal Bounty",
-
   "item.witchs_feast.rabbit_pot_pie": "Rabbit Pot Pie",
   "item.witchs_feast.rabbit_pot_pie_far_realm_fern": "Rabbit Pot Pie",
   "item.witchs_feast.rabbit_pot_pie_fairyblossom": "Rabbit Pot Pie",
@@ -143,7 +131,6 @@
   "item.witchs_feast.rabbit_pot_pie_witches_tongue": "Rabbit Pot Pie",
   "item.witchs_feast.rabbit_pot_pie_sirens_lure": "Rabbit Pot Pie",
   "item.witchs_feast.rabbit_pot_pie_corpse_grace": "Rabbit Pot Pie",
-
   "item.witchs_feast.roasted_stuffed_chicken": "Roasted Stuffed Chicken",
   "item.witchs_feast.roasted_stuffed_chicken_far_realm_fern": "Roasted Stuffed Chicken",
   "item.witchs_feast.roasted_stuffed_chicken_fairyblossom": "Roasted Stuffed Chicken",
@@ -155,7 +142,6 @@
   "item.witchs_feast.roasted_stuffed_chicken_witches_tongue": "Roasted Stuffed Chicken",
   "item.witchs_feast.roasted_stuffed_chicken_sirens_lure": "Roasted Stuffed Chicken",
   "item.witchs_feast.roasted_stuffed_chicken_corpse_grace": "Roasted Stuffed Chicken",
-
   "item.witchs_feast.savory_hand_pie": "Savory Hand Pie",
   "item.witchs_feast.savory_hand_pie_far_realm_fern": "Savory Hand Pie",
   "item.witchs_feast.savory_hand_pie_fairyblossom": "Savory Hand Pie",
@@ -167,7 +153,6 @@
   "item.witchs_feast.savory_hand_pie_witches_tongue": "Savory Hand Pie",
   "item.witchs_feast.savory_hand_pie_sirens_lure": "Savory Hand Pie",
   "item.witchs_feast.savory_hand_pie_corpse_grace": "Savory Hand Pie",
-
   "item.witchs_feast.seafood_salad": "Seafood Salad",
   "item.witchs_feast.seafood_salad_far_realm_fern": "Seafood Salad",
   "item.witchs_feast.seafood_salad_fairyblossom": "Seafood Salad",
@@ -179,7 +164,6 @@
   "item.witchs_feast.seafood_salad_witches_tongue": "Seafood Salad",
   "item.witchs_feast.seafood_salad_sirens_lure": "Seafood Salad",
   "item.witchs_feast.seafood_salad_corpse_grace": "Seafood Salad",
-
   "item.witchs_feast.sweet_berry_cream_pie": "Sweet Berry Cream Pie",
   "item.witchs_feast.sweet_berry_cream_pie_far_realm_fern": "Sweet Berry Cream Pie",
   "item.witchs_feast.sweet_berry_cream_pie_fairyblossom": "Sweet Berry Cream Pie",
@@ -191,7 +175,6 @@
   "item.witchs_feast.sweet_berry_cream_pie_witches_tongue": "Sweet Berry Cream Pie",
   "item.witchs_feast.sweet_berry_cream_pie_sirens_lure": "Sweet Berry Cream Pie",
   "item.witchs_feast.sweet_berry_cream_pie_corpse_grace": "Sweet Berry Cream Pie",
-
   "item.witchs_feast.apple_cider": "Apple Cider",
   "item.witchs_feast.celery": "Celery",
   "item.witchs_feast.celery_seeds": "Celery Seeds",
@@ -230,14 +213,13 @@
   "item.witchs_feast.strawberry_seeds": "Strawberry Seeds",
   "item.witchs_feast.strawberries_sliced": "Sliced Strawberries",
   "item.witchs_feast.sunflower_kernels": "Sunflower Kernels",
-  "item.witchs_feast.sunflower_kernels_roasted":  "Roasted Sunflower Kernels",
+  "item.witchs_feast.sunflower_kernels_roasted": "Roasted Sunflower Kernels",
   "item.witchs_feast.sunflower_seeds": "Sunflower Seeds",
   "item.witchs_feast.squid_tentacle": "Squid Tentacle",
   "item.witchs_feast.tomato": "Tomato",
   "item.witchs_feast.tomato_paste": "Tomato Paste",
   "item.witchs_feast.tomato_seeds": "Tomato Seeds",
   "item.witchs_feast.whipped_cream": "Whipped Cream",
-
   "item.witchs_feast.wooden_knife": "Wooden Knife",
   "item.witchs_feast.stone_knife": "Stone Knife",
   "item.witchs_feast.copper_knife": "Copper Knife",
@@ -245,7 +227,6 @@
   "item.witchs_feast.golden_knife": "Golden Knife",
   "item.witchs_feast.diamond_knife": "Diamond Knife",
   "item.witchs_feast.netherite_knife": "Netherite Knife",
-
   "itemgroup.witchs_feast.the_witchs_feast": "The Witch's Feast",
   "tooltip.witchs_feast.prepared_with": "Prepared with:"
 }

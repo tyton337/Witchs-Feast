@@ -31,7 +31,9 @@ import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
 public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreenHandlerFactory, ImplementedInventory {
-  /** Ticks for the spoon to go once around the pot; the renderer and the particles share it. */
+  /**
+   * Ticks for the spoon to go once around the pot; the renderer and the particles share it.
+   */
   public static final float STIR_PERIOD = 24f;
 
   private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(10, ItemStack.EMPTY);
@@ -183,7 +185,9 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
     }
   }
 
-  /** Steam-like trail behind the spoon. Runs every tick on the client, so the rate doesn't depend on FPS. */
+  /**
+   * Steam-like trail behind the spoon. Runs every tick on the client, so the rate doesn't depend on FPS.
+   */
   private static void clientTick(World world, BlockPos pos, BlockState state) {
     if (!state.get(CookingPotBlock.IS_STIRRING) || world.random.nextFloat() >= 0.3f) return;
     float angle = (world.getTime() % STIR_PERIOD) / STIR_PERIOD * (float) (Math.PI * 2.0) - 0.4f;

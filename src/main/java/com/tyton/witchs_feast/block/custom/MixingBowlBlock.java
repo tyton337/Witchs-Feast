@@ -36,9 +36,15 @@ public class MixingBowlBlock extends StationBlock {
     YELLOW("yellow");
 
     private final String name;
-    BowlVariant(String name) { this.name = name; }
+
+    BowlVariant(String name) {
+      this.name = name;
+    }
+
     @Override
-    public String asString() { return this.name; }
+    public String asString() {
+      return this.name;
+    }
   }
 
   public MixingBowlBlock(BowlVariant variant, Settings settings) {
@@ -52,7 +58,9 @@ public class MixingBowlBlock extends StationBlock {
 
   @Nullable
   @Override
-  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
-    return checkType(type, ModBlockEntities.MIXING_BOWL_BLOCK_ENTITY, MixingBowlBlockEntity::tick);   // both sides: client spawns the particles
+  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,
+                                                                BlockEntityType<T> type) {
+    return checkType(type, ModBlockEntities.MIXING_BOWL_BLOCK_ENTITY, MixingBowlBlockEntity::tick);   // both sides:
+    // client spawns the particles
   }
 }

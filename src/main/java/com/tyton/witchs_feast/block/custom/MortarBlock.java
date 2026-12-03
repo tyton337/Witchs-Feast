@@ -26,7 +26,9 @@ public class MortarBlock extends StationBlock {
 
   @Nullable
   @Override
-  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state, BlockEntityType<T> type) {
-    return checkType(type, ModBlockEntities.MORTAR_BLOCK_ENTITY, (w, pos, s, be) -> be.tick(w, pos, s));   // both sides: client spawns the particles
+  public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,
+                                                                BlockEntityType<T> type) {
+    return checkType(type, ModBlockEntities.MORTAR_BLOCK_ENTITY, (w, pos, s, be) -> be.tick(w, pos, s));   // both
+    // sides: client spawns the particles
   }
 }

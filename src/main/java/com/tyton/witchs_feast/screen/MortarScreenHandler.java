@@ -22,7 +22,8 @@ public class MortarScreenHandler extends ScreenHandler {
         new ArrayPropertyDelegate(2));
   }
 
-  public MortarScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity, PropertyDelegate arrayPropertyDelegate) {
+  public MortarScreenHandler(int syncId, PlayerInventory playerInventory, BlockEntity blockEntity,
+                             PropertyDelegate arrayPropertyDelegate) {
     super(ModScreenHandlers.MORTAR_SCREEN_HANDLER, syncId);
     checkSize((Inventory) blockEntity, 2);
     this.inventory = (Inventory) blockEntity;

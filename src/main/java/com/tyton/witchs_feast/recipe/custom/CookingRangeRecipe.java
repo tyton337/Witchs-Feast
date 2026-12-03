@@ -19,9 +19,14 @@ public class CookingRangeRecipe extends WitchCraftingRecipe {
   }
 
   @Override
-  public RecipeSerializer<?> getSerializer() { return ModRecipes.COOKING_RANGE_SERIALIZER; }
+  public RecipeSerializer<?> getSerializer() {
+    return ModRecipes.COOKING_RANGE_SERIALIZER;
+  }
+
   @Override
-  public RecipeType<?> getType() { return ModRecipes.COOKING_RANGE_TYPE; }
+  public RecipeType<?> getType() {
+    return ModRecipes.COOKING_RANGE_TYPE;
+  }
 
   @Override
   public boolean matches(SimpleInventory inventory, World world) {

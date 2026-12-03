@@ -9,7 +9,8 @@
       "title": "Apple Cider",
       "text": "Boil 4 apples in a Cooking Pot over a fire or Cooking Range.",
       "anchor": "apple_cider"
-    },{
+    },
+    {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:chopped_apples,witchs_feast:chopped_beef,witchs_feast:chopped_beetroot,witchs_feast:chopped_bread,witchs_feast:chopped_carrots,witchs_feast:chopped_celery,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_garlic,witchs_feast:chopped_lettuce,witchs_feast:chopped_mutton,witchs_feast:chopped_onions,witchs_feast:chopped_parsnips,witchs_feast:chopped_porkchop,witchs_feast:chopped_potatoes,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon,witchs_feast:chopped_tomatoes,witchs_feast:hot_pepper_sliced,witchs_feast:strawberries_sliced",
       "title": "Chopped Ingredients",

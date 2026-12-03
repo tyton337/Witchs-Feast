@@ -20,14 +20,12 @@ public class CookingRecipeUtil {
       if (hasRoastedStuffedChicken(inv)) return new ItemStack(ModItems.ROASTED_STUFFED_CHICKEN);
       if (hasSavoryHandPie(inv)) return new ItemStack(ModItems.SAVORY_HAND_PIE);
       if (hasSweetBerryCreamPie(inv)) return new ItemStack(ModItems.SWEET_BERRY_CREAM_PIE);
-    }
-    else if (block instanceof MixingBowlBlock) {
+    } else if (block instanceof MixingBowlBlock) {
       if (hasDough(inv)) return new ItemStack(ModItems.DOUGH);
       if (hasFairySalad(inv)) return new ItemStack(ModItems.FAIRY_SALAD);
       if (hasMashedPotatoes(inv)) return new ItemStack(ModItems.MASHED_POTATOES);
       if (hasWhippedCream(inv)) return new ItemStack(ModItems.WHIPPED_CREAM);
-    }
-    else if (block instanceof CookingPotBlock) {
+    } else if (block instanceof CookingPotBlock) {
       if (hasAppleCider(inv)) return new ItemStack(ModItems.APPLE_CIDER);
       if (hasHeartyLambStew(inv)) return new ItemStack(ModItems.HEARTY_LAMB_STEW);
       if (hasRoyalBounty(inv)) return new ItemStack(ModItems.ROYAL_BOUNTY);
@@ -138,7 +136,8 @@ public class CookingRecipeUtil {
   }
 
   public static List<Item> getRoyalBounty() {
-    return List.of(Items.BOWL, Items.COOKED_BEEF, Items.GOLDEN_APPLE, Items.GOLDEN_CARROT, Items.GLISTERING_MELON_SLICE);
+    return List.of(Items.BOWL, Items.COOKED_BEEF, Items.GOLDEN_APPLE, Items.GOLDEN_CARROT,
+        Items.GLISTERING_MELON_SLICE);
   }
 
   private static boolean hasRoyalBounty(DefaultedList<ItemStack> inv) {
@@ -243,7 +242,7 @@ public class CookingRecipeUtil {
   }
 
   public static Item getRecipe(String id) {
-    return switch(id) {
+    return switch (id) {
       case "apple_cider_pork_roast" -> ModItems.APPLE_CIDER_PORK_ROAST;
       case "chopped_apples" -> ModItems.CHOPPED_APPLES;
       case "chopped_beef" -> ModItems.CHOPPED_BEEF;
@@ -284,7 +283,7 @@ public class CookingRecipeUtil {
   }
 
   public static List<Item> getRecipeIngredients(String id) {
-    return switch(id) {
+    return switch (id) {
       case "apple_cider_pork_roast" -> getAppleCiderPorkRoast();
       case "chopped_apples" -> List.of(Items.APPLE);
       case "chopped_beef" -> List.of(Items.BEEF);

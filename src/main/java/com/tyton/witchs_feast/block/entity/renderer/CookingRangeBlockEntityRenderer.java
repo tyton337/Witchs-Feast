@@ -15,7 +15,8 @@ import org.joml.Matrix4f;
 public class CookingRangeBlockEntityRenderer implements BlockEntityRenderer<CookingRangeBlockEntity> {
   private static final Identifier FIRE_TEXTURE = new Identifier("witchs_feast", "textures/block/fire_static.png");
 
-  public CookingRangeBlockEntityRenderer(BlockEntityRendererFactory.Context ctx) {}
+  public CookingRangeBlockEntityRenderer(BlockEntityRendererFactory.Context ctx) {
+  }
 
   @Override
   public void render(CookingRangeBlockEntity entity, float tickDelta, MatrixStack matrices,

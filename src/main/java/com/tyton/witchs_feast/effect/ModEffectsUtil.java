@@ -28,7 +28,7 @@ public class ModEffectsUtil {
       Scoreboard scoreboard = server.getScoreboard();
       if (scoreboard.getNullableObjective("jumps") == null) {
         scoreboard.addObjective("jumps", ScoreboardCriterion.getOrCreateStatCriterion(
-            "minecraft.custom:minecraft.jump").get(), Text.literal("jumps"),
+                "minecraft.custom:minecraft.jump").get(), Text.literal("jumps"),
             ScoreboardCriterion.RenderType.INTEGER);
       }
     });

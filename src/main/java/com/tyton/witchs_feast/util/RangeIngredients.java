@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.registry.FuelRegistry;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
+
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
@@ -12,7 +13,8 @@ import java.util.Set;
 
 
 public final class RangeIngredients {
-  private RangeIngredients() {}
+  private RangeIngredients() {
+  }
 
   private static final List<String> RANGE_MEALS = List.of("apple_cider_pork_roast", "hot_dragon_pie",
       "savory_hand_pie", "rabbit_pot_pie", "roasted_stuffed_chicken", "sweet_berry_cream_pie");

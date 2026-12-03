@@ -43,10 +43,10 @@ public class ModModelProvider extends FabricModelProvider {
 
   @Override
   public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
-    blockStateModelGenerator.registerCrop(ModBlocks.CELERY_CROP, CeleryCropBlock.AGE, 0,1,2,3,4,5,6,7);
-    blockStateModelGenerator.registerCrop(ModBlocks.HOT_PEPPER_CROP, HotPepperCropBlock.AGE, 0,1,2,3,4,5,6,7);
-    blockStateModelGenerator.registerCrop(ModBlocks.PARSNIP_CROP, ParsnipCropBlock.AGE, 0,0,1,1,2,2,3,3);
-    blockStateModelGenerator.registerCrop(ModBlocks.STRAWBERRY_CROP, StrawberryCropBlock.AGE, 0,1,2,3,4,5,6,7);
+    blockStateModelGenerator.registerCrop(ModBlocks.CELERY_CROP, CeleryCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
+    blockStateModelGenerator.registerCrop(ModBlocks.HOT_PEPPER_CROP, HotPepperCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
+    blockStateModelGenerator.registerCrop(ModBlocks.PARSNIP_CROP, ParsnipCropBlock.AGE, 0, 0, 1, 1, 2, 2, 3, 3);
+    blockStateModelGenerator.registerCrop(ModBlocks.STRAWBERRY_CROP, StrawberryCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
 
 
     for (Block block : ModBlockGroups.CUTTING_BOARDS) registerRotatedWithItem(blockStateModelGenerator, block);
@@ -62,7 +62,8 @@ public class ModModelProvider extends FabricModelProvider {
     registerCookingPot(blockStateModelGenerator);
 
     for (ModBlockGroups.PlantPair pair : ModBlockGroups.POTTED_PLANTS) {
-      Identifier model = Models.FLOWER_POT_CROSS.upload(pair.potted(), TextureMap.plant(pair.plant()), blockStateModelGenerator.modelCollector);
+      Identifier model = Models.FLOWER_POT_CROSS.upload(pair.potted(), TextureMap.plant(pair.plant()),
+          blockStateModelGenerator.modelCollector);
       blockStateModelGenerator.blockStateCollector.accept(BlockStateModelGenerator.createSingletonBlockState(pair.potted(), model));
     }
   }
@@ -83,8 +84,8 @@ public class ModModelProvider extends FabricModelProvider {
   }
 
   private static void registerCookingPot(BlockStateModelGenerator g) {
-    Identifier emptyPot    = new Identifier(WitchsFeast.MOD_ID, "block/cooking_pot");
-    Identifier fullPot     = new Identifier(WitchsFeast.MOD_ID, "block/cooking_pot_full");
+    Identifier emptyPot = new Identifier(WitchsFeast.MOD_ID, "block/cooking_pot");
+    Identifier fullPot = new Identifier(WitchsFeast.MOD_ID, "block/cooking_pot_full");
     Identifier stirringPot = new Identifier(WitchsFeast.MOD_ID, "block/cooking_pot_stirring");
 
     g.blockStateCollector.accept(
@@ -99,10 +100,10 @@ public class ModModelProvider extends FabricModelProvider {
 
   private static VariantSettings.Rotation rotationFor(Direction facing) {
     return switch (facing) {
-      case EAST  -> VariantSettings.Rotation.R90;
+      case EAST -> VariantSettings.Rotation.R90;
       case SOUTH -> VariantSettings.Rotation.R180;
-      case WEST  -> VariantSettings.Rotation.R270;
-      default    -> VariantSettings.Rotation.R0;
+      case WEST -> VariantSettings.Rotation.R270;
+      default -> VariantSettings.Rotation.R0;
     };
   }
 

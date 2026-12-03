@@ -75,7 +75,9 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
       }
 
       @Override
-      public int size() { return 4; }
+      public int size() {
+        return 4;
+      }
     };
   }
 
@@ -137,7 +139,9 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
   }
 
   @Override
-  public NbtCompound toInitialChunkDataNbt() { return createNbt(); }
+  public NbtCompound toInitialChunkDataNbt() {
+    return createNbt();
+  }
 
   @Nullable
   @Override

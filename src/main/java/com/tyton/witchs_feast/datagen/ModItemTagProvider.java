@@ -7,7 +7,8 @@ import net.minecraft.registry.RegistryWrapper;
 import java.util.concurrent.CompletableFuture;
 
 public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
-  public ModItemTagProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> completableFuture) {
+  public ModItemTagProvider(FabricDataOutput output,
+                            CompletableFuture<RegistryWrapper.WrapperLookup> completableFuture) {
     super(output, completableFuture);
   }
 
