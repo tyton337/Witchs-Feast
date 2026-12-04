@@ -31,6 +31,5 @@ public class ParsnipCropBlock extends CropBlock {
   @Override
   public VoxelShape getOutlineShape(BlockState state, BlockView world, BlockPos pos, ShapeContext context) {
     return AGE_TO_SHAPE[this.getAge(state)];
-    Blocks.WATER
   }
 }
