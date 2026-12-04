@@ -25,6 +25,12 @@ repositories {
     // See https://docs.gradle.org/current/userguide/declaring_repositories.html
     // for more information about repositories.
     maven { url 'https://maven.blamejared.com' }
+    maven {
+        url 'https://modrinth.com'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
 }
 
 fabricApi {
