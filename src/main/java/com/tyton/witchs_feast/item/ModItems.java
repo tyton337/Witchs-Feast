@@ -90,8 +90,11 @@ public class ModItems {
       new Item(new FabricItemSettings().food(ModFoodComponents.ChoppedTomatoes)));
   public static final Item DOUGH = registerItem("dough", new Item(new FabricItemSettings()));
   public static final Item FLOUR = registerItem("flour", new Item(new FabricItemSettings()));
-  public static final Item GARLIC = registerItem("garlic",
-      new Item(new FabricItemSettings().food(ModFoodComponents.Garlic)));
+  public static final Item GARLIC = registerItem("garlic", new Item(new FabricItemSettings()));
+  public static final Item GARLIC_CLOVE = registerItem("garlic_clove",
+      new AliasedBlockItem(ModBlocks.GARLIC_CROP, new FabricItemSettings().food(ModFoodComponents.GarlicClove)));
+  public static final Item GARLIC_CLOVE_ROASTED = registerItem("garlic_clove_roasted",
+      new Item(new FabricItemSettings().food(ModFoodComponents.GarlicCloveRoasted)));
   public static final Item HOT_PEPPER = registerItem("hot_pepper",
       new Item(new FabricItemSettings().food(ModFoodComponents.HotPepper)));
   public static final Item HOT_PEPPER_SEEDS = registerItem("hot_pepper_seeds",

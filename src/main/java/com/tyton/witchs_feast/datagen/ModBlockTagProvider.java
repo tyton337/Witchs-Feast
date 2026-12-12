@@ -18,12 +18,9 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
   @Override
   protected void configure(RegistryWrapper.WrapperLookup wrapperLookup) {
-    // Ranges, mortars and the pot copy stone, which needs a pickaxe to drop anything
     for (Block block : ModBlockGroups.COOKING_RANGES) getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE).add(block);
     for (Block block : ModBlockGroups.MORTARS) getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE).add(block);
     getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE).add(ModBlocks.COOKING_POT);
-
-    // Cutting boards copy planks, mixing bowls copy clay
     for (Block block : ModBlockGroups.CUTTING_BOARDS) getOrCreateTagBuilder(BlockTags.AXE_MINEABLE).add(block);
     for (Block block : ModBlockGroups.MIXING_BOWLS) getOrCreateTagBuilder(BlockTags.SHOVEL_MINEABLE).add(block);
   }

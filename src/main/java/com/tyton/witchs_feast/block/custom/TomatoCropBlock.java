@@ -17,15 +17,15 @@ public class TomatoCropBlock extends CropBlock {
   public static final IntProperty AGE = IntProperty.of("age", 0, MAX_AGE);
 
   private static final VoxelShape[] AGE_TO_SHAPE = new VoxelShape[]{
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 5.0, 16.0),  // age 0
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 11.0, 16.0), // age 1
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 14.0, 16.0), // age 2
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 24.0, 16.0), // age 3
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0), // age 4
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0), // age 5
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0), // age 6
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0), // age 7
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0)  // age 8
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 5.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 11.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 14.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 24.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 32.0, 16.0)
   };
 
   public TomatoCropBlock(Settings settings) {

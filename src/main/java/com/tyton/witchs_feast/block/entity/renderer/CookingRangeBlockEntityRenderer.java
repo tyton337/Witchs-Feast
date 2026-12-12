@@ -22,7 +22,6 @@ public class CookingRangeBlockEntityRenderer implements BlockEntityRenderer<Cook
   public void render(CookingRangeBlockEntity entity, float tickDelta, MatrixStack matrices,
                      VertexConsumerProvider vertexConsumers, int light, int overlay) {
 
-    // LIT is always in sync with the client; the block entity's own burn timer is not
     if (entity.getWorld() != null && entity.getCachedState().get(CookingRangeBlock.LIT)) {
       VertexConsumer buffer = vertexConsumers.getBuffer(RenderLayer.getEntityCutout(FIRE_TEXTURE));
       int glowLight = 15728880;
@@ -34,7 +33,6 @@ public class CookingRangeBlockEntityRenderer implements BlockEntityRenderer<Cook
       float vMax = (frame + 1) * frameHeight;
 
       matrices.push();
-
       matrices.translate(0.5, 0.2, 0.5);
       matrices.scale(0.6f, 0.6f, 0.6f);
 

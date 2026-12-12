@@ -12,14 +12,14 @@ import net.minecraft.world.BlockView;
 
 public class LettuceCropBlock extends CropBlock {
   private static final VoxelShape[] AGE_TO_SHAPE = new VoxelShape[]{
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 2.0, 16.0), // Age 0
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 4.0, 16.0), // Age 1
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 6.0, 16.0), // Age 2
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 8.0, 16.0), // Age 3
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 10.0, 16.0),// Age 4
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 12.0, 16.0),// Age 5
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 14.0, 16.0),// Age 6
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 16.0, 16.0) // Age 7 (Max)
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 2.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 4.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 6.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 8.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 10.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 12.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 14.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 16.0, 16.0)
   };
 
   @Override

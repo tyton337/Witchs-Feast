@@ -60,7 +60,6 @@ public class MixingBowlBlock extends StationBlock {
   @Override
   public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,
                                                                 BlockEntityType<T> type) {
-    return checkType(type, ModBlockEntities.MIXING_BOWL_BLOCK_ENTITY, MixingBowlBlockEntity::tick);   // both sides:
-    // client spawns the particles
+    return checkType(type, ModBlockEntities.MIXING_BOWL_BLOCK_ENTITY, MixingBowlBlockEntity::tick);
   }
 }

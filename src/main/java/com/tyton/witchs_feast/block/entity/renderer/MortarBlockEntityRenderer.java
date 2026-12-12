@@ -21,7 +21,7 @@ import java.util.Map;
 
 public class MortarBlockEntityRenderer implements BlockEntityRenderer<MortarBlockEntity> {
   private static final float BOWL_HEIGHT = 0.3125f;
-  private static final float PESTLE_PERIOD = 24f;   // ticks for one full turn
+  private static final float PESTLE_PERIOD = 24f;
 
   private static final Map<Block, ItemStack> PESTLES = new HashMap<>();
 
@@ -65,7 +65,6 @@ public class MortarBlockEntityRenderer implements BlockEntityRenderer<MortarBloc
     applyRotation(matrices, facing);
 
     if (entity.isWorking()) {
-      // Driven by world time, not by the block entity's progress, which isn't sent every tick
       float time = world.getTime() + tickDelta;
       float angle = (time % PESTLE_PERIOD) / PESTLE_PERIOD * 360f;
       matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(angle));
@@ -80,9 +79,6 @@ public class MortarBlockEntityRenderer implements BlockEntityRenderer<MortarBloc
     matrices.pop();
   }
 
-  /**
-   * One cached stack per mortar type, instead of a new ItemStack and a 13-step if chain every frame.
-   */
   private static ItemStack pestleFor(Block block) {
     if (PESTLES.isEmpty()) {
       PESTLES.put(ModBlocks.ANDESITE_MORTAR, new ItemStack(ModItems.ANDESITE_PESTLE));

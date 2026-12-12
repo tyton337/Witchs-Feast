@@ -27,7 +27,7 @@ public class ModModelProvider extends FabricModelProvider {
       ModItems.CHOPPED_CHICKEN, ModItems.CHOPPED_COD, ModItems.CHOPPED_GARLIC, ModItems.CHOPPED_LETTUCE,
       ModItems.CHOPPED_MUTTON, ModItems.CHOPPED_ONIONS, ModItems.CHOPPED_PARSNIPS, ModItems.CHOPPED_PORKCHOP,
       ModItems.CHOPPED_POTATOES, ModItems.CHOPPED_RABBIT, ModItems.CHOPPED_SALMON, ModItems.CHOPPED_TOMATOES,
-      ModItems.DOUGH, ModItems.FLOUR, ModItems.GARLIC, ModItems.LETTUCE, ModItems.MASHED_POTATOES,
+      ModItems.DOUGH, ModItems.FLOUR, ModItems.GARLIC, ModItems.GARLIC_CLOVE_ROASTED, ModItems.LETTUCE, ModItems.MASHED_POTATOES,
       ModItems.ONION, ModItems.HOT_PEPPER, ModItems.HOT_PEPPER_SLICED,
       ModItems.PUMPKIN_SEEDS_ROASTED, ModItems.STRAWBERRIES, ModItems.STRAWBERRIES_SLICED,
       ModItems.SUNFLOWER_KERNELS, ModItems.SUNFLOWER_KERNELS_ROASTED, ModItems.SUNFLOWER_SEEDS,
@@ -44,6 +44,7 @@ public class ModModelProvider extends FabricModelProvider {
   @Override
   public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
     blockStateModelGenerator.registerCrop(ModBlocks.CELERY_CROP, CeleryCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
+    blockStateModelGenerator.registerCrop(ModBlocks.GARLIC_CROP, GarlicCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
     blockStateModelGenerator.registerCrop(ModBlocks.HOT_PEPPER_CROP, HotPepperCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
     blockStateModelGenerator.registerCrop(ModBlocks.PARSNIP_CROP, ParsnipCropBlock.AGE, 0, 0, 1, 1, 2, 2, 3, 3);
     blockStateModelGenerator.registerCrop(ModBlocks.STRAWBERRY_CROP, StrawberryCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);

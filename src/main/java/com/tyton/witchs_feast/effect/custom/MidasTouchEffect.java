@@ -6,6 +6,7 @@ import net.minecraft.entity.effect.StatusEffect;
 import net.minecraft.entity.effect.StatusEffectCategory;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.Items;
 import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvents;
 
@@ -21,7 +22,8 @@ public class MidasTouchEffect extends StatusEffect {
         boolean changed = false;
         for (int i = 0; i < player.getInventory().size(); i++) {
           ItemStack stack = player.getInventory().getStack(i);
-          if (stack.getItem() == Blocks.IRON_ORE.asItem()) {
+          if (stack.getItem() == Blocks.IRON_ORE.asItem() || stack.getItem() == Blocks.DEEPSLATE_IRON_ORE.asItem() ||
+              stack.getItem() == Blocks.RAW_IRON_BLOCK.asItem() || stack.getItem() == Items.RAW_IRON) {
             int count = stack.getCount();
             player.getInventory().setStack(i, new ItemStack(Blocks.GOLD_ORE.asItem(), count));
             changed = true;

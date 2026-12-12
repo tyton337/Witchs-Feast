@@ -306,13 +306,11 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
 
   private static final int[] ALL_SLOTS = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
 
-  // ImplementedInventory's version allocates a new array on every call, and hoppers call it constantly
   @Override
   public int[] getAvailableSlots(Direction side) {
     return ALL_SLOTS;
   }
 
-  // Closes the screen when the player walks away or the block is removed
   @Override
   public boolean canPlayerUse(PlayerEntity player) {
     return Inventory.canPlayerUse(this, player);

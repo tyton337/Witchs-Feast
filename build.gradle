@@ -92,11 +92,3 @@ publishing {
         // retrieving dependencies.
     }
 }
-
-sourceSets {
-    main {
-        resources {
-            srcDir 'src/main/generated'
-        }
-    }
-}

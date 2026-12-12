@@ -64,10 +64,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     addSeedRecipes(exporter, ModItems.ONION_SEEDS, ModItems.ONION);
     addSeedRecipes(exporter, ModItems.STRAWBERRY_SEEDS, ModItems.STRAWBERRIES);
     addSeedRecipes(exporter, ModItems.TOMATO_SEEDS, ModItems.TOMATO);
+    addSeedRecipes(exporter, ModItems.SUNFLOWER_SEEDS, Items.SUNFLOWER);
+    ShapelessRecipeJsonBuilder.create(RecipeCategory.FOOD, ModItems.GARLIC_CLOVE, 2)
+        .input(ModItems.GARLIC)
+        .criterion(hasItem(ModItems.GARLIC), conditionsFromItem(ModItems.GARLIC))
+        .offerTo(exporter, new Identifier(getRecipeName(ModItems.GARLIC_CLOVE)));
     addSeedRecipes(exporter, ModItems.SUNFLOWER_KERNELS, ModItems.SUNFLOWER_SEEDS);
 
     addRoastingRecipes(exporter, Items.PUMPKIN_SEEDS, ModItems.PUMPKIN_SEEDS_ROASTED);
     addRoastingRecipes(exporter, ModItems.SUNFLOWER_KERNELS, ModItems.SUNFLOWER_KERNELS_ROASTED);
+    addRoastingRecipes(exporter, ModItems.GARLIC_CLOVE, ModItems.GARLIC_CLOVE_ROASTED);
     addRoastingRecipes(exporter, ModItems.DOUGH, Items.BREAD);
 
     addCookingRangeRecipes(exporter);

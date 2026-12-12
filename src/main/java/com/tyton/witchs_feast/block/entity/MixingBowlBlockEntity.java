@@ -27,19 +27,13 @@ import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
 public class MixingBowlBlockEntity extends BlockEntity implements ExtendedScreenHandlerFactory, ImplementedInventory {
-  private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(10, ItemStack.EMPTY);
   private static final int OUTPUT_SLOT = 9;
+  private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(10, ItemStack.EMPTY);
   protected final PropertyDelegate propertyDelegate;
   public int progress = 0;
   private int maxProgress = 72;
-
-  /**
-   * True while a mix is running. Synced to the client only when it changes, so animations can follow it.
-   */
-  private boolean working = false;
-
-  // The recipe is looked up when the ingredients change, not on every tick
   private ItemStack cachedResult = ItemStack.EMPTY;
+  private boolean working = false;
   private boolean recipeValid = false;
   private boolean recipeDirty = true;
 
@@ -79,7 +73,6 @@ public class MixingBowlBlockEntity extends BlockEntity implements ExtendedScreen
     return inventory;
   }
 
-  // Items are drawn on the bowl, so any item change is sent to the client
   @Override
   public void setStack(int slot, ItemStack stack) {
     ImplementedInventory.super.setStack(slot, stack);
@@ -134,7 +127,7 @@ public class MixingBowlBlockEntity extends BlockEntity implements ExtendedScreen
   @Override
   public void readNbt(NbtCompound nbt) {
     super.readNbt(nbt);
-    this.inventory.clear();   // readNbt only writes non-empty slots, so clear first or old items linger
+    this.inventory.clear();
     Inventories.readNbt(nbt, inventory);
     progress = nbt.getInt("mixing_bowl.progress");
     working = nbt.getBoolean("mixing_bowl.working");
@@ -182,7 +175,6 @@ public class MixingBowlBlockEntity extends BlockEntity implements ExtendedScreen
       be.progress = 0;
     }
 
-    // Send an update only when mixing starts or stops; the client animates by itself in between
     boolean nowWorking = be.progress > 0;
     if (nowWorking != be.working) {
       be.working = nowWorking;

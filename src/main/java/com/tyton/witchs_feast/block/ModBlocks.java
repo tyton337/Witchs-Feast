@@ -22,6 +22,9 @@ public class ModBlocks {
   public static final Block CELERY_CROP = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "celery_crop"),
       new CeleryCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
+  public static final Block GARLIC_CROP = Registry.register(Registries.BLOCK,
+      new Identifier(WitchsFeast.MOD_ID, "garlic_crop"),
+      new GarlicCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
   public static final Block HOT_PEPPER_CROP = Registry.register(Registries.BLOCK,
       new Identifier(WitchsFeast.MOD_ID, "hot_pepper_crop"),
       new HotPepperCropBlock(FabricBlockSettings.copyOf(Blocks.WHEAT)));
@@ -165,6 +168,9 @@ public class ModBlocks {
 
   public static final Block COOKING_POT = registerBlock("cooking_pot",
       new CookingPotBlock(FabricBlockSettings.copyOf(Blocks.STONE).nonOpaque()));
+
+  public static final Block DRYING_HERBS = registerBlock("drying_herbs",
+      new DryingHerbsBlock(FabricBlockSettings.create().nonOpaque().sounds(BlockSoundGroup.CROP)));
 
   //Herbs
   public static final Block FAR_REALM_FERN = registerBlock("far_realm_fern",

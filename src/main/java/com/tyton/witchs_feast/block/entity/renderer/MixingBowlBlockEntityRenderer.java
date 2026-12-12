@@ -15,8 +15,8 @@ import net.minecraft.util.math.RotationAxis;
 import net.minecraft.world.World;
 
 public class MixingBowlBlockEntityRenderer implements BlockEntityRenderer<MixingBowlBlockEntity> {
-  private static final float WHISK_PERIOD = 24f;   // ticks for one full turn
-  private static ItemStack whisk;                  // created once, not every frame
+  private static final float WHISK_PERIOD = 24f;
+  private static ItemStack whisk;
 
   private final ItemRenderer itemRenderer;
 
@@ -56,7 +56,6 @@ public class MixingBowlBlockEntityRenderer implements BlockEntityRenderer<Mixing
     applyRotation(matrices, facing);
 
     if (entity.isWorking()) {
-      // Driven by world time, not by the block entity's progress, which isn't sent every tick
       float time = world.getTime() + tickDelta;
       float spinAngle = (time % WHISK_PERIOD) / WHISK_PERIOD * 360f;
       float wobble = (float) Math.sin(time * 0.15f) * 5f;
@@ -90,9 +89,6 @@ public class MixingBowlBlockEntityRenderer implements BlockEntityRenderer<Mixing
     matrices.pop();
   }
 
-  /**
-   * A stable pseudo-random offset in [-0.15, 0.15] for each slot, with no object created per frame.
-   */
   private static float scatter(long seed, int slot, int axis) {
     long h = seed * 31L + slot * 1000L + axis * 7919L;
     h ^= (h >>> 33);

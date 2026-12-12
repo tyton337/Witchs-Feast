@@ -7,10 +7,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/**
- * One-ingredient station recipes (cutting board and mortar), read from CookingRecipeUtil so the
- * blocks, datagen, the book and recipe viewers all use the same data instead of separate copies.
- */
+
 public final class StationRecipes {
   private StationRecipes() {
   }
@@ -26,16 +23,10 @@ public final class StationRecipes {
   private static volatile Map<Item, Item> chopping;
   private static volatile Map<Item, Item> grinding;
 
-  /**
-   * The chopped version of this item, or null if the cutting board can't chop it.
-   */
   public static Item choppingResult(Item input) {
     return chopping().get(input);
   }
 
-  /**
-   * The ground version of this item, or null if the mortar can't grind it.
-   */
   public static Item grindingResult(Item input) {
     return grinding().get(input);
   }
@@ -50,7 +41,7 @@ public final class StationRecipes {
 
   private static Map<Item, Item> chopping() {
     Map<Item, Item> map = chopping;
-    if (map == null) {        // built lazily, once registries are ready
+    if (map == null) {
       map = build(CHOPPING_IDS);
       chopping = map;
     }

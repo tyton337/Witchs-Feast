@@ -17,14 +17,14 @@ public class OnionCropBlock extends CropBlock {
   public static final IntProperty AGE = IntProperty.of("age", 0, MAX_AGE);
 
   private static final VoxelShape[] AGE_TO_SHAPE = new VoxelShape[]{
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 3.0, 16.0),  // age 0: 3px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 7.0, 16.0),  // age 1: 7px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 10.0, 16.0), // age 2: 10px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 16.0, 16.0), // age 3: 16px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 25.0, 16.0), // age 4: 25px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 29.0, 16.0), // age 5: 29px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 29.0, 16.0), // age 6: 29px
-      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 14.0, 16.0)  // age 7: 14px
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 3.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 7.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 10.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 16.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 25.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 29.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 29.0, 16.0),
+      Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 14.0, 16.0)
   };
 
   public OnionCropBlock(Settings settings) {

@@ -11,6 +11,8 @@ import net.minecraft.enchantment.Enchantments;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
 import net.minecraft.loot.condition.BlockStatePropertyLootCondition;
+import net.minecraft.loot.condition.RandomChanceLootCondition;
+import net.minecraft.loot.condition.SurvivesExplosionLootCondition;
 import net.minecraft.loot.entry.ItemEntry;
 import net.minecraft.loot.function.ApplyBonusLootFunction;
 import net.minecraft.loot.function.SetCountLootFunction;
@@ -20,6 +22,8 @@ import net.minecraft.predicate.StatePredicate;
 import org.jetbrains.annotations.Nullable;
 
 public class ModLootTableProvider extends FabricBlockLootTableProvider {
+  private static final float SHEARS_DOUBLE_DROP_CHANCE = 0.125f;
+
   public ModLootTableProvider(FabricDataOutput dataOutput) {
     super(dataOutput);
   }
@@ -33,12 +37,18 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     addDrop(ModBlocks.COOKING_POT);
 
     for (ModBlockGroups.PlantPair pair : ModBlockGroups.POTTED_PLANTS) {
-      addDrop(pair.plant());
+      if (pair.plant() instanceof HabitatFlowerBlock) {
+        addDrop(pair.plant(), shearsBonusDrop(pair.plant()));
+      } else {
+        addDrop(pair.plant());
+      }
       addPottedPlantDrops(pair.potted());
     }
 
     addDrop(ModBlocks.CELERY_CROP, cropDrop(ModBlocks.CELERY_CROP, ModItems.CELERY_SEEDS,
         ModItems.CELERY, CeleryCropBlock.AGE, 7, 1, 2, 2));
+    addDrop(ModBlocks.GARLIC_CROP, cropDrop(ModBlocks.GARLIC_CROP, ModItems.GARLIC_CLOVE,
+        ModItems.GARLIC, GarlicCropBlock.AGE, 7, 1, 2, 2));
     addDrop(ModBlocks.HOT_PEPPER_CROP, cropDrop(ModBlocks.HOT_PEPPER_CROP, ModItems.HOT_PEPPER_SEEDS,
         ModItems.HOT_PEPPER, HotPepperCropBlock.AGE, 7, 1, 2, 2));
     addDrop(ModBlocks.LETTUCE_CROP, cropDrop(ModBlocks.LETTUCE_CROP, ModItems.LETTUCE_SEEDS,
@@ -51,6 +61,16 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         ModItems.TOMATO, TomatoCropBlock.AGE, 8, 1, 2, 2));
     addDrop(ModBlocks.PARSNIP_CROP, cropDrop(ModBlocks.PARSNIP_CROP, null,
         ModItems.PARSNIP, TomatoCropBlock.AGE, 7, 1, 4, 3));
+  }
+
+  private LootTable.Builder shearsBonusDrop(Block plant) {
+    return LootTable.builder().pool(LootPool.builder()
+        .rolls(ConstantLootNumberProvider.create(1.0f))
+        .conditionally(SurvivesExplosionLootCondition.builder())
+        .with(ItemEntry.builder(plant)
+            .apply(SetCountLootFunction.builder(ConstantLootNumberProvider.create(2.0f))
+                .conditionally(WITH_SHEARS)
+                .conditionally(RandomChanceLootCondition.builder(SHEARS_DOUBLE_DROP_CHANCE)))));
   }
 
   private LootTable.Builder cropDrop(Block crop, @Nullable net.minecraft.item.Item seeds,

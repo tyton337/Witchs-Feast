@@ -78,7 +78,9 @@ public class ModFoodComponents {
       .build();
   public static final FoodComponent ChoppedTomatoes = new FoodComponent.Builder().hunger(3).saturationModifier(0.2f)
       .build();
-  public static final FoodComponent Garlic = new FoodComponent.Builder().hunger(2).saturationModifier(0.2f)
+  public static final FoodComponent GarlicClove = new FoodComponent.Builder().hunger(1).saturationModifier(0.1f)
+      .build();
+  public static final FoodComponent GarlicCloveRoasted = new FoodComponent.Builder().hunger(2).saturationModifier(0.2f)
       .build();
   public static final FoodComponent HotPepper = new FoodComponent.Builder().hunger(1).saturationModifier(0.5f)
       .build();

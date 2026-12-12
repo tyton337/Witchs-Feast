@@ -35,7 +35,7 @@ public class CuttingBoardBlockEntity extends BlockEntity implements ExtendedScre
   private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(3, ItemStack.EMPTY);
 
   private static final int INPUT_SLOT = 0;
-  private static final int TOOL_SLOT = 1;       // the knife
+  private static final int TOOL_SLOT = 1;
   private static final int OUTPUT_SLOT = 2;
   private static final int[] ALL_SLOTS = {0, 1, 2};
 

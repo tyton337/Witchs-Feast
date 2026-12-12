@@ -31,19 +31,12 @@ import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
 public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreenHandlerFactory, ImplementedInventory {
-  /**
-   * Ticks for the spoon to go once around the pot; the renderer and the particles share it.
-   */
   public static final float STIR_PERIOD = 24f;
-
-  private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(10, ItemStack.EMPTY);
   private static final int OUTPUT_SLOT = 9;
-
+  private final DefaultedList<ItemStack> inventory = DefaultedList.ofSize(10, ItemStack.EMPTY);
   public final PropertyDelegate propertyDelegate;
   private int progress = 0;
-  private int maxProgress = 72; // Default cooking time
-
-  // The recipe is looked up when the ingredients change, not on every tick
+  private int maxProgress = 72;
   private ItemStack cachedResult = ItemStack.EMPTY;
   private boolean recipeDirty = true;
 
@@ -101,13 +94,11 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
 
   private static final int[] ALL_SLOTS = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
 
-  // ImplementedInventory's version allocates a new array on every call, and hoppers call it constantly
   @Override
   public int[] getAvailableSlots(Direction side) {
     return ALL_SLOTS;
   }
 
-  // Closes the screen when the player walks away or the block is removed
   @Override
   public boolean canPlayerUse(PlayerEntity player) {
     return Inventory.canPlayerUse(this, player);
@@ -134,7 +125,7 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
   @Override
   public void readNbt(NbtCompound nbt) {
     super.readNbt(nbt);
-    this.inventory.clear();   // readNbt only writes non-empty slots, so clear first or old items linger
+    this.inventory.clear();
     Inventories.readNbt(nbt, inventory);
     this.progress = nbt.getInt("cooking_pot.progress");
     int savedMax = nbt.getInt("cooking_pot.max_progress");
@@ -185,9 +176,6 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
     }
   }
 
-  /**
-   * Steam-like trail behind the spoon. Runs every tick on the client, so the rate doesn't depend on FPS.
-   */
   private static void clientTick(World world, BlockPos pos, BlockState state) {
     if (!state.get(CookingPotBlock.IS_STIRRING) || world.random.nextFloat() >= 0.3f) return;
     float angle = (world.getTime() % STIR_PERIOD) / STIR_PERIOD * (float) (Math.PI * 2.0) - 0.4f;

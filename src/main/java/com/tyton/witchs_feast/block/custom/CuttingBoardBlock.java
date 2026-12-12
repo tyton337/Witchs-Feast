@@ -24,7 +24,6 @@ public class CuttingBoardBlock extends StationBlock {
     return new CuttingBoardBlockEntity(pos, state);
   }
 
-  // Runs on both sides: the server does the work, the client spawns the chopping particles
   @Nullable
   @Override
   public <T extends BlockEntity> BlockEntityTicker<T> getTicker(World world, BlockState state,

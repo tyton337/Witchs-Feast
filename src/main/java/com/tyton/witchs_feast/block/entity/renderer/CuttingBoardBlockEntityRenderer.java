@@ -33,8 +33,6 @@ public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<Cutt
     ItemStack outputStack = entity.getStack(2);
     if (inputStack.isEmpty() && knifeStack.isEmpty() && outputStack.isEmpty()) return;
 
-    // The board is a solid block, so the light at its own position is 0 and the items looked dark.
-    // Use the light of the space just above it instead.
     int boardLight = WorldRenderer.getLightmapCoordinates(world, entity.getPos().up());
     int seed = (int) entity.getPos().asLong();
 
@@ -108,7 +106,7 @@ public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<Cutt
       case WEST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(270));
       case EAST -> matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(90));
       default -> {
-      }   // SOUTH needs no rotation
+      }
     }
   }
 }

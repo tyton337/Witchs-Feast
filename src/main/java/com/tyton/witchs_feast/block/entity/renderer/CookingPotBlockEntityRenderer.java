@@ -15,8 +15,7 @@ import net.minecraft.util.math.RotationAxis;
 import net.minecraft.world.World;
 
 public class CookingPotBlockEntityRenderer implements BlockEntityRenderer<CookingPotBlockEntity> {
-  private static ItemStack spoon;   // created once, not every frame
-
+  private static ItemStack spoon;
   private final ItemRenderer itemRenderer;
 
   public CookingPotBlockEntityRenderer(BlockEntityRendererFactory.Context ctx) {
@@ -29,7 +28,6 @@ public class CookingPotBlockEntityRenderer implements BlockEntityRenderer<Cookin
     World world = entity.getWorld();
     if (world == null) return;
 
-    // Both flags are block state, so they are always in sync with the client
     BlockState state = entity.getCachedState();
     if (!state.get(CookingPotBlock.HAS_OUTPUT)) return;
 
