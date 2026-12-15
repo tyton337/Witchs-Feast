@@ -26,6 +26,13 @@
     },
     {
       "type": "witchs_feast:cookware_page",
+      "title": "Drying Rack",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "A rack that hangs from a ceiling for drying herbs. It dries up to four fresh herbs at once, ready to be ground in a Mortar and Pestle. It comes in gold, iron and charcoal.",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
       "title": "Kitchen Knife",
       "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
       "text": "A small knife for chopping and slicing ingredients. Use it to prepare fruits, vegetables, and meats with a Cutting Board.",

@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#item",
       "x": 50,
       "y": 15
@@ -40,7 +40,7 @@
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CraftingRecipeComponent",
+      "class": "com.fae_feather.witchs_feast.util.CraftingRecipeComponent",
       "outputs": "#item",
       "x": 5,
       "y": 89

@@ -26,63 +26,63 @@
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i1",
       "x": 5,
       "y": 17
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i2",
       "x": 24,
       "y": 17
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i3",
       "x": 43,
       "y": 17
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i4",
       "x": 5,
       "y": 36
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i5",
       "x": 24,
       "y": 36
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i6",
       "x": 43,
       "y": 36
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i7",
       "x": 5,
       "y": 55
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i8",
       "x": 24,
       "y": 55
     },
     {
       "type": "patchouli:custom",
-      "class": "com.tyton.witchs_feast.util.CyclingItemComponent",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
       "items": "#i9",
       "x": 43,
       "y": 55

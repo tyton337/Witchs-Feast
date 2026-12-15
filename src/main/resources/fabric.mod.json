@@ -17,13 +17,13 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.tyton.witchs_feast.WitchsFeast"
+      "com.fae_feather.witchs_feast.WitchsFeast"
     ],
     "client": [
-      "com.tyton.witchs_feast.WitchsFeastClient"
+      "com.fae_feather.witchs_feast.WitchsFeastClient"
     ],
     "fabric-datagen": [
-      "com.tyton.witchs_feast.WitchsFeastDataGenerator"
+      "com.fae_feather.witchs_feast.WitchsFeastDataGenerator"
     ]
   },
   "mixins": [
