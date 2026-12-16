@@ -75,6 +75,13 @@ public class ModBlockEntities {
               ModBlockGroups.DRYING_RACKS.toArray(new Block[0])).build()
       );
 
+  public static final BlockEntityType<SpiceRackBlockEntity> SPICE_RACK_BLOCK_ENTITY =
+      Registry.register(Registries.BLOCK_ENTITY_TYPE,
+          new Identifier(WitchsFeast.MOD_ID, "spice_rack_be"),
+          FabricBlockEntityTypeBuilder.create(SpiceRackBlockEntity::new,
+              ModBlockGroups.SPICE_RACKS.toArray(new Block[0])).build()
+      );
+
   public static void registerBlockEntities() {
     WitchsFeast.LOGGER.info("Registering block entities for {}", WitchsFeast.MOD_ID);
   }

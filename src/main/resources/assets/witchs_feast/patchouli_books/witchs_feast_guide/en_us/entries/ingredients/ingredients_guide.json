@@ -7,49 +7,65 @@
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:apple_cider",
       "title": "Apple Cider",
-      "text": "Boil 4 apples in a Cooking Pot over a fire or Cooking Range.",
+      "text": "Boil 4 apples in a $(l:cookware/cookware_guide#cooking_pot)Cooking Pot$(/l) over a fire or $(l:cookware/cookware_guide#cooking_range)Cooking Range$(/l).",
       "anchor": "apple_cider"
     },
     {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:chopped_apples,witchs_feast:chopped_beef,witchs_feast:chopped_beetroot,witchs_feast:chopped_bread,witchs_feast:chopped_carrots,witchs_feast:chopped_celery,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_garlic,witchs_feast:chopped_lettuce,witchs_feast:chopped_mutton,witchs_feast:chopped_onions,witchs_feast:chopped_parsnips,witchs_feast:chopped_porkchop,witchs_feast:chopped_potatoes,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon,witchs_feast:chopped_tomatoes,witchs_feast:hot_pepper_sliced,witchs_feast:strawberries_sliced",
       "title": "Chopped Ingredients",
-      "text": "Chop various meats, fruits, and vegetables with a knife on a Cutting Board.",
+      "text": "Chop various meats, fruits, and vegetables with a $(l:cookware/cookware_guide#knife)knife$(/l) on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$(/l).",
       "anchor": "chopped_ingredients"
     },
     {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:dough",
       "title": "Dough",
-      "text": "Fold 2 flour into dough with a Mixing Bowl.",
+      "text": "Fold 2 flour into dough with a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$(/l).",
       "anchor": "dough"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:far_realm_fern_dried,witchs_feast:fairyblossom_dried,witchs_feast:netherthorn_dried,witchs_feast:skulkbud_dried,witchs_feast:cloudtop_hedge_dried,witchs_feast:rimestar_dried,witchs_feast:crystal_cluster_dried,witchs_feast:witches_tongue_dried,witchs_feast:sirens_lure_dried,witchs_feast:corpse_grace_dried",
+      "title": "Dried Herbs",
+      "text": "Hang fresh herbs from a $(l:cookware/cookware_guide#drying_rack)Drying Rack$(/l) to dry them.",
+      "anchor": "dried_herbs",
+      "advancement": "witchs_feast:obtain_herb"
     },
     {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:flour",
       "title": "Flour",
-      "text": "Grind wheat into flour with a Mortar and Pestle.",
+      "text": "Grind wheat into flour with a $(l:cookware/cookware_guide#mortar_and_pestle)Mortar and Pestle$(/l).",
       "anchor": "flour"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:far_realm_fern_ground,witchs_feast:fairyblossom_ground,witchs_feast:netherthorn_ground,witchs_feast:skulkbud_ground,witchs_feast:cloudtop_hedge_ground,witchs_feast:rimestar_ground,witchs_feast:crystal_cluster_ground,witchs_feast:witches_tongue_ground,witchs_feast:sirens_lure_ground,witchs_feast:corpse_grace_ground",
+      "title": "Ground Herbs",
+      "text": "Grind $(l:ingredients/ingredients_guide#dried_herbs)Dried Herbs$(/l) into Ground Herbs with a $(l:cookware/cookware_guide#mortar_and_pestle)Mortar and Pestle$(/l).",
+      "anchor": "ground_herbs",
+      "advancement": "witchs_feast:obtain_herb"
     },
     {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:mashed_potatoes",
       "title": "Mashed Potatoes",
-      "text": "Press 4 chopped potatoes into mashed potatoes with a Mortar and Pestle.",
+      "text": "Press 4 chopped potatoes into mashed potatoes with a $(l:cookware/cookware_guide#mortar_and_pestle)Mortar and Pestle$(/l).",
       "anchor": "mashed_potatoes"
     },
     {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:tomato_paste",
       "title": "Tomato Paste",
-      "text": "Crush tomatoes into tomato paste with a Mortar and Pestle.",
+      "text": "Crush tomatoes into tomato paste with a $(l:cookware/cookware_guide#mortar_and_pestle)Mortar and Pestle$(/l).",
       "anchor": "tomato_paste"
     },
     {
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:whipped_cream",
       "title": "Whipped Cream",
-      "text": "Whisk 3 milk and 1 sugar into whipped cream with a Mixing Bowl.",
+      "text": "Whisk 3 milk and 1 sugar into whipped cream with a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$(/l).",
       "anchor": "whipped_cream"
     }
   ],

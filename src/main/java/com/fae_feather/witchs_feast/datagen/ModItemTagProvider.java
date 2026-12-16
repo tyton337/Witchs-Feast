@@ -32,6 +32,9 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
     FabricTagBuilder herbMeals = getOrCreateTagBuilder(ModTags.Items.HERB_MEALS);
     ModItems.HERB_MEAL_VARIANTS.values().forEach(herbMeals::add);
+    FabricTagBuilder meals = getOrCreateTagBuilder(ModTags.Items.MEALS);
+    ModModelProvider.MEALS.forEach(meals::add);
+    meals.addTag(ModTags.Items.HERB_MEALS);
     getOrCreateTagBuilder(ItemTags.TRIMMABLE_ARMOR)
         .add(ModItems.WITCH_HAT, ModItems.WITCH_ROBE, ModItems.WITCH_TROUSERS, ModItems.WITCH_BOOTS);
   }

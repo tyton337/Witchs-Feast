@@ -10,5 +10,8 @@
     "custom.SilentMixin",
     "custom.WitchsRaimentsEffectMixin",
     "WitchsFeastMixin"
+  ],
+  "client": [
+    "client.AdvancementTabMixin"
   ]
 }

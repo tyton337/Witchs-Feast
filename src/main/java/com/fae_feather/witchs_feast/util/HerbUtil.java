@@ -25,8 +25,27 @@ public class HerbUtil {
     return herb.toLowerCase().replace("'", "").replace("\u2019", "").replace(" ", "_");
   }
 
+  public static final String BOOK_UNLOCK_FOLDER = "herb_unlocks/";
+
+  public static Identifier bookUnlockId(String herb) {
+    return new Identifier(WitchsFeast.MOD_ID, BOOK_UNLOCK_FOLDER + slug(herb));
+  }
+
+  public static boolean isBookUnlock(Identifier id) {
+    return id.getNamespace().equals(WitchsFeast.MOD_ID) && id.getPath().startsWith(BOOK_UNLOCK_FOLDER);
+  }
+
   public static Identifier dryingModelId(String herb) {
     return new Identifier(WitchsFeast.MOD_ID, "item/" + slug(herb) + "_drying");
+  }
+
+  public static String herbOf(Item item) {
+    for (String herb : HERBS) {
+      if (item == getHerb(slug(herb)) || item == DRIED_HERBS.get(herb) || item == GROUND_HERBS.get(herb)) {
+        return herb;
+      }
+    }
+    return null;
   }
 
   public static String groundHerbName(Item item) {
@@ -34,10 +53,6 @@ public class HerbUtil {
       if (entry.getValue() == item) return entry.getKey();
     }
     return null;
-  }
-
-  public static boolean isGroundHerb(Item item) {
-    return groundHerbName(item) != null;
   }
 
   public static FoodComponent appendEffect(String herb, String meal, FoodComponent base) {

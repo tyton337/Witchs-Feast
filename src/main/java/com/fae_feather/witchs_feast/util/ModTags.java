@@ -10,6 +10,7 @@ public class ModTags {
   public static class Items {
     public static final TagKey<Item> HERBS = of("herbs");
     public static final TagKey<Item> HERB_MEALS = of("herb_meals");
+    public static final TagKey<Item> MEALS = of("meals");
     public static final TagKey<Item> DRIED_HERBS = of("dried_herbs");
     public static final TagKey<Item> GROUND_HERBS = of("ground_herbs");
 

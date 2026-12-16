@@ -129,6 +129,8 @@ public class WitchsFeastClient implements ClientModInitializer {
     BlockEntityRendererFactories.register(ModBlockEntities.MIXING_BOWL_BLOCK_ENTITY,
         MixingBowlBlockEntityRenderer::new);
     BlockEntityRendererFactories.register(ModBlockEntities.MORTAR_BLOCK_ENTITY, MortarBlockEntityRenderer::new);
+    BlockEntityRendererFactories.register(ModBlockEntities.SPICE_RACK_BLOCK_ENTITY,
+        SpiceRackBlockEntityRenderer::new);
     BlockEntityRendererFactories.register(ModBlockEntities.DRYING_RACK_BLOCK_ENTITY,
         DryingRackBlockEntityRenderer::new);
 
@@ -138,6 +140,7 @@ public class WitchsFeastClient implements ClientModInitializer {
     HandledScreens.register(ModScreenHandlers.COOKING_POT_SCREEN_HANDLER, CookingPotScreen::new);
     HandledScreens.register(ModScreenHandlers.MIXING_BOWL_SCREEN_HANDLER, MixingBowlScreen::new);
     HandledScreens.register(ModScreenHandlers.DRYING_RACK_SCREEN_HANDLER, DryingRackScreen::new);
+    HandledScreens.register(ModScreenHandlers.SPICE_RACK_SCREEN_HANDLER, SpiceRackScreen::new);
 
     BlockEntityRendererRegistry.register(ModBlockEntities.COOKING_RANGE_BLOCK_ENTITY,
         CookingRangeBlockEntityRenderer::new);

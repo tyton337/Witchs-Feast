@@ -274,9 +274,38 @@ public class ModRecipeProvider extends FabricRecipeProvider {
           .input(material)
           .group(group)
           .criterion(hasItem(material), conditionsFromItem(material))
-          .offerTo(exporter, new Identifier(WitchsFeast.MOD_ID,
+          .offerTo(json -> exporter.accept(withoutUnlock(json)), new Identifier(WitchsFeast.MOD_ID,
               Registries.BLOCK.getId(target).getPath() + "_from_finish"));
     }
+  }
+
+  private static RecipeJsonProvider withoutUnlock(RecipeJsonProvider recipe) {
+    return new RecipeJsonProvider() {
+      @Override
+      public void serialize(JsonObject json) {
+        recipe.serialize(json);
+      }
+
+      @Override
+      public Identifier getRecipeId() {
+        return recipe.getRecipeId();
+      }
+
+      @Override
+      public RecipeSerializer<?> getSerializer() {
+        return recipe.getSerializer();
+      }
+
+      @Override
+      public @Nullable JsonObject toAdvancementJson() {
+        return null;
+      }
+
+      @Override
+      public @Nullable Identifier getAdvancementId() {
+        return null;
+      }
+    };
   }
 
   private void addMeal(Consumer<RecipeJsonProvider> exporter, Station station, String id, Item base) {

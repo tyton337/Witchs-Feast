@@ -1,0 +1,109 @@
+{
+  "name": "Herbs",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Magical Herbs",
+      "text": "My research suggests certain magical herbs can enhance my cooking. I must search distant lands to uncover their effects:$(br)$(li)On the barren hillsides approaching a distant, dimly lit ship."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Beneath the canopies of an ancient forest.$(li)Thriving in spite of the burning wastelands around it.$(li)Glimmering in a pitch-black labyrinth of echoing halls.$(li)Protruding out of steep cliffs and jagged terrain."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Blooming atop the tallest, slickest summits.$(li)Sparkling in a vibrant grotto.$(li)Lurking in the murky bogs, ready to pierce anything that brushes past.$(li)Dancing in the dark with kelp and critters.$(li)Clinging to the souls of the damned."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Far Realm Fern",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Grows in the End Midlands. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Far Realm Fern$(/l) grant Invisibility.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Fairyblossom",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Grows in Dark Forests. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Fairyblossom$(/l) make nearby plants grow, as if dusted with bone meal.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Netherthorn",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Grows in the Nether Wastes. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Netherthorn$(/l) grant Midas Touch, turning the iron ore you carry into gold ore.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Skulkbud",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Grows in the Deep Dark. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Skulkbud$(/l) grant Luck.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Cloudtop Hedge",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Grows in Windswept Hills. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Cloudtop Hedge$(/l) grant Slow Falling.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Rimestar",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Grows on Frozen Peaks. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Rimestar$(/l) grant Fire Resistance.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Crystal Cluster",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Grows in Lush Caves. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Crystal Cluster$(/l) make you Glow.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Witches' Tongue",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Grows in Swamps and Mangrove Swamps. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Witches' Tongue$(/l) purify you of harmful effects.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Siren's Lure",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Grows in deep oceans. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Siren's Lure$(/l) grant Dolphin's Grace.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Corpse Grace",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Grows in Soul Sand Valleys. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Corpse Grace$(/l) repel the undead.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Spice Rack",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "I can grind my herbs and store them in a spice rack to season my meals.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

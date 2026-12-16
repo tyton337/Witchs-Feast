@@ -7,14 +7,14 @@
       "type": "witchs_feast:cookware_page",
       "title": "Cooking Range",
       "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
-      "text": "A brick stove for cooking full meals from several ingredients, such as the Apple Cider Pork Roast. It comes in black, red, sand, stone and white brick.",
+      "text": "A brick stove for cooking full meals from several ingredients, such as the $(l:meals/meals_guide#apple_cider_pork_roast)Apple Cider Pork Roast$(/l). It comes in black, red, sand, stone and white brick.",
       "anchor": "cooking_range"
     },
     {
       "type": "witchs_feast:cookware_page",
       "title": "Cooking Pot",
       "item": "witchs_feast:cooking_pot",
-      "text": "A pot for boiling and simmering. Use it for drinks and stews such as Apple Cider, Hearty Lamb Stew, Royal Bounty and Seafood Salad.",
+      "text": "A pot for boiling and simmering. Use it for drinks and stews such as $(l:ingredients/ingredients_guide#apple_cider)Apple Cider$(/l), $(l:meals/meals_guide#hearty_lamb_stew)Hearty Lamb Stew$(/l), $(l:meals/meals_guide#royal_bounty)Royal Bounty$(/l) and $(l:meals/meals_guide#seafood_salad)Seafood Salad$(/l).",
       "anchor": "cooking_pot"
     },
     {
@@ -42,14 +42,14 @@
       "type": "witchs_feast:cookware_page",
       "title": "Mixing Bowl",
       "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
-      "text": "A bowl for mixing ingredients by hand. Use it to make Dough, Mashed Potatoes, Whipped Cream and Fairy Salad. It comes in clay and many dyed colors.",
+      "text": "A bowl for mixing ingredients by hand. Use it to make $(l:ingredients/ingredients_guide#dough)Dough$(/l), $(l:ingredients/ingredients_guide#mashed_potatoes)Mashed Potatoes$(/l), $(l:ingredients/ingredients_guide#whipped_cream)Whipped Cream$(/l) and $(l:meals/meals_guide#fairy_salad)Fairy Salad$(/l). It comes in clay and many dyed colors.",
       "anchor": "mixing_bowl"
     },
     {
       "type": "witchs_feast:cookware_page",
       "title": "Mortar and Pestle",
       "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
-      "text": "A mortar for grinding ingredients into powders and pastes, such as Flour and Tomato Paste. It comes in many stone types.",
+      "text": "A mortar for grinding ingredients into powders and pastes, such as $(l:ingredients/ingredients_guide#flour)Flour$(/l) and $(l:ingredients/ingredients_guide#tomato_paste)Tomato Paste$(/l). It comes in many stone types.",
       "anchor": "mortar_and_pestle"
     }
   ],

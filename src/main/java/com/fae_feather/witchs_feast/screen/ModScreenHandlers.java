@@ -27,6 +27,10 @@ public class ModScreenHandlers {
       Registry.register(Registries.SCREEN_HANDLER, new Identifier(WitchsFeast.MOD_ID, "drying_herbs"),
           new ExtendedScreenHandlerType<>(DryingRackScreenHandler::new));
 
+  public static final ScreenHandlerType<SpiceRackScreenHandler> SPICE_RACK_SCREEN_HANDLER =
+      Registry.register(Registries.SCREEN_HANDLER, new Identifier(WitchsFeast.MOD_ID, "storing_spices"),
+          new ExtendedScreenHandlerType<>(SpiceRackScreenHandler::new));
+
   public static void registerScreenHandlers() {
     WitchsFeast.LOGGER.info("Registering Screen Handlers for {}", WitchsFeast.MOD_ID);
   }

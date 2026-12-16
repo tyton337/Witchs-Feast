@@ -84,11 +84,19 @@ public class CraftingRecipeComponent implements ICustomComponent {
     if (all.isEmpty()) return null;
 
     DynamicRegistryManager registries = world.getRegistryManager();
+    Identifier itemId = Registries.ITEM.getId(item);
+    CraftingRecipe fallback = null;
     for (CraftingRecipe candidate : all) {
-      if (candidate.getOutput(registries).isOf(item)) {
+      if (!candidate.getOutput(registries).isOf(item)) continue;
+      if (candidate.getId().equals(itemId)) {
         cache.put(item, Optional.of(candidate));
         return candidate;
       }
+      if (fallback == null) fallback = candidate;
+    }
+    if (fallback != null) {
+      cache.put(item, Optional.of(fallback));
+      return fallback;
     }
     cache.put(item, Optional.empty());
     if (WARNED.add(item)) {

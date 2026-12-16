@@ -6,12 +6,12 @@ import com.fae_feather.witchs_feast.util.HerbUtil;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.OverlayTexture;
 import net.minecraft.client.render.VertexConsumerProvider;
-import net.minecraft.client.render.WorldRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactory;
 import net.minecraft.client.render.item.ItemRenderer;
 import net.minecraft.client.render.model.BakedModel;
 import net.minecraft.client.render.model.json.ModelTransformationMode;
+import net.minecraft.client.texture.SpriteContents;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
@@ -26,9 +26,9 @@ import java.util.Map;
 import java.util.Set;
 
 public class DryingRackBlockEntityRenderer implements BlockEntityRenderer<DryingRackBlockEntity> {
-  private static final float HANG_Y = 1.2f / 16f;
-  private static final float RADIUS = 7.2f / 16f;
-  private static final float SCALE = 0.4f;
+  private static final float HANG_Y = 6.2f / 16f;
+  private static final float RADIUS = 7.7f / 16f;
+  private static final float SCALE = 0.5f;
 
   private final ItemRenderer itemRenderer;
   private Map<Item, Identifier> dryingModels;
@@ -47,7 +47,6 @@ public class DryingRackBlockEntityRenderer implements BlockEntityRenderer<Drying
     Direction facing = entity.getCachedState().get(DryingHerbsBlock.FACING);
     BlockPos pos = entity.getPos();
     int seed = (int) pos.asLong();
-    int hangingLight = WorldRenderer.getLightmapCoordinates(world, pos.down());
     float step = 360f / DryingRackBlockEntity.LANES;
 
     for (int lane = 0; lane < DryingRackBlockEntity.LANES; lane++) {
@@ -56,22 +55,21 @@ public class DryingRackBlockEntityRenderer implements BlockEntityRenderer<Drying
 
       Identifier dryingModelId = dryingModels().get(stack.getItem());
       boolean prerotated = dryingModelId != null || driedHerbs.contains(stack.getItem());
+      BakedModel model = dryingModelId != null
+          ? MinecraftClient.getInstance().getBakedModelManager().getModel(dryingModelId)
+          : itemRenderer.getModel(stack, world, null, seed + lane);
+      SpriteContents sprite = model.getParticleSprite().getContents();
+      float aspect = (float) sprite.getHeight() / sprite.getWidth();
 
       matrices.push();
       matrices.translate(0.5f, HANG_Y, 0.5f);
       matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(-facing.asRotation()));
       matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees((lane - 1) * step));
-      matrices.translate(0f, -SCALE / 2f, RADIUS);
+      matrices.translate(0f, -SCALE * aspect / 2f, RADIUS);
       if (!prerotated) matrices.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(180));
-      matrices.scale(SCALE, SCALE, SCALE);
-      if (dryingModelId != null) {
-        BakedModel model = MinecraftClient.getInstance().getBakedModelManager().getModel(dryingModelId);
-        itemRenderer.renderItem(stack, ModelTransformationMode.FIXED, false, matrices, vertexConsumers,
-            hangingLight, OverlayTexture.DEFAULT_UV, model);
-      } else {
-        itemRenderer.renderItem(stack, ModelTransformationMode.FIXED, hangingLight, OverlayTexture.DEFAULT_UV,
-            matrices, vertexConsumers, world, seed + lane);
-      }
+      matrices.scale(SCALE, SCALE * aspect, SCALE);
+      itemRenderer.renderItem(stack, ModelTransformationMode.FIXED, false, matrices, vertexConsumers,
+          light, OverlayTexture.DEFAULT_UV, model);
       matrices.pop();
     }
   }
