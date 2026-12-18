@@ -18,11 +18,13 @@ import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
 import net.fabricmc.fabric.api.resource.SimpleSynchronousResourceReloadListener;
 import net.minecraft.block.Block;
 import net.minecraft.client.MinecraftClient;
+import net.minecraft.item.Item;
 import net.minecraft.client.gui.screen.ingame.HandledScreens;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
 import net.minecraft.resource.ResourceManager;
 import net.minecraft.resource.ResourceType;
+import net.minecraft.util.DyeColor;
 import net.minecraft.util.Identifier;
 
 public class WitchsFeastClient implements ClientModInitializer {
@@ -161,16 +163,19 @@ public class WitchsFeastClient implements ClientModInitializer {
         });
 
     EntityModelLayerRegistry.registerModelLayer(WitchArmor.LAYER_LOCATION, WitchArmor::getTexturedModelData);
-    ArmorRenderer.register((matrices, vertexConsumers, stack, entity, slot, light, contextModel) -> {
-      if (witchArmorModel == null) {
-        witchArmorModel = new WitchArmor(
-            MinecraftClient.getInstance().getEntityModelLoader().getModelPart(WitchArmor.LAYER_LOCATION));
-      }
+    for (DyeColor color : DyeColor.values()) {
+      Identifier texture = WitchArmor.texture(color);
+      ArmorRenderer.register((matrices, vertexConsumers, stack, entity, slot, light, contextModel) -> {
+        if (witchArmorModel == null) {
+          witchArmorModel = new WitchArmor(
+              MinecraftClient.getInstance().getEntityModelLoader().getModelPart(WitchArmor.LAYER_LOCATION));
+        }
 
-      contextModel.copyBipedStateTo(witchArmorModel);
-      witchArmorModel.setVisibleFor(slot);
+        contextModel.copyBipedStateTo(witchArmorModel);
+        witchArmorModel.setVisibleFor(slot);
 
-      ArmorRenderer.renderPart(matrices, vertexConsumers, light, stack, witchArmorModel, WitchArmor.TEXTURE);
-    }, ModItems.WITCH_HAT, ModItems.WITCH_ROBE, ModItems.WITCH_TROUSERS, ModItems.WITCH_BOOTS);
+        ArmorRenderer.renderPart(matrices, vertexConsumers, light, stack, witchArmorModel, texture);
+      }, ModItems.witchsRaiments(color).toArray(new Item[0]));
+    }
   }
 }

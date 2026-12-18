@@ -36,6 +36,6 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
     ModModelProvider.MEALS.forEach(meals::add);
     meals.addTag(ModTags.Items.HERB_MEALS);
     getOrCreateTagBuilder(ItemTags.TRIMMABLE_ARMOR)
-        .add(ModItems.WITCH_HAT, ModItems.WITCH_ROBE, ModItems.WITCH_TROUSERS, ModItems.WITCH_BOOTS);
+        .add(ModItems.WITCHS_RAIMENTS.toArray(new Item[0]));
   }
 }

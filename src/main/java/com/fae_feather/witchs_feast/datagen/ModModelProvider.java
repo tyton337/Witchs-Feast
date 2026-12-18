@@ -318,7 +318,7 @@ public class ModModelProvider extends FabricModelProvider {
     MEALS.forEach(item -> itemModelGenerator.register(item, Models.GENERATED));
     INGREDIENTS.forEach(item -> itemModelGenerator.register(item, Models.GENERATED));
     KNIVES.forEach(item -> itemModelGenerator.register(item, Models.GENERATED));
-    for (Item armor : List.of(ModItems.WITCH_HAT, ModItems.WITCH_ROBE, ModItems.WITCH_TROUSERS, ModItems.WITCH_BOOTS)) {
+    for (Item armor : ModItems.WITCHS_RAIMENTS) {
       itemModelGenerator.registerArmor((ArmorItem) armor);
     }
 

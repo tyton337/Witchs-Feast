@@ -24,6 +24,7 @@ import net.minecraft.recipe.book.RecipeCategory;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.tag.ItemTags;
 import net.minecraft.registry.tag.TagKey;
+import net.minecraft.util.DyeColor;
 import net.minecraft.util.Identifier;
 import org.jetbrains.annotations.Nullable;
 
@@ -178,17 +179,23 @@ public class ModRecipeProvider extends FabricRecipeProvider {
   }
 
   private void addWitchsRaimentsRecipes(Consumer<RecipeJsonProvider> exporter) {
-    addWoolArmorRecipe(exporter, ModItems.WITCH_HAT, "WWW", "W W");
-    addWoolArmorRecipe(exporter, ModItems.WITCH_ROBE, "W W", "WWW", "WWW");
-    addWoolArmorRecipe(exporter, ModItems.WITCH_TROUSERS, "WWW", "W W", "W W");
-    addWoolArmorRecipe(exporter, ModItems.WITCH_BOOTS, "W W", "W W");
+    for (DyeColor color : DyeColor.values()) {
+      Item wool = Registries.ITEM.get(new Identifier(color.getName() + "_wool"));
+      if (wool == Items.AIR) throw new IllegalStateException("No wool for " + color);
+      addWoolArmorRecipe(exporter, ModItems.WITCH_HATS.get(color), wool, "witch_hat", "WWW", "W W");
+      addWoolArmorRecipe(exporter, ModItems.WITCH_ROBES.get(color), wool, "witch_robe", "W W", "WWW", "WWW");
+      addWoolArmorRecipe(exporter, ModItems.WITCH_TROUSERS.get(color), wool, "witch_trousers", "WWW", "W W", "W W");
+      addWoolArmorRecipe(exporter, ModItems.WITCH_BOOTS.get(color), wool, "witch_boots", "W W", "W W");
+    }
   }
 
-  private void addWoolArmorRecipe(Consumer<RecipeJsonProvider> exporter, Item armor, String... pattern) {
+  private void addWoolArmorRecipe(Consumer<RecipeJsonProvider> exporter, Item armor, Item wool, String group,
+                                  String... pattern) {
     ShapedRecipeJsonBuilder builder = ShapedRecipeJsonBuilder.create(RecipeCategory.COMBAT, armor);
     for (String row : pattern) builder.pattern(row);
-    builder.input('W', ItemTags.WOOL)
-        .criterion("has_wool", conditionsFromTag(ItemTags.WOOL))
+    builder.input('W', wool)
+        .group(group)
+        .criterion(hasItem(wool), conditionsFromItem(wool))
         .offerTo(exporter, new Identifier(WitchsFeast.MOD_ID, Registries.ITEM.getId(armor).getPath()));
   }
 

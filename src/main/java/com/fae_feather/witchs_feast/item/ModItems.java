@@ -9,10 +9,14 @@ import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
+import net.minecraft.util.DyeColor;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
 import java.lang.reflect.Field;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.EnumMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -170,14 +174,12 @@ public class ModItems {
   public static final Item WHISK = registerItem("whisk", new Item(new FabricItemSettings()));
   public static final Item COOKING_SPOON = registerItem("cooking_spoon", new Item(new FabricItemSettings()));
 
-  public static final Item WITCH_HAT = registerItem("witch_hat",
-      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.HELMET, new FabricItemSettings()));
-  public static final Item WITCH_ROBE = registerItem("witch_robe",
-      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.CHESTPLATE, new FabricItemSettings()));
-  public static final Item WITCH_TROUSERS = registerItem("witch_trousers",
-      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.LEGGINGS, new FabricItemSettings()));
-  public static final Item WITCH_BOOTS = registerItem("witch_boots",
-      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.BOOTS, new FabricItemSettings()));
+  public static final Map<DyeColor, Item> WITCH_HATS = registerWitchsRaiments("witch_hat", ArmorItem.Type.HELMET);
+  public static final Map<DyeColor, Item> WITCH_ROBES = registerWitchsRaiments("witch_robe", ArmorItem.Type.CHESTPLATE);
+  public static final Map<DyeColor, Item> WITCH_TROUSERS = registerWitchsRaiments("witch_trousers", ArmorItem.Type.LEGGINGS);
+  public static final Map<DyeColor, Item> WITCH_BOOTS = registerWitchsRaiments("witch_boots", ArmorItem.Type.BOOTS);
+  public static final List<Item> WITCHS_RAIMENTS = Arrays.stream(DyeColor.values())
+      .flatMap(color -> witchsRaiments(color).stream()).toList();
 
   static void addItemsToIngredientItemGroup(ItemGroup.Entries entries) {
     Field[] fields = ModItems.class.getFields();
@@ -216,10 +218,21 @@ public class ModItems {
   }
 
   static void addArmorToItemGroup(ItemGroup.Entries entries) {
-    entries.add(WITCH_HAT);
-    entries.add(WITCH_ROBE);
-    entries.add(WITCH_TROUSERS);
-    entries.add(WITCH_BOOTS);
+    WITCHS_RAIMENTS.forEach(entries::add);
+  }
+
+  /** The hat, robe, trousers and boots of one color. */
+  public static List<Item> witchsRaiments(DyeColor color) {
+    return List.of(WITCH_HATS.get(color), WITCH_ROBES.get(color), WITCH_TROUSERS.get(color), WITCH_BOOTS.get(color));
+  }
+
+  private static Map<DyeColor, Item> registerWitchsRaiments(String piece, ArmorItem.Type type) {
+    Map<DyeColor, Item> items = new EnumMap<>(DyeColor.class);
+    for (DyeColor color : DyeColor.values()) {
+      items.put(color, registerItem(piece + "_" + color.getName(),
+          new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, type, new FabricItemSettings())));
+    }
+    return Collections.unmodifiableMap(items);
   }
 
   private static Item registerItem(String name, Item item) {

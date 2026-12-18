@@ -7,13 +7,15 @@ import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.client.render.entity.model.EntityModelPartNames;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.LivingEntity;
+import net.minecraft.util.DyeColor;
 import net.minecraft.util.Identifier;
 
 public class WitchArmor extends BipedEntityModel<LivingEntity> {
 	public static final EntityModelLayer LAYER_LOCATION =
 			new EntityModelLayer(new Identifier(WitchsFeast.MOD_ID, "witch_armor"), "main");
-	public static final Identifier TEXTURE =
-			new Identifier(WitchsFeast.MOD_ID, "textures/models/armor/texture.png");
+		public static Identifier texture(DyeColor color) {
+		return new Identifier(WitchsFeast.MOD_ID, "textures/models/armor/witch_armor_" + color.getName() + ".png");
+	}
 
 	private final ModelPart armorHead;
 	private final ModelPart armorBody;
@@ -97,7 +99,7 @@ public class WitchArmor extends BipedEntityModel<LivingEntity> {
 
 		ModelPartData cube_r15 = armorHead.addChild("cube_r15", ModelPartBuilder.create().uv(0, 0).cuboid(-0.2F, -0.0795F, -0.3907F, 12.5F, 1.0F, 13.5F, new Dilation(0.0F)), ModelTransform.of(-6.15F, -8.3011F, -6.4406F, -0.3316F, 0.0F, 0.0F));
 
-		ModelPartData bipedBody = modelPartData.addChild(EntityModelPartNames.BODY, ModelPartBuilder.create(), ModelTransform.pivot(0.001F, 0.0F, -0.6575F));
+		ModelPartData bipedBody = modelPartData.addChild(EntityModelPartNames.BODY, ModelPartBuilder.create(), ModelTransform.pivot(0.0F, 0.0F, 0.0F));
 
 		ModelPartData armorBody = bipedBody.addChild("armorBody", ModelPartBuilder.create().uv(104, 20).mirrored().cuboid(-4.751F, -1.1F, -4.2175F, 1.5F, 2.0F, 10.0F, new Dilation(0.0F)).mirrored(false)
 		.uv(27, 31).cuboid(3.249F, -1.1F, -4.2175F, 1.5F, 2.0F, 10.0F, new Dilation(0.0F))
@@ -112,7 +114,7 @@ public class WitchArmor extends BipedEntityModel<LivingEntity> {
 		.uv(79, 51).cuboid(-4.251F, -0.3015F, -2.3425F, 8.5F, 13.0F, 6.0F, new Dilation(0.0F))
 		.uv(32, 55).cuboid(-4.251F, 6.9203F, -2.8425F, 8.5F, 3.0F, 6.5F, new Dilation(0.0F))
 		.uv(10, 0).cuboid(-1.1825F, 6.6829F, -3.1595F, 0.5F, 3.5F, 0.5F, new Dilation(0.0F))
-		.uv(117, 0).cuboid(0.8174F, 6.696F, -3.1595F, 0.5F, 3.5F, 0.5F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 0.0F, 0.0F));
+		.uv(117, 0).cuboid(0.8174F, 6.696F, -3.1595F, 0.5F, 3.5F, 0.5F, new Dilation(0.0F)), ModelTransform.pivot(0.001F, 0.0F, -0.6575F));
 
 		ModelPartData cube_r16 = armorBody.addChild("cube_r16", ModelPartBuilder.create().uv(50, 6).cuboid(-0.8526F, -11.4275F, -2.3F, 0.5F, 11.0F, 9.0F, new Dilation(0.0F)), ModelTransform.of(-6.618F, 20.9279F, -1.5425F, 0.0F, 0.0F, 0.2618F));
 
@@ -127,7 +129,7 @@ public class WitchArmor extends BipedEntityModel<LivingEntity> {
 
 		ModelPartData cube_r21 = armorBody.addChild("cube_r21", ModelPartBuilder.create().uv(111, 6).cuboid(-1.292F, 6.5174F, -1.1936F, 0.5F, 1.5F, 0.5F, new Dilation(0.0F)), ModelTransform.of(7.3233F, 8.0449F, -1.9659F, 0.0F, 0.0F, 1.5795F));
 
-		ModelPartData pelvis = bipedBody.addChild("pelvis", ModelPartBuilder.create().uv(35, 74).cuboid(-4.001F, 8.697F, -1.5925F, 8.0F, 3.0F, 4.5F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, 0.0F, 0.0F));
+		ModelPartData pelvis = bipedBody.addChild("pelvis", ModelPartBuilder.create().uv(35, 74).cuboid(-4.001F, 8.697F, -1.5925F, 8.0F, 3.0F, 4.5F, new Dilation(0.0F)), ModelTransform.pivot(0.001F, 0.0F, -0.6575F));
 
 		ModelPartData bipedRightArm = modelPartData.addChild(EntityModelPartNames.RIGHT_ARM, ModelPartBuilder.create(), ModelTransform.pivot(-5.0F, 2.0F, 0.0F));
 
