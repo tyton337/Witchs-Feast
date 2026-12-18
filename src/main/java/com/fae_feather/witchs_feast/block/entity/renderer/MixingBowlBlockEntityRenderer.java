@@ -64,7 +64,7 @@ public class MixingBowlBlockEntityRenderer implements BlockEntityRenderer<Mixing
       matrices.translate(0.15f, 0, 0);
       matrices.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(25f + wobble));
     } else {
-      matrices.translate(0.15f, -0.05f, 0);
+      matrices.translate(0.15f - 0.0625f, -0.05f + 0.0625f, 0);
       matrices.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(55f));
     }
 

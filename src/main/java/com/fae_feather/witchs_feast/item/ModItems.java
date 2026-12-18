@@ -221,7 +221,6 @@ public class ModItems {
     WITCHS_RAIMENTS.forEach(entries::add);
   }
 
-  /** The hat, robe, trousers and boots of one color. */
   public static List<Item> witchsRaiments(DyeColor color) {
     return List.of(WITCH_HATS.get(color), WITCH_ROBES.get(color), WITCH_TROUSERS.get(color), WITCH_BOOTS.get(color));
   }
