@@ -1,0 +1,109 @@
+{
+  "name": "Zioła",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Magiczne zioła",
+      "text": "Moje badania wskazują, że pewne magiczne zioła mogą wzbogacić moją kuchnię. Muszę przemierzyć odległe krainy, by poznać ich działanie:$(br)$(li)Na jałowych zboczach w pobliżu odległego, słabo oświetlonego statku."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Pod koronami prastarego lasu.$(li)Rośnie na przekór płonącym pustkowiom wokół.$(li)Lśni w smoliście czarnym labiryncie rozbrzmiewających sal.$(li)Wyrasta ze stromych klifów i poszarpanych zboczy."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kwitnie na najwyższych, najśliskszych szczytach.$(li)Skrzy się w barwnej grocie.$(li)Czai się w mętnych mokradłach, gotowa ukłuć każdego, kto ją musnie.$(li)Tańczy w ciemności wśród wodorostów i stworzeń.$(li)Czepia się dusz potępionych."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Paproć Dalekiej Krainy",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Rośnie w Środkowych ziemiach Endu. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielona paproć Dalekiej Krainy$(/l). Posiłki nią doprawione dają Niewidzialność.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Kwiat wróżek",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Rośnie w Ciemnych lasach. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielony kwiat wróżek$(/l). Posiłki nią doprawione sprawiają, że pobliskie rośliny rosną jak posypane mączką kostną.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Netherowy cierń",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Rośnie na Pustkowiach Netheru. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielony netherowy cierń$(/l). Posiłki nią doprawione dają Dotyk Midasa, który zamienia noszone żelazo w złoto.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Pąk sculku",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Rośnie w Głębokim mroku. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielony pąk sculku$(/l). Posiłki nią doprawione dają Szczęście.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Żywopłot chmur",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Rośnie na Wietrznych wzgórzach. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielony żywopłot chmur$(/l). Posiłki nią doprawione dają Powolne opadanie.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Szronogwiazda",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Rośnie na Zamarzniętych szczytach. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielona szronogwiazda$(/l). Posiłki nią doprawione dają Odporność na ogień.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Kryształowa kiść",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Rośnie w Bujnych jaskiniach. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielona kryształowa kiść$(/l). Posiłki nią doprawione sprawiają, że świecisz.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Język czarownicy",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Rośnie na bagnach i bagnach namorzynowych. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielony język czarownicy$(/l). Posiłki nią doprawione oczyszczają cię ze szkodliwych efektów.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Wabik syreny",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Rośnie w głębokich oceanach. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielony wabik syreny$(/l). Posiłki nią doprawione dają Grację delfina.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Łaska trupa",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Rośnie w Dolinach piasku dusz. Przyprawa: $(l:ingredients/ingredients_guide#ground_herbs)Mielona łaska trupa$(/l). Posiłki nią doprawione odpędzają nieumarłych.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Półka na przyprawy",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Mogę zmielić zioła i przechowywać je na półce na przyprawy, by doprawiać nimi posiłki.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

@@ -39,6 +39,10 @@ public class HerbUtil {
     return new Identifier(WitchsFeast.MOD_ID, "item/" + slug(herb) + "_drying");
   }
 
+  public static List<Identifier> rackModelIds() {
+    return HERBS.stream().map(HerbUtil::dryingModelId).toList();
+  }
+
   public static String herbOf(Item item) {
     for (String herb : HERBS) {
       if (item == getHerb(slug(herb)) || item == DRIED_HERBS.get(herb) || item == GROUND_HERBS.get(herb)) {

@@ -4,7 +4,6 @@ import com.fae_feather.witchs_feast.WitchsFeast;
 import com.fae_feather.witchs_feast.block.ModBlocks;
 import com.fae_feather.witchs_feast.item.custom.HerbMealItem;
 import com.fae_feather.witchs_feast.item.custom.KnifeItem;
-import com.fae_feather.witchs_feast.item.custom.WitchsRaimentsItem;
 import com.fae_feather.witchs_feast.util.HerbUtil;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
@@ -172,15 +171,13 @@ public class ModItems {
   public static final Item COOKING_SPOON = registerItem("cooking_spoon", new Item(new FabricItemSettings()));
 
   public static final Item WITCH_HAT = registerItem("witch_hat",
-      new WitchsRaimentsItem(ArmorItem.Type.HELMET, new FabricItemSettings()));
-  public static final Item HORNS = registerItem("horns",
-      new ArmorItem(ArmorMaterials.LEATHER, ArmorItem.Type.HELMET, new FabricItemSettings()));
+      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.HELMET, new FabricItemSettings()));
   public static final Item WITCH_ROBE = registerItem("witch_robe",
-      new WitchsRaimentsItem(ArmorItem.Type.CHESTPLATE, new FabricItemSettings()));
+      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.CHESTPLATE, new FabricItemSettings()));
   public static final Item WITCH_TROUSERS = registerItem("witch_trousers",
-      new WitchsRaimentsItem(ArmorItem.Type.LEGGINGS, new FabricItemSettings()));
+      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.LEGGINGS, new FabricItemSettings()));
   public static final Item WITCH_BOOTS = registerItem("witch_boots",
-      new WitchsRaimentsItem(ArmorItem.Type.BOOTS, new FabricItemSettings()));
+      new ArmorItem(ModArmorMaterials.WITCHS_RAIMENTS, ArmorItem.Type.BOOTS, new FabricItemSettings()));
 
   static void addItemsToIngredientItemGroup(ItemGroup.Entries entries) {
     Field[] fields = ModItems.class.getFields();
@@ -196,7 +193,7 @@ public class ModItems {
               item == ModItems.PRISMARINE_PESTLE || item == ModItems.QUARTZ_PESTLE ||
               item == ModItems.STONE_PESTLE || item == ModItems.TUFF_PESTLE ||
               item == ModItems.WHISK || item == ModItems.COOKING_SPOON ||
-              item instanceof WitchsRaimentsItem || item instanceof KnifeItem) continue;
+              item instanceof ArmorItem || item instanceof KnifeItem) continue;
           entries.add(item);
         }
       } catch (IllegalAccessException ignored) {

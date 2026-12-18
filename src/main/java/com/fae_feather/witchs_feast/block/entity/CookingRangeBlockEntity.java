@@ -238,8 +238,7 @@ public class CookingRangeBlockEntity extends BlockEntity implements ExtendedScre
 
   private void craftItem(ItemStack result) {
     for (int i : INPUT_SLOTS) {
-      ItemStack stack = getStack(i);
-      if (!stack.isEmpty()) stack.decrement(1);
+      consumeIngredient(i, world, pos);
     }
 
     ItemStack currentOutput = getStack(OUTPUT_SLOT);

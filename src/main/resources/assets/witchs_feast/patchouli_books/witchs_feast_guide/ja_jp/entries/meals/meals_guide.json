@@ -1,0 +1,213 @@
+{
+  "name": "料理",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "アップルサイダーのローストポーク",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "豚の肩肉を、リンゴ酒と温かみのあるハーブ、甘酸っぱいリンゴで蒸し焼きにしたロースト。",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. $(l:cookware/cookware_guide#cooking_pot)調理鍋$(/l)でリンゴ酒を煮る。$(br)2. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でリンゴ、ビートルート、ニンニク、玉ねぎを刻む。$(br)3. 生の豚肉を焼く。$(br)4. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)でジャガイモをつぶす。$(br)5. $(l:cookware/cookware_guide#cooking_range)かまど$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "妖精のサラダ",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "食用の花を使った、軽くてさわやかなサラダ。",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. カボチャの種とヒマワリの種を炒る。$(br)2. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "ボリューム満点のラムシチュー",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "根菜とハーブで煮込んだ、濃厚なラム肉のシチュー。",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でニンジン、ニンニク、羊肉、玉ねぎ、パースニップ、ジャガイモを刻む。$(br)2. $(l:cookware/cookware_guide#cooking_pot)調理鍋$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "激辛ドラゴンパイ",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "輪切りの唐辛子とトマトペーストを使った、スパイスの効いたミートパイ。",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)で牛肉、ニンニク、玉ねぎを刻む。$(br)2. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)で唐辛子を切る。$(br)3. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)で小麦粉をこねる。$(br)4. $(l:cookware/cookware_guide#mortar_and_pestle)乳鉢$(/l)でトマトをつぶしてペーストにする。$(br)5. $(l:cookware/cookware_guide#cooking_range)かまど$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "ウサギのポットパイ",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "ウサギ肉を野菜と濃厚なグレイビーで煮込み、サクサクの生地で焼き上げたパイ。",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でニンジン、セロリ、ニンニク、玉ねぎを刻む。$(br)2. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)で小麦粉をこねる。$(br)3. 生のウサギ肉を焼く。$(br)4. $(l:cookware/cookware_guide#cooking_range)かまど$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "詰め物入りローストチキン",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "詰め物をした丸鶏を、完璧に焼き上げた一品。",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でパン、ニンジン、セロリ、ニンニク、玉ねぎを刻む。$(br)2. 鶏肉を焼く。$(br)3. $(l:cookware/cookware_guide#cooking_range)かまど$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "王家の恵み",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "王にふさわしい豪華な食事。",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. 生の牛肉を焼く。$(br)2. $(l:cookware/cookware_guide#cooking_pot)調理鍋$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "セイボリーハンドパイ",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "肉、野菜、スパイスを詰めた、持ち運べる小さなパイ。",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でニンジン、ニンニク、玉ねぎ、ジャガイモ、好きな肉を刻む。$(br)2. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)で小麦粉をこねる。$(br)3. $(l:cookware/cookware_guide#cooking_range)かまど$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "シーフードサラダ",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "タラ、サケ、イカにトマト、ニンニク、玉ねぎを合わせた海の幸のサラダ。",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でタラ、ニンニク、玉ねぎ、サケ、トマトを刻む。$(br)2. $(l:cookware/cookware_guide#cooking_pot)調理鍋$(/l)ですべてを合わせる。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "スイートベリーのクリームパイ",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "スイートベリー、イチゴ、ホイップクリームをたっぷり詰めたサクサクのパイ。",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)で小麦粉をこねる。$(br)2. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)で砂糖と牛乳を泡立てる。$(br)3. $(l:cookware/cookware_guide#cutting_board)まな板$(/l)でイチゴを切る。$(br)4. $(l:cookware/cookware_guide#mixing_bowl)ミキシングボウル$(/l)ですべてを合わせる。"
+    }
+  ],
+  "sortnum": 2
+}

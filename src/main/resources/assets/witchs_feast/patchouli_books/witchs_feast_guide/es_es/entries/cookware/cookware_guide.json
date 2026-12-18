@@ -1,0 +1,57 @@
+{
+  "name": "Utensilios",
+  "icon": "witchs_feast:cooking_pot",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Fogón",
+      "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
+      "text": "Una cocina de ladrillo para preparar comidas completas con varios ingredientes, como el $(l:meals/meals_guide#apple_cider_pork_roast)Asado de cerdo con sidra$(/l). Existe en ladrillo negro, rojo, de arena, de piedra y blanco.",
+      "anchor": "cooking_range"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Olla",
+      "item": "witchs_feast:cooking_pot",
+      "text": "Una olla para hervir y cocer a fuego lento. Úsala para bebidas y guisos como la $(l:ingredients/ingredients_guide#apple_cider)Sidra$(/l), el $(l:meals/meals_guide#hearty_lamb_stew)Estofado de cordero abundante$(/l), el $(l:meals/meals_guide#royal_bounty)Festín real$(/l) y la $(l:meals/meals_guide#seafood_salad)Ensalada de marisco$(/l).",
+      "anchor": "cooking_pot"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Tabla de cortar",
+      "item": "witchs_feast:acacia_cutting_board,witchs_feast:bamboo_cutting_board,witchs_feast:birch_cutting_board,witchs_feast:cherry_cutting_board,witchs_feast:crimson_cutting_board,witchs_feast:dark_oak_cutting_board,witchs_feast:jungle_cutting_board,witchs_feast:mangrove_cutting_board,witchs_feast:oak_cutting_board,witchs_feast:spruce_cutting_board,witchs_feast:warped_cutting_board",
+      "text": "Una tabla para picar y cortar ingredientes. Úsala para preparar verduras, frutas, carnes y más. Existe en muchos tipos de madera.",
+      "anchor": "cutting_board"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Secadero",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "Un soporte que cuelga del techo para secar hierbas. Seca hasta cuatro hierbas frescas a la vez, listas para molerlas en un mortero. Existe en oro, hierro y carbón vegetal.",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Cuchillo de cocina",
+      "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
+      "text": "Un cuchillo pequeño para picar y cortar ingredientes. Úsalo con una tabla de cortar para preparar frutas, verduras y carnes.",
+      "anchor": "knife"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Cuenco para mezclar",
+      "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
+      "text": "Un cuenco para mezclar ingredientes a mano. Úsalo para hacer $(l:ingredients/ingredients_guide#dough)Masa$(/l), $(l:ingredients/ingredients_guide#mashed_potatoes)Puré de patatas$(/l), $(l:ingredients/ingredients_guide#whipped_cream)Nata montada$(/l) y $(l:meals/meals_guide#fairy_salad)Ensalada de hadas$(/l). Existe en arcilla y en muchos colores teñidos.",
+      "anchor": "mixing_bowl"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Mortero",
+      "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
+      "text": "Un mortero para moler ingredientes en polvos y pastas, como $(l:ingredients/ingredients_guide#flour)Harina$(/l) y $(l:ingredients/ingredients_guide#tomato_paste)Concentrado de tomate$(/l). Existe en muchos tipos de piedra.",
+      "anchor": "mortar_and_pestle"
+    }
+  ],
+  "sortnum": 0
+}

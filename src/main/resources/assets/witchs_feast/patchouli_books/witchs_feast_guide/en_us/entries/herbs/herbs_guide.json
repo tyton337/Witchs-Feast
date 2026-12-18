@@ -38,7 +38,7 @@
       "type": "witchs_feast:ingredients_recipe",
       "title": "Netherthorn",
       "result_item": "witchs_feast:netherthorn",
-      "text": "Grows in the Nether Wastes. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Netherthorn$(/l) grant Midas Touch, turning the iron ore you carry into gold ore.",
+      "text": "Grows in the Nether Wastes. Meals seasoned with $(l:ingredients/ingredients_guide#ground_herbs)Ground Netherthorn$(/l) grant Midas Touch, turning the iron you carry into gold.",
       "anchor": "netherthorn",
       "advancement": "witchs_feast:herb_unlocks/netherthorn"
     },

@@ -134,7 +134,8 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
   }
 
   private void refreshRecipe(BlockState state) {
-    this.cachedResult = CookingRecipeUtil.getCustomRecipeResult(state.getBlock(), inventory);
+    ItemStack result = CookingRecipeUtil.getCustomRecipeResult(state.getBlock(), inventory);
+    this.cachedResult = !result.isEmpty() && CookingRecipeUtil.isGridPure(inventory, result) ? result : ItemStack.EMPTY;
     this.recipeDirty = false;
   }
 
@@ -196,7 +197,7 @@ public class CookingPotBlockEntity extends BlockEntity implements ExtendedScreen
 
   private void craftItem(ItemStack result) {
     for (int i = 0; i < 9; i++) {
-      this.removeStack(i, 1);
+      this.consumeIngredient(i, world, pos);
     }
     ItemStack currentOutput = this.getStack(OUTPUT_SLOT);
     if (currentOutput.isEmpty()) {

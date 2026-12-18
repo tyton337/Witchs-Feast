@@ -23,16 +23,15 @@ import net.minecraft.world.World;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Set;
 
 public class DryingRackBlockEntityRenderer implements BlockEntityRenderer<DryingRackBlockEntity> {
   private static final float HANG_Y = 6.2f / 16f;
   private static final float RADIUS = 7.7f / 16f;
-  private static final float SCALE = 0.5f;
+  private static final float NON_HERB_SCALE = 0.5f;
+  private static final float NON_HERB_DROP = 3f / 16f;
 
   private final ItemRenderer itemRenderer;
   private Map<Item, Identifier> dryingModels;
-  private Set<Item> driedHerbs;
 
   public DryingRackBlockEntityRenderer(BlockEntityRendererFactory.Context context) {
     this.itemRenderer = context.getItemRenderer();
@@ -54,20 +53,23 @@ public class DryingRackBlockEntityRenderer implements BlockEntityRenderer<Drying
       if (stack.isEmpty()) continue;
 
       Identifier dryingModelId = dryingModels().get(stack.getItem());
-      boolean prerotated = dryingModelId != null || driedHerbs.contains(stack.getItem());
+      boolean prerotated = dryingModelId != null;
       BakedModel model = dryingModelId != null
           ? MinecraftClient.getInstance().getBakedModelManager().getModel(dryingModelId)
           : itemRenderer.getModel(stack, world, null, seed + lane);
       SpriteContents sprite = model.getParticleSprite().getContents();
       float aspect = (float) sprite.getHeight() / sprite.getWidth();
+      boolean herb = prerotated || HerbUtil.DRIED_HERBS.containsValue(stack.getItem());
+      float scale = herb ? 1f : NON_HERB_SCALE;
+      float drop = herb ? 0f : NON_HERB_DROP;
 
       matrices.push();
       matrices.translate(0.5f, HANG_Y, 0.5f);
       matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(-facing.asRotation()));
       matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees((lane - 1) * step));
-      matrices.translate(0f, -SCALE * aspect / 2f, RADIUS);
-      if (!prerotated) matrices.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(180));
-      matrices.scale(SCALE, SCALE * aspect, SCALE);
+      matrices.translate(0f, -scale * aspect / 2f - drop, RADIUS);
+      if (!prerotated) matrices.multiply(RotationAxis.POSITIVE_X.rotationDegrees(180));
+      matrices.scale(scale, scale * aspect, scale);
       itemRenderer.renderItem(stack, ModelTransformationMode.FIXED, false, matrices, vertexConsumers,
           light, OverlayTexture.DEFAULT_UV, model);
       matrices.pop();
@@ -80,7 +82,6 @@ public class DryingRackBlockEntityRenderer implements BlockEntityRenderer<Drying
       for (String herb : HerbUtil.HERBS) {
         dryingModels.put(HerbUtil.getHerb(HerbUtil.slug(herb)), HerbUtil.dryingModelId(herb));
       }
-      driedHerbs = Set.copyOf(HerbUtil.DRIED_HERBS.values());
     }
     return dryingModels;
   }

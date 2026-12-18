@@ -18,9 +18,10 @@
       "i2": "witchs_feast:chopped_apples",
       "i3": "witchs_feast:chopped_beetroot",
       "i4": "witchs_feast:chopped_garlic",
-      "i5": "witchs_feast:chopped_onions",
-      "i6": "minecraft:cooked_porkchop",
-      "i7": "witchs_feast:mashed_potatoes",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
       "text": "1. Boil cider in a $(l:cookware/cookware_guide#cooking_pot)Cooking Pot$().$(br)2. Chop apples, beetroot, garlic, onions on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)3. Cook raw porkchop.$(br)4. Mash potatoes in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)5. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
     },
     {
@@ -103,7 +104,7 @@
       "i6": "witchs_feast:dough",
       "i7": "witchs_feast:dough",
       "i8": "witchs_feast:dough",
-      "text": "1. Chop the carrots, celery, garlic, and onions, on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Fold flour in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)3. Cook raw rabbit.$(br)4. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+      "text": "1. Chop the carrots, celery, garlic, and onions on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Fold flour in a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$().$(br)3. Cook raw rabbit.$(br)4. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
     },
     {
       "type": "witchs_feast:food_intro",
@@ -124,7 +125,7 @@
       "i6": "witchs_feast:chopped_garlic",
       "i7": "witchs_feast:chopped_garlic",
       "i8": "witchs_feast:chopped_onions",
-      "text": "1. Chop the bread, carrots, celery, garlic, and onions, on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Cook the chicken.$(br)3. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
+      "text": "1. Chop the bread, carrots, celery, garlic, and onions on a $(l:cookware/cookware_guide#cutting_board)Cutting Board$().$(br)2. Cook the chicken.$(br)3. Combine in a $(l:cookware/cookware_guide#cooking_range)Cooking Range$()."
     },
     {
       "type": "witchs_feast:food_intro",
@@ -169,7 +170,7 @@
       "type": "witchs_feast:food_intro",
       "title": "Seafood Salad",
       "image": "witchs_feast:textures/item/seafood_salad.png",
-      "text": "A light and refreshing salad made with edible flowers.",
+      "text": "A briny salad of cod, salmon and squid, tossed with tomatoes, garlic and onions.",
       "anchor": "seafood_salad"
     },
     {
@@ -190,7 +191,7 @@
       "type": "witchs_feast:food_intro",
       "title": "Sweet Berry Cream Pie",
       "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
-      "text": "A light and refreshing salad made with edible flowers.",
+      "text": "A flaky pie filled with sweet berries, strawberries and whipped cream.",
       "anchor": "sweet_berry_cream_pie"
     },
     {

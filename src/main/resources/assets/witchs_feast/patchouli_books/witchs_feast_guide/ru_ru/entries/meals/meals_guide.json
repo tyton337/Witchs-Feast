@@ -1,0 +1,213 @@
+{
+  "name": "Блюда",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Свинина, запечённая в сидре",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Свиная лопатка, тушённая в сидре с согревающими травами и кисло-сладкими яблоками.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. Сварите сидр в $(l:cookware/cookware_guide#cooking_pot)котелке$(/l).$(br)2. Нарежьте яблоки, свёклу, чеснок и лук на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)3. Приготовьте сырую свинину.$(br)4. Разомните картофель в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l).$(br)5. Соедините всё на $(l:cookware/cookware_guide#cooking_range)кухонной печи$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Волшебный салат",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "Лёгкий освежающий салат со съедобными цветами.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Обжарьте тыквенные и подсолнечные семечки.$(br)2. Соедините всё в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Сытное рагу из баранины",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "Сытное рагу из ягнятины, тушённое с корнеплодами и травами.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Нарежьте морковь, чеснок, баранину, лук, пастернак и картофель на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)2. Соедините всё в $(l:cookware/cookware_guide#cooking_pot)котелке$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Острый драконий пирог",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "Пряный мясной пирог с острым перцем и томатной пастой.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Нарежьте говядину, чеснок и лук на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)2. Нарежьте острый перец на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)3. Замесите муку в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l).$(br)4. Раздавите помидоры в пасту в $(l:cookware/cookware_guide#mortar_and_pestle)ступке$(/l).$(br)5. Соедините всё на $(l:cookware/cookware_guide#cooking_range)кухонной печи$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Пирог с кроликом",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Крольчатина, тушённая в густой подливке с овощами и запечённая в слоёном тесте.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Нарежьте морковь, сельдерей, чеснок и лук на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)2. Замесите муку в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l).$(br)3. Приготовьте сырую крольчатину.$(br)4. Соедините всё на $(l:cookware/cookware_guide#cooking_range)кухонной печи$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Фаршированная жареная курица",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "Целая курица с начинкой, зажаренная до совершенства.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Нарежьте хлеб, морковь, сельдерей, чеснок и лук на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)2. Приготовьте курицу.$(br)3. Соедините всё на $(l:cookware/cookware_guide#cooking_range)кухонной печи$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Королевское изобилие",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "Роскошное блюдо, достойное короля.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Приготовьте сырую говядину.$(br)2. Соедините всё в $(l:cookware/cookware_guide#cooking_pot)котелке$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Пикантный пирожок",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "Небольшой пирожок в дорогу с начинкой из мяса, овощей и специй.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Нарежьте морковь, чеснок, лук, картофель и мясо на выбор на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)2. Замесите муку в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l).$(br)3. Соедините всё на $(l:cookware/cookware_guide#cooking_range)кухонной печи$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Салат из морепродуктов",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "Морской салат из трески, лосося и кальмара с помидорами, чесноком и луком.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Нарежьте треску, чеснок, лук, лосося и помидоры на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)2. Соедините всё в $(l:cookware/cookware_guide#cooking_pot)котелке$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Пирог со сладкими ягодами и кремом",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "Рассыпчатый пирог со сладкими ягодами, клубникой и взбитыми сливками.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Замесите муку в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l).$(br)2. Взбейте сахар с молоком в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l).$(br)3. Нарежьте клубнику на $(l:cookware/cookware_guide#cutting_board)разделочной доске$(/l).$(br)4. Соедините всё в $(l:cookware/cookware_guide#mixing_bowl)миске для смешивания$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

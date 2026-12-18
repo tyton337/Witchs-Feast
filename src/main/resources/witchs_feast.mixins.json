@@ -3,15 +3,15 @@
   "package": "com.fae_feather.witchs_feast.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
+    "custom.EffectReapplyMixin",
     "custom.ExperienceOrbEntityMixin",
     "custom.LivingEntityAccessor",
-    "custom.LivingEntityInvoker",
     "custom.LivingEntityMixin",
     "custom.SilentMixin",
-    "custom.WitchsRaimentsEffectMixin",
     "WitchsFeastMixin"
   ],
   "client": [
-    "client.AdvancementTabMixin"
+    "client.AdvancementTabMixin",
+    "client.PlayerSwimTiltMixin"
   ]
 }

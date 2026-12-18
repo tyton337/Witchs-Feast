@@ -1,0 +1,109 @@
+{
+  "name": "허브",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "마법의 허브",
+      "text": "연구에 따르면 어떤 마법의 허브는 요리를 한층 돋보이게 한다. 그 효과를 밝히려면 먼 땅을 찾아다녀야 한다.$(br)$(li)멀리 떠 있는 희미한 배로 이어지는 황량한 언덕 비탈에서."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)고대 숲의 우거진 나무 아래에서.$(li)불타는 황무지 한가운데서도 꿋꿋이 자란다.$(li)메아리치는 회랑이 이어진 칠흑 같은 미궁 속에서 은은히 빛난다.$(li)가파른 절벽과 험준한 지형에서 솟아난다."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)가장 높고 미끄러운 봉우리 위에서 핀다.$(li)화려한 동굴 속에서 반짝인다.$(li)탁한 늪에 숨어 스치는 것은 무엇이든 찌를 준비를 한다.$(li)어둠 속에서 켈프와 생물들과 함께 춤춘다.$(li)저주받은 자들의 영혼에 매달려 있다."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "머나먼 세계의 고사리",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "엔드 중지대에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 머나먼 세계의 고사리$(/l) 양념을 넣은 요리를 먹으면 투명화 효과를 얻습니다.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "요정꽃",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "어두운 숲에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 요정꽃$(/l) 양념을 넣은 요리를 먹으면 주변 식물이 뼛가루를 뿌린 듯 자랍니다.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "네더가시",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "네더 황무지에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 네더가시$(/l) 양념을 넣은 요리를 먹으면 미다스의 손 효과를 얻어 지닌 철이 금으로 변합니다.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "스컬크 꽃봉오리",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "깊은 어둠에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 스컬크 꽃봉오리$(/l) 양념을 넣은 요리를 먹으면 행운 효과를 얻습니다.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "구름 위 산울타리",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "바람이 부는 언덕에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 구름 위 산울타리$(/l) 양념을 넣은 요리를 먹으면 느린 낙하 효과를 얻습니다.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "서리별",
+      "result_item": "witchs_feast:rimestar",
+      "text": "얼어붙은 봉우리에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 서리별$(/l) 양념을 넣은 요리를 먹으면 화염 저항 효과를 얻습니다.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "수정 무리",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "무성한 동굴에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 수정 무리$(/l) 양념을 넣은 요리를 먹으면 몸이 빛납니다.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "마녀의 혀",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "늪과 맹그로브 늪에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 마녀의 혀$(/l) 양념을 넣은 요리를 먹으면 해로운 효과가 정화됩니다.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "세이렌의 유혹",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "깊은 바다에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 세이렌의 유혹$(/l) 양념을 넣은 요리를 먹으면 돌고래의 우아함 효과를 얻습니다.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "시체의 은총",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "영혼 모래 골짜기에서 자랍니다. $(l:ingredients/ingredients_guide#ground_herbs)빻은 시체의 은총$(/l) 양념을 넣은 요리를 먹으면 언데드가 다가오지 않습니다.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "향신료 선반",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "허브를 빻아 향신료 선반에 보관해 두면 요리에 양념으로 쓸 수 있다.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

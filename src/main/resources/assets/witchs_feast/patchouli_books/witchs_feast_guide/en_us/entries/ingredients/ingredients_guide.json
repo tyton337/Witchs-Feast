@@ -21,7 +21,7 @@
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:dough",
       "title": "Dough",
-      "text": "Fold 2 flour into dough with a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$(/l).",
+      "text": "Fold 3 flour into dough with a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$(/l).",
       "anchor": "dough"
     },
     {
@@ -51,7 +51,7 @@
       "type": "witchs_feast:ingredients_recipe",
       "result_item": "witchs_feast:mashed_potatoes",
       "title": "Mashed Potatoes",
-      "text": "Press 4 chopped potatoes into mashed potatoes with a $(l:cookware/cookware_guide#mortar_and_pestle)Mortar and Pestle$(/l).",
+      "text": "Mash 4 chopped potatoes into mashed potatoes with a $(l:cookware/cookware_guide#mixing_bowl)Mixing Bowl$(/l).",
       "anchor": "mashed_potatoes"
     },
     {

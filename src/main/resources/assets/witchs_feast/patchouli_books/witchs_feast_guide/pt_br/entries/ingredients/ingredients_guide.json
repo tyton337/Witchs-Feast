@@ -1,0 +1,73 @@
+{
+  "name": "Ingredientes",
+  "icon": "witchs_feast:tomato_paste",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:apple_cider",
+      "title": "Sidra de maçã",
+      "text": "Ferva 4 maçãs em uma $(l:cookware/cookware_guide#cooking_pot)panela$(/l) sobre uma fogueira ou em um $(l:cookware/cookware_guide#cooking_range)fogão$(/l).",
+      "anchor": "apple_cider"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:chopped_apples,witchs_feast:chopped_beef,witchs_feast:chopped_beetroot,witchs_feast:chopped_bread,witchs_feast:chopped_carrots,witchs_feast:chopped_celery,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_garlic,witchs_feast:chopped_lettuce,witchs_feast:chopped_mutton,witchs_feast:chopped_onions,witchs_feast:chopped_parsnips,witchs_feast:chopped_porkchop,witchs_feast:chopped_potatoes,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon,witchs_feast:chopped_tomatoes,witchs_feast:hot_pepper_sliced,witchs_feast:strawberries_sliced",
+      "title": "Ingredientes picados",
+      "text": "Pique carnes, frutas e legumes com uma $(l:cookware/cookware_guide#knife)faca$(/l) em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).",
+      "anchor": "chopped_ingredients"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:dough",
+      "title": "Massa",
+      "text": "Sove 3 farinhas em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l) para fazer massa.",
+      "anchor": "dough"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:far_realm_fern_dried,witchs_feast:fairyblossom_dried,witchs_feast:netherthorn_dried,witchs_feast:skulkbud_dried,witchs_feast:cloudtop_hedge_dried,witchs_feast:rimestar_dried,witchs_feast:crystal_cluster_dried,witchs_feast:witches_tongue_dried,witchs_feast:sirens_lure_dried,witchs_feast:corpse_grace_dried",
+      "title": "Ervas secas",
+      "text": "Pendure ervas frescas em um $(l:cookware/cookware_guide#drying_rack)varal de secagem$(/l) para secá-las.",
+      "anchor": "dried_herbs",
+      "advancement": "witchs_feast:obtain_herb"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:flour",
+      "title": "Farinha",
+      "text": "Moa trigo em um $(l:cookware/cookware_guide#mortar_and_pestle)almofariz$(/l) para fazer farinha.",
+      "anchor": "flour"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:far_realm_fern_ground,witchs_feast:fairyblossom_ground,witchs_feast:netherthorn_ground,witchs_feast:skulkbud_ground,witchs_feast:cloudtop_hedge_ground,witchs_feast:rimestar_ground,witchs_feast:crystal_cluster_ground,witchs_feast:witches_tongue_ground,witchs_feast:sirens_lure_ground,witchs_feast:corpse_grace_ground",
+      "title": "Ervas moídas",
+      "text": "Moa $(l:ingredients/ingredients_guide#dried_herbs)ervas secas$(/l) em um $(l:cookware/cookware_guide#mortar_and_pestle)almofariz$(/l) para obter ervas moídas.",
+      "anchor": "ground_herbs",
+      "advancement": "witchs_feast:obtain_herb"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:mashed_potatoes",
+      "title": "Purê de batatas",
+      "text": "Amasse 4 batatas picadas em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l) para fazer purê.",
+      "anchor": "mashed_potatoes"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:tomato_paste",
+      "title": "Extrato de tomate",
+      "text": "Esmague tomates em um $(l:cookware/cookware_guide#mortar_and_pestle)almofariz$(/l) para fazer extrato de tomate.",
+      "anchor": "tomato_paste"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:whipped_cream",
+      "title": "Chantili",
+      "text": "Bata 3 leites e 1 açúcar em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l) para fazer chantili.",
+      "anchor": "whipped_cream"
+    }
+  ],
+  "sortnum": 1
+}

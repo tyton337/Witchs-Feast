@@ -1,0 +1,57 @@
+{
+  "name": "Utensílios",
+  "icon": "witchs_feast:cooking_pot",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Fogão",
+      "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
+      "text": "Um fogão de tijolos para preparar refeições completas com vários ingredientes, como o $(l:meals/meals_guide#apple_cider_pork_roast)Lombo de porco com sidra$(/l). Existe em tijolos pretos, vermelhos, de areia, de pedra e brancos.",
+      "anchor": "cooking_range"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Panela",
+      "item": "witchs_feast:cooking_pot",
+      "text": "Uma panela para ferver e cozinhar em fogo baixo. Use-a para bebidas e ensopados como a $(l:ingredients/ingredients_guide#apple_cider)Sidra de maçã$(/l), o $(l:meals/meals_guide#hearty_lamb_stew)Ensopado de cordeiro reforçado$(/l), o $(l:meals/meals_guide#royal_bounty)Banquete real$(/l) e a $(l:meals/meals_guide#seafood_salad)Salada de frutos do mar$(/l).",
+      "anchor": "cooking_pot"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Tábua de corte",
+      "item": "witchs_feast:acacia_cutting_board,witchs_feast:bamboo_cutting_board,witchs_feast:birch_cutting_board,witchs_feast:cherry_cutting_board,witchs_feast:crimson_cutting_board,witchs_feast:dark_oak_cutting_board,witchs_feast:jungle_cutting_board,witchs_feast:mangrove_cutting_board,witchs_feast:oak_cutting_board,witchs_feast:spruce_cutting_board,witchs_feast:warped_cutting_board",
+      "text": "Uma tábua para picar e fatiar ingredientes. Use-a para preparar legumes, frutas, carnes e mais. Existe em muitos tipos de madeira.",
+      "anchor": "cutting_board"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Varal de secagem",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "Um suporte pendurado no teto para secar ervas. Seca até quatro ervas frescas de uma vez, prontas para moer em um almofariz. Existe em ouro, ferro e carvão vegetal.",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Faca de cozinha",
+      "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
+      "text": "Uma faca pequena para picar e fatiar ingredientes. Use-a com uma tábua de corte para preparar frutas, legumes e carnes.",
+      "anchor": "knife"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Tigela de mistura",
+      "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
+      "text": "Uma tigela para misturar ingredientes à mão. Use-a para fazer $(l:ingredients/ingredients_guide#dough)Massa$(/l), $(l:ingredients/ingredients_guide#mashed_potatoes)Purê de batatas$(/l), $(l:ingredients/ingredients_guide#whipped_cream)Chantili$(/l) e $(l:meals/meals_guide#fairy_salad)Salada das fadas$(/l). Existe em argila e em muitas cores.",
+      "anchor": "mixing_bowl"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Almofariz e pilão",
+      "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
+      "text": "Um almofariz para moer ingredientes em pós e pastas, como a $(l:ingredients/ingredients_guide#flour)Farinha$(/l) e o $(l:ingredients/ingredients_guide#tomato_paste)Extrato de tomate$(/l). Existe em muitos tipos de pedra.",
+      "anchor": "mortar_and_pestle"
+    }
+  ],
+  "sortnum": 0
+}

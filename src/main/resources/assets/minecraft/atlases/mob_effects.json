@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "minecraft:item/bone_meal",
+      "sprite": "witchs_feast:bonemeal"
+    },
+    {
+      "type": "single",
+      "resource": "minecraft:item/milk_bucket",
+      "sprite": "witchs_feast:purify_effect"
+    }
+  ]
+}

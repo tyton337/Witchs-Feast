@@ -1,0 +1,109 @@
+{
+  "name": "Herbes",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Herbes magiques",
+      "text": "Mes recherches suggèrent que certaines herbes magiques peuvent sublimer ma cuisine. Je dois explorer des terres lointaines pour découvrir leurs effets :$(br)$(li)Sur les coteaux arides menant à un navire lointain, faiblement éclairé."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Sous la canopée d'une forêt ancienne.$(li)Prospérant malgré les terres brûlantes qui l'entourent.$(li)Scintillant dans un labyrinthe noir d'encre aux salles résonnantes.$(li)Jaillissant de falaises abruptes et de terrains accidentés."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Fleurissant au sommet des cimes les plus hautes et glissantes.$(li)Étincelant dans une grotte éclatante.$(li)Tapie dans les marécages troubles, prête à piquer quiconque la frôle.$(li)Dansant dans le noir avec les algues et les créatures.$(li)Accrochée aux âmes des damnés."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Fougère des Terres lointaines",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Pousse dans les Terres centrales de l'End. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Fougère des Terres lointaines moulue$(/l) confèrent l'Invisibilité.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Fleur de fée",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Pousse dans les Forêts noires. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Fleur de fée moulue$(/l) font pousser les plantes alentour, comme saupoudrées de poudre d'os.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Épine du Nether",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Pousse dans les Déserts du Nether. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Épine du Nether moulue$(/l) confèrent le Toucher de Midas, qui change en or le fer que vous portez.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Bourgeon de sculk",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Pousse dans les Profondeurs sombres. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Bourgeon de sculk moulu$(/l) confèrent la Chance.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Haie des nuages",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Pousse sur les Collines venteuses. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Haie des nuages moulue$(/l) confèrent la Chute lente.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Étoile de givre",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Pousse sur les Pics gelés. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Étoile de givre moulue$(/l) confèrent la Résistance au feu.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Amas de cristal",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Pousse dans les Grottes luxuriantes. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Amas de cristal moulu$(/l) vous font briller.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Langue de sorcière",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Pousse dans les marais et les mangroves. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Langue de sorcière moulue$(/l) vous purifient des effets néfastes.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Leurre de sirène",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Pousse dans les océans profonds. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Leurre de sirène moulu$(/l) confèrent la Grâce du dauphin.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Grâce du cadavre",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Pousse dans les Vallées des âmes. Les repas assaisonnés de $(l:ingredients/ingredients_guide#ground_herbs)Grâce du cadavre moulue$(/l) repoussent les morts-vivants.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Étagère à épices",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Je peux moudre mes herbes et les ranger sur une étagère à épices pour assaisonner mes repas.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

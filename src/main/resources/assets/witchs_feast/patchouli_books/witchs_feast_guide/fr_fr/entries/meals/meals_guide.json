@@ -1,0 +1,213 @@
+{
+  "name": "Repas",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Rôti de porc au cidre",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Épaule de porc rôtie, braisée au cidre, aux herbes chaudes et aux pommes acidulées.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. Faites bouillir le cidre dans une $(l:cookware/cookware_guide#cooking_pot)marmite$(/l).$(br)2. Hachez pommes, betterave, ail et oignons sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)3. Faites cuire la côtelette crue.$(br)4. Écrasez les pommes de terre dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l).$(br)5. Assemblez le tout sur une $(l:cookware/cookware_guide#cooking_range)cuisinière$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Salade féerique",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "Une salade légère et rafraîchissante aux fleurs comestibles.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Faites griller graines de citrouille et graines de tournesol.$(br)2. Assemblez le tout dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Ragoût d'agneau copieux",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "Un ragoût d'agneau généreux, mijoté avec des légumes racines et des herbes.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Hachez carottes, ail, mouton, oignons, panais et pommes de terre sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)2. Assemblez le tout dans une $(l:cookware/cookware_guide#cooking_pot)marmite$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Tourte du dragon épicée",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "Une tourte à la viande épicée, garnie de piments en rondelles et de concentré de tomate.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Hachez bœuf, ail et oignons sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)2. Tranchez le piment sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)3. Pétrissez la farine dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l).$(br)4. Écrasez les tomates dans un $(l:cookware/cookware_guide#mortar_and_pestle)mortier$(/l) en concentré.$(br)5. Assemblez le tout sur une $(l:cookware/cookware_guide#cooking_range)cuisinière$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Tourte au lapin",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Du lapin mijoté dans une sauce onctueuse avec des légumes, cuit sous une croûte feuilletée.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Hachez carottes, céleri, ail et oignons sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)2. Pétrissez la farine dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l).$(br)3. Faites cuire le lapin cru.$(br)4. Assemblez le tout sur une $(l:cookware/cookware_guide#cooking_range)cuisinière$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Poulet farci rôti",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "Un poulet entier farci et rôti à la perfection.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Hachez pain, carottes, céleri, ail et oignons sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)2. Faites cuire le poulet.$(br)3. Assemblez le tout sur une $(l:cookware/cookware_guide#cooking_range)cuisinière$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Festin royal",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "Un repas somptueux, digne d'un roi.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Faites cuire le bœuf cru.$(br)2. Assemblez le tout dans une $(l:cookware/cookware_guide#cooking_pot)marmite$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Chausson salé",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "Un petit chausson à emporter, garni de viande, de légumes et d'épices.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Hachez carottes, ail, oignons, pommes de terre et la viande de votre choix sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)2. Pétrissez la farine dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l).$(br)3. Assemblez le tout sur une $(l:cookware/cookware_guide#cooking_range)cuisinière$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Salade de fruits de mer",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "Une salade iodée de cabillaud, de saumon et de calmar, aux tomates, à l'ail et aux oignons.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Hachez cabillaud, ail, oignons, saumon et tomates sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)2. Assemblez le tout dans une $(l:cookware/cookware_guide#cooking_pot)marmite$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Tarte à la crème et aux baies sucrées",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "Une tarte croustillante garnie de baies sucrées, de fraises et de crème fouettée.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Pétrissez la farine dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l).$(br)2. Fouettez sucre et lait dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l).$(br)3. Tranchez les fraises sur une $(l:cookware/cookware_guide#cutting_board)planche à découper$(/l).$(br)4. Assemblez le tout dans un $(l:cookware/cookware_guide#mixing_bowl)bol à mélanger$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

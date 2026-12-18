@@ -1,0 +1,109 @@
+{
+  "name": "Ervas",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Ervas mágicas",
+      "text": "Minhas pesquisas sugerem que certas ervas mágicas podem realçar minha culinária. Preciso explorar terras distantes para descobrir seus efeitos:$(br)$(li)Nas encostas áridas que levam a um navio distante e mal iluminado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Sob as copas de uma floresta antiga.$(li)Prosperando apesar das terras ardentes ao redor.$(li)Reluzindo em um labirinto escuro como breu de salões ecoantes.$(li)Despontando de penhascos íngremes e terrenos acidentados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Florescendo nos cumes mais altos e escorregadios.$(li)Cintilando em uma gruta vibrante.$(li)À espreita nos brejos turvos, pronta para espetar quem passar.$(li)Dançando no escuro com algas e criaturas.$(li)Agarrada às almas dos condenados."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Samambaia do Reino Distante",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Cresce nas Terras Médias do End. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Samambaia do Reino Distante moída$(/l) concedem Invisibilidade.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Flor-de-fada",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Cresce nas Florestas Escuras. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Flor-de-fada moída$(/l) fazem as plantas próximas crescerem, como se polvilhadas com farinha de osso.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Espinho do Nether",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Cresce nos Ermos do Nether. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Espinho do Nether moído$(/l) concedem Toque de Midas, que transforma em ouro o ferro que você carrega.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Broto de sculk",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Cresce na Escuridão Profunda. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Broto de sculk moído$(/l) concedem Sorte.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Sebe das nuvens",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Cresce nas Colinas Ventosas. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Sebe das nuvens moída$(/l) concedem Queda Lenta.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Estrela de geada",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Cresce nos Picos Congelados. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Estrela de geada moída$(/l) concedem Resistência ao Fogo.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Aglomerado de cristal",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Cresce nas Cavernas Verdejantes. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Aglomerado de cristal moído$(/l) fazem você brilhar.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Língua de bruxa",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Cresce em pântanos e manguezais. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Língua de bruxa moída$(/l) purificam você de efeitos nocivos.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Chamariz de sereia",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Cresce nos oceanos profundos. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Chamariz de sereia moído$(/l) concedem Graça do Golfinho.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Graça do cadáver",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Cresce nos Vales de Areia das Almas. Refeições temperadas com $(l:ingredients/ingredients_guide#ground_herbs)Graça do cadáver moída$(/l) repelem os mortos-vivos.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Porta-temperos",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Posso moer minhas ervas e guardá-las em um porta-temperos para temperar minhas refeições.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

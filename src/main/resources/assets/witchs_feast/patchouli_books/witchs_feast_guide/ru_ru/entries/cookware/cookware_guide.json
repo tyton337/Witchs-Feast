@@ -1,0 +1,57 @@
+{
+  "name": "Кухонная утварь",
+  "icon": "witchs_feast:cooking_pot",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Кухонная печь",
+      "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
+      "text": "Кирпичная печь для приготовления полноценных блюд из нескольких ингредиентов, таких как $(l:meals/meals_guide#apple_cider_pork_roast)Свинина, запечённая в сидре$(/l). Бывает из чёрного, красного, песчаного, каменного и белого кирпича.",
+      "anchor": "cooking_range"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Котелок",
+      "item": "witchs_feast:cooking_pot",
+      "text": "Котелок для варки и тушения. В нём готовят напитки и рагу, такие как $(l:ingredients/ingredients_guide#apple_cider)Яблочный сидр$(/l), $(l:meals/meals_guide#hearty_lamb_stew)Сытное рагу из баранины$(/l), $(l:meals/meals_guide#royal_bounty)Королевское изобилие$(/l) и $(l:meals/meals_guide#seafood_salad)Салат из морепродуктов$(/l).",
+      "anchor": "cooking_pot"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Разделочная доска",
+      "item": "witchs_feast:acacia_cutting_board,witchs_feast:bamboo_cutting_board,witchs_feast:birch_cutting_board,witchs_feast:cherry_cutting_board,witchs_feast:crimson_cutting_board,witchs_feast:dark_oak_cutting_board,witchs_feast:jungle_cutting_board,witchs_feast:mangrove_cutting_board,witchs_feast:oak_cutting_board,witchs_feast:spruce_cutting_board,witchs_feast:warped_cutting_board",
+      "text": "Доска для нарезки ингредиентов. На ней готовят овощи, фрукты, мясо и многое другое. Бывает из разных пород дерева.",
+      "anchor": "cutting_board"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Сушилка",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "Подвесная сушилка для трав, крепится к потолку. Сушит до четырёх свежих трав за раз, чтобы потом растолочь их в ступке. Бывает из золота, железа и древесного угля.",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Кухонный нож",
+      "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
+      "text": "Небольшой нож для нарезки ингредиентов. Используйте его с разделочной доской, чтобы готовить фрукты, овощи и мясо.",
+      "anchor": "knife"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Миска для смешивания",
+      "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
+      "text": "Миска для ручного смешивания ингредиентов. В ней готовят: $(l:ingredients/ingredients_guide#dough)Тесто$(/l), $(l:ingredients/ingredients_guide#mashed_potatoes)Картофельное пюре$(/l), $(l:ingredients/ingredients_guide#whipped_cream)Взбитые сливки$(/l) и $(l:meals/meals_guide#fairy_salad)Волшебный салат$(/l). Бывает из глины и многих цветов.",
+      "anchor": "mixing_bowl"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Ступка с пестиком",
+      "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
+      "text": "Ступка для растирания ингредиентов в порошки и пасты, такие как $(l:ingredients/ingredients_guide#flour)Мука$(/l) и $(l:ingredients/ingredients_guide#tomato_paste)Томатная паста$(/l). Бывает из многих видов камня.",
+      "anchor": "mortar_and_pestle"
+    }
+  ],
+  "sortnum": 0
+}

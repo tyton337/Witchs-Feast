@@ -4,7 +4,7 @@ import com.fae_feather.witchs_feast.block.ModBlockGroups;
 import com.fae_feather.witchs_feast.block.ModBlocks;
 import com.fae_feather.witchs_feast.block.entity.ModBlockEntities;
 import com.fae_feather.witchs_feast.block.entity.renderer.*;
-import com.fae_feather.witchs_feast.client.Horns;
+import com.fae_feather.witchs_feast.client.WitchArmor;
 import com.fae_feather.witchs_feast.item.ModItems;
 import com.fae_feather.witchs_feast.screen.*;
 import com.fae_feather.witchs_feast.util.HerbUtil;
@@ -14,23 +14,24 @@ import net.fabricmc.fabric.api.client.model.loading.v1.ModelLoadingPlugin;
 import net.fabricmc.fabric.api.client.rendering.v1.ArmorRenderer;
 import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
+import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
+import net.fabricmc.fabric.api.resource.SimpleSynchronousResourceReloadListener;
 import net.minecraft.block.Block;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.screen.ingame.HandledScreens;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
-import net.minecraft.entity.EquipmentSlot;
+import net.minecraft.resource.ResourceManager;
+import net.minecraft.resource.ResourceType;
 import net.minecraft.util.Identifier;
 
 public class WitchsFeastClient implements ClientModInitializer {
-  private static Horns hornsModel;
-  private static final Identifier TEXTURE =
-      new Identifier(WitchsFeast.MOD_ID, "textures/models/armor/horns.png");
+  private static WitchArmor witchArmorModel;
 
   @Override
   public void onInitializeClient() {
     ModelLoadingPlugin.register(context ->
-        context.addModels(HerbUtil.HERBS.stream().map(HerbUtil::dryingModelId).toList()));
+        context.addModels(HerbUtil.rackModelIds()));
     BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CELERY_CROP, RenderLayer.getCutout());
     BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.GARLIC_CROP, RenderLayer.getCutout());
     BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.HOT_PEPPER_CROP, RenderLayer.getCutout());
@@ -145,18 +146,31 @@ public class WitchsFeastClient implements ClientModInitializer {
     BlockEntityRendererRegistry.register(ModBlockEntities.COOKING_RANGE_BLOCK_ENTITY,
         CookingRangeBlockEntityRenderer::new);
     BlockEntityRendererRegistry.register(ModBlockEntities.COOKING_POT_BLOCK_ENTITY, CookingPotBlockEntityRenderer::new);
-    EntityModelLayerRegistry.registerModelLayer(Horns.LAYER_LOCATION, Horns::getTexturedModelData);
 
+    ResourceManagerHelper.get(ResourceType.CLIENT_RESOURCES).registerReloadListener(
+        new SimpleSynchronousResourceReloadListener() {
+          @Override
+          public Identifier getFabricId() {
+            return new Identifier(WitchsFeast.MOD_ID, "armor_models");
+          }
+
+          @Override
+          public void reload(ResourceManager manager) {
+            witchArmorModel = null;
+          }
+        });
+
+    EntityModelLayerRegistry.registerModelLayer(WitchArmor.LAYER_LOCATION, WitchArmor::getTexturedModelData);
     ArmorRenderer.register((matrices, vertexConsumers, stack, entity, slot, light, contextModel) -> {
-      if (hornsModel == null) {
-        hornsModel = new Horns(MinecraftClient.getInstance().getEntityModelLoader().getModelPart(Horns.LAYER_LOCATION));
+      if (witchArmorModel == null) {
+        witchArmorModel = new WitchArmor(
+            MinecraftClient.getInstance().getEntityModelLoader().getModelPart(WitchArmor.LAYER_LOCATION));
       }
 
-      contextModel.copyBipedStateTo(hornsModel);
-      hornsModel.setVisible(false);
-      hornsModel.head.visible = (slot == EquipmentSlot.HEAD);
+      contextModel.copyBipedStateTo(witchArmorModel);
+      witchArmorModel.setVisibleFor(slot);
 
-      ArmorRenderer.renderPart(matrices, vertexConsumers, light, stack, hornsModel, TEXTURE);
-    }, ModItems.HORNS);
+      ArmorRenderer.renderPart(matrices, vertexConsumers, light, stack, witchArmorModel, WitchArmor.TEXTURE);
+    }, ModItems.WITCH_HAT, ModItems.WITCH_ROBE, ModItems.WITCH_TROUSERS, ModItems.WITCH_BOOTS);
   }
 }

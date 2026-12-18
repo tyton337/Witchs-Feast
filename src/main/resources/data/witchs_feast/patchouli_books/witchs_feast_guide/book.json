@@ -1,6 +1,6 @@
 {
-  "name": "The Witch's Feast",
-  "landing_text": "$(l)A Guide to Fantastical Tasty Treats$()$(br2)Dusty, travel-worn, and smelling faintly of garlic, onions, and spices unknown. This journal records my findings across the biomes.",
+  "name": "book.witchs_feast.name",
+  "landing_text": "book.witchs_feast.landing_text",
   "use_resource_pack": true,
   "pamphlet": true,
   "book_texture": "patchouli:textures/gui/book_cyan.png",

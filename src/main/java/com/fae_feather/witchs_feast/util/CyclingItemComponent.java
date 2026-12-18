@@ -43,10 +43,6 @@ public class CyclingItemComponent implements ICustomComponent {
     ingredient = Ingredient.EMPTY;
   }
 
-  /**
-   * Herbs (fresh, dried or ground) stay out of the cycle until the player has found that herb, matching
-   * the herb pages, which unlock with the same herb_unlocks advancements.
-   */
   private void refreshShownItems() {
     List<Item> shown = new ArrayList<>(allItems.size());
     for (Item item : allItems) {

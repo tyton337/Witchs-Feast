@@ -1,0 +1,36 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": 0,
+      "y": 0,
+      "centered": false
+    },
+    {
+      "type": "patchouli:separator",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:image",
+      "image": "#image",
+      "u": 0,
+      "v": 0,
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "scale": 4,
+      "x": 26,
+      "y": 22
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 96,
+      "max_width": 116
+    }
+  ]
+}

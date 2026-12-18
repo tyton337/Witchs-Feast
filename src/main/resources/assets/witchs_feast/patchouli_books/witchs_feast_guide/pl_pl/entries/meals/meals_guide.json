@@ -1,0 +1,213 @@
+{
+  "name": "Posiłki",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Pieczeń wieprzowa w cydrze",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Pieczeń z łopatki wieprzowej duszona w cydrze z rozgrzewającymi ziołami i słodko-kwaśnymi jabłkami.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. Zagotuj cydr w $(l:cookware/cookware_guide#cooking_pot)garnku$(/l).$(br)2. Posiekaj jabłka, buraki, czosnek i cebulę na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)3. Usmaż surowy kotlet.$(br)4. Rozgnieć ziemniaki w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l).$(br)5. Połącz wszystko na $(l:cookware/cookware_guide#cooking_range)piecu kuchennym$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Wróżkowa sałatka",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "Lekka, orzeźwiająca sałatka z jadalnymi kwiatami.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Upraż pestki dyni i ziarna słonecznika.$(br)2. Połącz wszystko w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Sycący gulasz jagnięcy",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "Treściwy gulasz z jagnięciny duszony z warzywami korzeniowymi i ziołami.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Posiekaj marchew, czosnek, baraninę, cebulę, pasternak i ziemniaki na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)2. Połącz wszystko w $(l:cookware/cookware_guide#cooking_pot)garnku$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Ostry smoczy placek",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "Pikantny pasztecik mięsny z plasterkami ostrej papryczki i koncentratem pomidorowym.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Posiekaj wołowinę, czosnek i cebulę na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)2. Pokrój ostrą papryczkę na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)3. Zagnieć mąkę w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l).$(br)4. Rozgnieć pomidory w $(l:cookware/cookware_guide#mortar_and_pestle)moździerzu$(/l) na koncentrat.$(br)5. Połącz wszystko na $(l:cookware/cookware_guide#cooking_range)piecu kuchennym$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Zapiekanka z królika",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Królik duszony w gęstym sosie z warzywami i zapieczony pod kruchym ciastem.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Posiekaj marchew, seler, czosnek i cebulę na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)2. Zagnieć mąkę w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l).$(br)3. Upiecz surowego królika.$(br)4. Połącz wszystko na $(l:cookware/cookware_guide#cooking_range)piecu kuchennym$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Pieczony faszerowany kurczak",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "Cały kurczak nadziewany farszem i upieczony do perfekcji.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Posiekaj chleb, marchew, seler, czosnek i cebulę na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)2. Upiecz kurczaka.$(br)3. Połącz wszystko na $(l:cookware/cookware_guide#cooking_range)piecu kuchennym$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Królewska uczta",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "Wystawny posiłek godny króla.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Upiecz surową wołowinę.$(br)2. Połącz wszystko w $(l:cookware/cookware_guide#cooking_pot)garnku$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Pikantny pieróg",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "Mały pasztecik na drogę, nadziewany mięsem, warzywami i przyprawami.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Posiekaj marchew, czosnek, cebulę, ziemniaki i wybrane mięso na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)2. Zagnieć mąkę w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l).$(br)3. Połącz wszystko na $(l:cookware/cookware_guide#cooking_range)piecu kuchennym$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Sałatka z owoców morza",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "Morska sałatka z dorsza, łososia i kałamarnicy z pomidorami, czosnkiem i cebulą.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Posiekaj dorsza, czosnek, cebulę, łososia i pomidory na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)2. Połącz wszystko w $(l:cookware/cookware_guide#cooking_pot)garnku$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Ciasto kremowe ze słodkimi jagodami",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "Kruche ciasto wypełnione słodkimi jagodami, truskawkami i bitą śmietaną.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Zagnieć mąkę w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l).$(br)2. Ubij cukier z mlekiem w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l).$(br)3. Pokrój truskawki na $(l:cookware/cookware_guide#cutting_board)desce do krojenia$(/l).$(br)4. Połącz wszystko w $(l:cookware/cookware_guide#mixing_bowl)misce do mieszania$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

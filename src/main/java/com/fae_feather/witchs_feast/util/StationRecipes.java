@@ -28,10 +28,6 @@ public final class StationRecipes {
     return drying().get(input);
   }
 
-  public static boolean isDryable(Item input) {
-    return drying().containsKey(input);
-  }
-
   public static Item choppingResult(Item input) {
     return chopping().get(input);
   }

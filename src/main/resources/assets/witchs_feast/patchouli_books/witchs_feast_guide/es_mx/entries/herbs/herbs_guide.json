@@ -1,0 +1,109 @@
+{
+  "name": "Hierbas",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Hierbas mágicas",
+      "text": "Mis investigaciones sugieren que ciertas hierbas mágicas pueden mejorar mi cocina. Debo recorrer tierras lejanas para descubrir sus efectos:$(br)$(li)En las laderas yermas que se acercan a un barco lejano y tenuemente iluminado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bajo las copas de un bosque antiguo.$(li)Prosperando a pesar de los páramos ardientes que la rodean.$(li)Brillando en un laberinto negro como la noche de salas que resuenan.$(li)Asomando de acantilados escarpados y terreno abrupto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Floreciendo en las cumbres más altas y resbaladizas.$(li)Centelleando en una gruta llena de color.$(li)Acechando en ciénagas turbias, lista para pinchar a quien la roce.$(li)Bailando en la oscuridad con algas y criaturas.$(li)Aferrada a las almas de los condenados."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Helecho del Reino Lejano",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Crece en las Tierras medias del End. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Helecho del Reino Lejano molido$(/l) otorgan Invisibilidad.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Flor de hada",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Crece en los Bosques oscuros. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Flor de hada molida$(/l) hacen crecer las plantas cercanas, como si se espolvorearan con polvo de hueso.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Espina del Nether",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Crece en los Páramos del Nether. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Espina del Nether molida$(/l) otorgan Toque de Midas, que convierte en oro el hierro que llevas.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Brote de sculk",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Crece en la Oscuridad profunda. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Brote de sculk molido$(/l) otorgan Suerte.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Seto de las nubes",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Crece en las Colinas azotadas por el viento. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Seto de las nubes molido$(/l) otorgan Caída lenta.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Estrella de escarcha",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Crece en los Picos helados. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Estrella de escarcha molida$(/l) otorgan Resistencia al fuego.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Racimo de cristal",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Crece en las Cuevas frondosas. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Racimo de cristal molido$(/l) te hacen brillar.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Lengua de bruja",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Crece en pantanos y manglares. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Lengua de bruja molida$(/l) te purifican de los efectos perjudiciales.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Señuelo de sirena",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Crece en los océanos profundos. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Señuelo de sirena molido$(/l) otorgan Gracia de delfín.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Gracia del cadáver",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Crece en los Valles de arena de almas. Las comidas sazonadas con $(l:ingredients/ingredients_guide#ground_herbs)Gracia del cadáver molida$(/l) ahuyentan a los no muertos.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Especiero",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Puedo moler mis hierbas y guardarlas en un especiero para sazonar mis comidas.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

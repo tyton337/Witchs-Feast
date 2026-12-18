@@ -30,7 +30,7 @@ public class CaringEffect extends StatusEffect {
     );
 
     for (LivingEntity nearbyEntity : nearbyEntities) {
-      if (entity instanceof PlayerEntity || entity instanceof PassiveEntity) {
+      if (nearbyEntity instanceof PlayerEntity || nearbyEntity instanceof PassiveEntity) {
         nearbyEntity.heal(1.0f);
       }
     }

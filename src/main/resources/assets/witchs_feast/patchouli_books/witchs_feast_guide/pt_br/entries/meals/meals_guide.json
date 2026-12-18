@@ -1,0 +1,213 @@
+{
+  "name": "Refeições",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Lombo de porco com sidra",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Paleta de porco assada, braseada na sidra com ervas aromáticas e maçãs agridoces.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. Ferva a sidra em uma $(l:cookware/cookware_guide#cooking_pot)panela$(/l).$(br)2. Pique maçãs, beterraba, alho e cebolas em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)3. Cozinhe a costeleta crua.$(br)4. Amasse batatas em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l).$(br)5. Combine tudo em um $(l:cookware/cookware_guide#cooking_range)fogão$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Salada das fadas",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "Uma salada leve e refrescante com flores comestíveis.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Torre sementes de abóbora e de girassol.$(br)2. Combine tudo em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Ensopado de cordeiro reforçado",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "Um ensopado de cordeiro encorpado, braseado com raízes e ervas.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Pique cenouras, alho, carneiro, cebolas, pastinacas e batatas em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)2. Combine tudo em uma $(l:cookware/cookware_guide#cooking_pot)panela$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Torta apimentada do dragão",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "Uma torta de carne temperada com pimenta fatiada e extrato de tomate.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Pique carne bovina, alho e cebolas em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)2. Fatie a pimenta em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)3. Sove a farinha em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l).$(br)4. Esmague tomates em um $(l:cookware/cookware_guide#mortar_and_pestle)almofariz$(/l) para o extrato.$(br)5. Combine tudo em um $(l:cookware/cookware_guide#cooking_range)fogão$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Torta de coelho",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Carne de coelho cozida em um molho encorpado com legumes e assada em massa folhada.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Pique cenouras, aipo, alho e cebolas em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)2. Sove a farinha em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l).$(br)3. Cozinhe o coelho cru.$(br)4. Combine tudo em um $(l:cookware/cookware_guide#cooking_range)fogão$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Frango recheado assado",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "Um frango inteiro recheado e assado à perfeição.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Pique pão, cenouras, aipo, alho e cebolas em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)2. Cozinhe o frango.$(br)3. Combine tudo em um $(l:cookware/cookware_guide#cooking_range)fogão$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Banquete real",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "Uma refeição suntuosa, digna de um rei.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Cozinhe a carne bovina crua.$(br)2. Combine tudo em uma $(l:cookware/cookware_guide#cooking_pot)panela$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Pastel salgado",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "Uma pequena torta para viagem, recheada com carne, legumes e especiarias.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Pique cenouras, alho, cebolas, batatas e a carne que preferir em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)2. Sove a farinha em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l).$(br)3. Combine tudo em um $(l:cookware/cookware_guide#cooking_range)fogão$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Salada de frutos do mar",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "Uma salada do mar com bacalhau, salmão e lula, tomates, alho e cebolas.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Pique bacalhau, alho, cebolas, salmão e tomates em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)2. Combine tudo em uma $(l:cookware/cookware_guide#cooking_pot)panela$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Torta de creme com frutas doces",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "Uma torta crocante recheada com frutas doces, morangos e chantili.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Sove a farinha em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l).$(br)2. Bata açúcar e leite em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l).$(br)3. Fatie os morangos em uma $(l:cookware/cookware_guide#cutting_board)tábua de corte$(/l).$(br)4. Combine tudo em uma $(l:cookware/cookware_guide#mixing_bowl)tigela de mistura$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

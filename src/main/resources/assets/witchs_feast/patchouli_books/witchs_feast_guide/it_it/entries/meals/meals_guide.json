@@ -1,0 +1,213 @@
+{
+  "name": "Pasti",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Arrosto di maiale al sidro",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Spalla di maiale arrosto, brasata nel sidro con erbe aromatiche e mele agrodolci.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. Fai bollire il sidro in una $(l:cookware/cookware_guide#cooking_pot)pentola$(/l).$(br)2. Trita mele, barbabietola, aglio e cipolle su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)3. Cuoci la braciola cruda.$(br)4. Schiaccia le patate in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l).$(br)5. Unisci tutto su un $(l:cookware/cookware_guide#cooking_range)fornello$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Insalata fatata",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "Un'insalata leggera e rinfrescante con fiori commestibili.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Tosta semi di zucca e semi di girasole.$(br)2. Unisci tutto in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Stufato d'agnello sostanzioso",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "Un ricco stufato d'agnello brasato con ortaggi a radice ed erbe.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Trita carote, aglio, montone, cipolle, pastinache e patate su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)2. Unisci tutto in una $(l:cookware/cookware_guide#cooking_pot)pentola$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Torta piccante del drago",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "Un tortino di carne speziato con peperoncino a fette e concentrato di pomodoro.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Trita manzo, aglio e cipolle su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)2. Affetta il peperoncino su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)3. Impasta la farina in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l).$(br)4. Schiaccia i pomodori in un $(l:cookware/cookware_guide#mortar_and_pestle)mortaio$(/l) per il concentrato.$(br)5. Unisci tutto su un $(l:cookware/cookware_guide#cooking_range)fornello$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Pasticcio di coniglio",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Coniglio stufato in un sugo ricco con verdure, cotto in una crosta friabile.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Trita carote, sedano, aglio e cipolle su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)2. Impasta la farina in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l).$(br)3. Cuoci il coniglio crudo.$(br)4. Unisci tutto su un $(l:cookware/cookware_guide#cooking_range)fornello$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Pollo ripieno arrosto",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "Un pollo intero ripieno e arrostito alla perfezione.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Trita pane, carote, sedano, aglio e cipolle su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)2. Cuoci il pollo.$(br)3. Unisci tutto su un $(l:cookware/cookware_guide#cooking_range)fornello$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Banchetto reale",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "Un pasto sontuoso degno di un re.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Cuoci il manzo crudo.$(br)2. Unisci tutto in una $(l:cookware/cookware_guide#cooking_pot)pentola$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Fagottino salato",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "Un piccolo fagottino da portare con sé, ripieno di carne, verdure e spezie.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Trita carote, aglio, cipolle, patate e la carne che preferisci su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)2. Impasta la farina in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l).$(br)3. Unisci tutto su un $(l:cookware/cookware_guide#cooking_range)fornello$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Insalata di mare",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "Un'insalata di mare con merluzzo, salmone e calamaro, pomodori, aglio e cipolle.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Trita merluzzo, aglio, cipolle, salmone e pomodori su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)2. Unisci tutto in una $(l:cookware/cookware_guide#cooking_pot)pentola$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Crostata di bacche dolci e crema",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "Una crostata friabile farcita di bacche dolci, fragole e panna montata.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Impasta la farina in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l).$(br)2. Monta zucchero e latte in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l).$(br)3. Affetta le fragole su un $(l:cookware/cookware_guide#cutting_board)tagliere$(/l).$(br)4. Unisci tutto in una $(l:cookware/cookware_guide#mixing_bowl)ciotola$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

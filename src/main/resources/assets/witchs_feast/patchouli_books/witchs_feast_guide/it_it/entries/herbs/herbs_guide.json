@@ -1,0 +1,109 @@
+{
+  "name": "Erbe",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Erbe magiche",
+      "text": "Le mie ricerche suggeriscono che certe erbe magiche possano esaltare la mia cucina. Devo esplorare terre lontane per scoprirne gli effetti:$(br)$(li)Sui pendii brulli che portano a una nave lontana e fiocamente illuminata."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Sotto le chiome di un'antica foresta.$(li)Rigogliosa nonostante le lande ardenti che la circondano.$(li)Scintillante in un labirinto nero come la pece di sale echeggianti.$(li)Sporgente da scogliere ripide e terreni frastagliati."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)In fiore sulle vette più alte e scivolose.$(li)Luccicante in una grotta vivace.$(li)In agguato nelle paludi torbide, pronta a pungere chiunque la sfiori.$(li)Danzante nel buio tra alghe e creature.$(li)Aggrappata alle anime dei dannati."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Felce del Reame Lontano",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Cresce nelle Terre di mezzo dell'End. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Felce del Reame Lontano macinata$(/l) conferiscono Invisibilità.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Fiore fatato",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Cresce nelle Foreste oscure. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Fiore fatato macinato$(/l) fanno crescere le piante vicine, come cosparse di farina d'ossa.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Spina del Nether",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Cresce nelle Lande del Nether. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Spina del Nether macinata$(/l) conferiscono Tocco di Mida, che trasforma in oro il ferro che porti con te.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Germoglio di sculk",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Cresce nell'Oscurità profonda. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Germoglio di sculk macinato$(/l) conferiscono Fortuna.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Siepe delle nuvole",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Cresce sulle Colline ventose. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Siepe delle nuvole macinata$(/l) conferiscono Caduta lenta.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Stella di brina",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Cresce sui Picchi ghiacciati. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Stella di brina macinata$(/l) conferiscono Resistenza al fuoco.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Grappolo di cristallo",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Cresce nelle Grotte rigogliose. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Grappolo di cristallo macinato$(/l) ti fanno brillare.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Lingua di strega",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Cresce nelle paludi e nelle paludi di mangrovie. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Lingua di strega macinata$(/l) ti purificano dagli effetti negativi.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Richiamo della sirena",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Cresce negli oceani profondi. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Richiamo della sirena macinato$(/l) conferiscono Grazia del delfino.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Grazia del cadavere",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Cresce nelle Valli delle anime. I pasti insaporiti con $(l:ingredients/ingredients_guide#ground_herbs)Grazia del cadavere macinata$(/l) respingono i non morti.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Portaspezie",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Posso macinare le mie erbe e conservarle in un portaspezie per insaporire i miei pasti.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

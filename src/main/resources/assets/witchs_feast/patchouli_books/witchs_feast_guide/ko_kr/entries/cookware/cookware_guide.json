@@ -1,0 +1,57 @@
+{
+  "name": "조리 도구",
+  "icon": "witchs_feast:cooking_pot",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "화덕",
+      "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
+      "text": "여러 재료로 제대로 된 요리를 만드는 벽돌 화덕입니다. $(l:meals/meals_guide#apple_cider_pork_roast)사과주 돼지고기 구이$(/l) 같은 요리를 만들 수 있습니다. 검은색, 빨간색, 모래, 돌, 흰색 벽돌로 만든 것이 있습니다.",
+      "anchor": "cooking_range"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "요리 냄비",
+      "item": "witchs_feast:cooking_pot",
+      "text": "끓이고 뭉근히 조리하는 냄비입니다. $(l:ingredients/ingredients_guide#apple_cider)사과주$(/l), $(l:meals/meals_guide#hearty_lamb_stew)든든한 양고기 스튜$(/l), $(l:meals/meals_guide#royal_bounty)왕실의 진수성찬$(/l), $(l:meals/meals_guide#seafood_salad)해산물 샐러드$(/l) 같은 음료와 스튜를 만들 수 있습니다.",
+      "anchor": "cooking_pot"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "도마",
+      "item": "witchs_feast:acacia_cutting_board,witchs_feast:bamboo_cutting_board,witchs_feast:birch_cutting_board,witchs_feast:cherry_cutting_board,witchs_feast:crimson_cutting_board,witchs_feast:dark_oak_cutting_board,witchs_feast:jungle_cutting_board,witchs_feast:mangrove_cutting_board,witchs_feast:oak_cutting_board,witchs_feast:spruce_cutting_board,witchs_feast:warped_cutting_board",
+      "text": "재료를 다지고 써는 도마입니다. 채소, 과일, 고기 등을 손질할 때 씁니다. 여러 종류의 나무로 만든 것이 있습니다.",
+      "anchor": "cutting_board"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "건조대",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "천장에 매달아 허브를 말리는 건조대입니다. 신선한 허브를 한 번에 네 개까지 말려 절구에 빻을 수 있게 합니다. 금, 철, 숯으로 만든 것이 있습니다.",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "부엌칼",
+      "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
+      "text": "재료를 다지고 써는 작은 칼입니다. 도마와 함께 써서 과일, 채소, 고기를 손질합니다.",
+      "anchor": "knife"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "믹싱 볼",
+      "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
+      "text": "재료를 손으로 섞는 그릇입니다. $(l:ingredients/ingredients_guide#dough)반죽$(/l), $(l:ingredients/ingredients_guide#mashed_potatoes)으깬 감자$(/l), $(l:ingredients/ingredients_guide#whipped_cream)휘핑크림$(/l), $(l:meals/meals_guide#fairy_salad)요정 샐러드$(/l)를 만들 수 있습니다. 점토와 여러 염색된 색으로 만든 것이 있습니다.",
+      "anchor": "mixing_bowl"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "절구와 절굿공이",
+      "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
+      "text": "재료를 빻아 가루나 페이스트로 만드는 절구입니다. $(l:ingredients/ingredients_guide#flour)밀가루$(/l), $(l:ingredients/ingredients_guide#tomato_paste)토마토 페이스트$(/l) 등을 만들 수 있습니다. 여러 종류의 돌로 만든 것이 있습니다.",
+      "anchor": "mortar_and_pestle"
+    }
+  ],
+  "sortnum": 0
+}

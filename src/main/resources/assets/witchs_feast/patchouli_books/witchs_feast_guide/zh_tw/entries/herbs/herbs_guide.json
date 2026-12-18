@@ -1,0 +1,109 @@
+{
+  "name": "草藥",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "魔法草藥",
+      "text": "我的研究顯示，某些魔法草藥能讓我的料理更上一層樓。我必須探訪遙遠的土地，揭開它們的效果：$(br)$(li)在通往一艘遙遠而昏暗的船隻的荒蕪山坡上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)在遠古森林的樹冠之下。$(li)在周遭燃燒的荒原中頑強生長。$(li)在回聲繚繞、漆黑如墨的迷宮中閃爍微光。$(li)從陡峭的懸崖與崎嶇的地形中探出。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)在最高、最滑的山巔上綻放。$(li)在絢麗多彩的洞窟中閃耀。$(li)潛伏在混濁的泥沼中，隨時準備刺傷擦身而過的一切。$(li)與海帶和小生物一同在黑暗中起舞。$(li)緊緊依附在受詛咒者的靈魂之上。"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "遠境蕨",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "生長於終界內陸。食用以$(l:ingredients/ingredients_guide#ground_herbs)遠境蕨粉$(/l)調味的料理可獲得隱形。",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "仙子花",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "生長於黑森林。食用以$(l:ingredients/ingredients_guide#ground_herbs)仙子花粉$(/l)調味的料理可使附近的植物如同撒上骨粉般生長。",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "地獄棘",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "生長於地獄荒原。食用以$(l:ingredients/ingredients_guide#ground_herbs)地獄棘粉$(/l)調味的料理可獲得點金之觸，將身上的鐵變成金。",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "伏聆花苞",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "生長於深淵。食用以$(l:ingredients/ingredients_guide#ground_herbs)伏聆花苞粉$(/l)調味的料理可獲得幸運。",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "雲頂樹籬",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "生長於風蝕丘陵。食用以$(l:ingredients/ingredients_guide#ground_herbs)雲頂樹籬粉$(/l)調味的料理可獲得緩降。",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "霜星",
+      "result_item": "witchs_feast:rimestar",
+      "text": "生長於冰凍山峰。食用以$(l:ingredients/ingredients_guide#ground_herbs)霜星粉$(/l)調味的料理可獲得抗火。",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "水晶簇",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "生長於繁茂洞穴。食用以$(l:ingredients/ingredients_guide#ground_herbs)水晶簇粉$(/l)調味的料理可讓你發光。",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "女巫之舌",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "生長於沼澤和紅樹林沼澤。食用以$(l:ingredients/ingredients_guide#ground_herbs)女巫之舌粉$(/l)調味的料理可淨化負面效果。",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "海妖之誘",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "生長於深海。食用以$(l:ingredients/ingredients_guide#ground_herbs)海妖之誘粉$(/l)調味的料理可獲得海豚的恩典。",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "亡者恩典",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "生長於靈魂砂谷。食用以$(l:ingredients/ingredients_guide#ground_herbs)亡者恩典粉$(/l)調味的料理可驅退不死生物。",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "香料架",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "我可以把草藥磨碎，存放在香料架上，用來替料理調味。",
+      "anchor": "spice_rack"
+    }
+  ]
+}

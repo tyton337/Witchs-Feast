@@ -1,0 +1,109 @@
+{
+  "name": "ハーブ",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "魔法のハーブ",
+      "text": "研究によれば、ある種の魔法のハーブは料理を引き立てるらしい。その効果を突き止めるため、遠い地を探さねばならない。$(br)$(li)遠くに浮かぶ薄暗い船へと続く、不毛の丘の斜面に。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)太古の森の樹冠の下に。$(li)燃え盛る荒地のただ中でたくましく育つ。$(li)音の響く広間が続く漆黒の迷宮で、かすかにきらめく。$(li)険しい崖やごつごつした地形から突き出す。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)最も高く、最も滑りやすい頂で咲く。$(li)色鮮やかな洞窟できらめく。$(li)濁った沼に潜み、触れるものを刺そうと待ち構える。$(li)昆布や生き物とともに闇の中で踊る。$(li)呪われし者の魂にしがみつく。"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "遠き領域のシダ",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "エンドの中地に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた遠き領域のシダ$(/l)で味付けした料理を食べると、透明化の効果を得る。",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "妖精の花",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "暗い森に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた妖精の花$(/l)で味付けした料理を食べると、周りの植物が骨粉をまいたように育つ。",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "ネザーのトゲ",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "ネザーの荒地に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いたネザーのトゲ$(/l)で味付けした料理を食べると、ミダスの手の効果を得て、持っている鉄が金に変わる。",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "スカルクのつぼみ",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "ディープダークに生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いたスカルクのつぼみ$(/l)で味付けした料理を食べると、幸運の効果を得る。",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "雲上の生垣",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "吹きさらしの丘に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた雲上の生垣$(/l)で味付けした料理を食べると、低速落下の効果を得る。",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "霜星",
+      "result_item": "witchs_feast:rimestar",
+      "text": "凍った山頂に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた霜星$(/l)で味付けした料理を食べると、火炎耐性の効果を得る。",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "水晶の房",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "繁茂した洞窟に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた水晶の房$(/l)で味付けした料理を食べると、体が発光する。",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "魔女の舌",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "湿地帯とマングローブの湿地帯に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた魔女の舌$(/l)で味付けした料理を食べると、有害な効果が浄化される。",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "セイレーンの誘い",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "深海に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いたセイレーンの誘い$(/l)で味付けした料理を食べると、イルカの好意の効果を得る。",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "屍の恵み",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "ソウルサンドの谷に生える。$(l:ingredients/ingredients_guide#ground_herbs)挽いた屍の恵み$(/l)で味付けした料理を食べると、アンデッドが寄りつかなくなる。",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "スパイスラック",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "ハーブをすりつぶしてスパイスラックにしまっておけば、料理の味付けに使える。",
+      "anchor": "spice_rack"
+    }
+  ]
+}

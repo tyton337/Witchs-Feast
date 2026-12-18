@@ -1,6 +1,5 @@
 package com.fae_feather.witchs_feast.effect;
 
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 import net.fabricmc.fabric.api.loot.v2.LootTableEvents;
 import net.minecraft.block.Blocks;
@@ -16,22 +15,12 @@ import net.minecraft.loot.provider.number.ConstantLootNumberProvider;
 import net.minecraft.predicate.NumberRange;
 import net.minecraft.predicate.entity.EntityEffectPredicate;
 import net.minecraft.predicate.entity.EntityPredicate;
-import net.minecraft.scoreboard.Scoreboard;
-import net.minecraft.scoreboard.ScoreboardCriterion;
-import net.minecraft.text.Text;
 import net.minecraft.util.ActionResult;
-import org.spongepowered.include.com.google.common.collect.ImmutableMap;
+
+import java.util.Map;
 
 public class ModEffectsUtil {
   public static void setupChickenJockeyEffect() {
-    ServerLifecycleEvents.SERVER_STARTED.register(server -> {
-      Scoreboard scoreboard = server.getScoreboard();
-      if (scoreboard.getNullableObjective("jumps") == null) {
-        scoreboard.addObjective("jumps", ScoreboardCriterion.getOrCreateStatCriterion(
-                "minecraft.custom:minecraft.jump").get(), Text.literal("jumps"),
-            ScoreboardCriterion.RenderType.INTEGER);
-      }
-    });
     UseEntityCallback.EVENT.register((player, world, hand, entity, hitResult) -> {
       if (!world.isClient() && player.hasStatusEffect(ModEffects.CHICKEN_JOCKEY)) {
         if (entity instanceof ChickenEntity chicken && !chicken.hasPassengers()) {
@@ -51,7 +40,7 @@ public class ModEffectsUtil {
             NumberRange.IntRange.ANY, NumberRange.IntRange.ANY, null, null);
 
         EntityEffectPredicate effectPredicate = new EntityEffectPredicate(
-            ImmutableMap.of(ModEffects.FORTUITOUS, effectData));
+            Map.of(ModEffects.FORTUITOUS, effectData));
 
         tableBuilder.pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0f))
             .conditionally(EntityPropertiesLootCondition.builder(LootContext.EntityTarget.THIS,

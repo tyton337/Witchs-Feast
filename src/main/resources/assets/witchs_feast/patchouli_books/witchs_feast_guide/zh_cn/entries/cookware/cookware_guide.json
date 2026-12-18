@@ -1,0 +1,57 @@
+{
+  "name": "厨具",
+  "icon": "witchs_feast:cooking_pot",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "灶台",
+      "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
+      "text": "用于以多种食材烹饪完整餐点的砖砌灶台，例如$(l:meals/meals_guide#apple_cider_pork_roast)苹果酒烤猪肉$(/l)。有黑砖、红砖、沙砖、石砖和白砖款式。",
+      "anchor": "cooking_range"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "烹饪锅",
+      "item": "witchs_feast:cooking_pot",
+      "text": "用于煮沸和慢炖的锅。可用来制作饮品和炖菜，例如$(l:ingredients/ingredients_guide#apple_cider)苹果酒$(/l)、$(l:meals/meals_guide#hearty_lamb_stew)丰盛炖羊肉$(/l)、$(l:meals/meals_guide#royal_bounty)皇家盛宴$(/l)和$(l:meals/meals_guide#seafood_salad)海鲜沙拉$(/l)。",
+      "anchor": "cooking_pot"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "砧板",
+      "item": "witchs_feast:acacia_cutting_board,witchs_feast:bamboo_cutting_board,witchs_feast:birch_cutting_board,witchs_feast:cherry_cutting_board,witchs_feast:crimson_cutting_board,witchs_feast:dark_oak_cutting_board,witchs_feast:jungle_cutting_board,witchs_feast:mangrove_cutting_board,witchs_feast:oak_cutting_board,witchs_feast:spruce_cutting_board,witchs_feast:warped_cutting_board",
+      "text": "用于切碎和切片食材的砧板。可用来处理蔬菜、水果、肉类等。有多种木材款式。",
+      "anchor": "cutting_board"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "晾晒架",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "悬挂在天花板上、用来晾干草药的架子。一次最多可晾干四株新鲜草药，之后便可放进研钵研磨。有金、铁和木炭款式。",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "菜刀",
+      "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
+      "text": "用于切碎和切片食材的小刀。配合砧板使用，处理水果、蔬菜和肉类。",
+      "anchor": "knife"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "搅拌碗",
+      "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
+      "text": "用于手工混合食材的碗。可用来制作$(l:ingredients/ingredients_guide#dough)面团$(/l)、$(l:ingredients/ingredients_guide#mashed_potatoes)土豆泥$(/l)、$(l:ingredients/ingredients_guide#whipped_cream)鲜奶油$(/l)和$(l:meals/meals_guide#fairy_salad)仙子沙拉$(/l)。有陶土款和多种染色款式。",
+      "anchor": "mixing_bowl"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "研钵与研杵",
+      "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
+      "text": "用于将食材研磨成粉末或糊状的研钵，例如$(l:ingredients/ingredients_guide#flour)面粉$(/l)和$(l:ingredients/ingredients_guide#tomato_paste)番茄酱$(/l)。有多种石材款式。",
+      "anchor": "mortar_and_pestle"
+    }
+  ],
+  "sortnum": 0
+}

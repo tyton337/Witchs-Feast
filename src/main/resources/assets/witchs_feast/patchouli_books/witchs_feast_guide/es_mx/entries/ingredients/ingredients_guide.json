@@ -1,0 +1,73 @@
+{
+  "name": "Ingredientes",
+  "icon": "witchs_feast:tomato_paste",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:apple_cider",
+      "title": "Sidra",
+      "text": "Hierve 4 manzanas en una $(l:cookware/cookware_guide#cooking_pot)olla$(/l) sobre un fuego o en una $(l:cookware/cookware_guide#cooking_range)estufa$(/l).",
+      "anchor": "apple_cider"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:chopped_apples,witchs_feast:chopped_beef,witchs_feast:chopped_beetroot,witchs_feast:chopped_bread,witchs_feast:chopped_carrots,witchs_feast:chopped_celery,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_garlic,witchs_feast:chopped_lettuce,witchs_feast:chopped_mutton,witchs_feast:chopped_onions,witchs_feast:chopped_parsnips,witchs_feast:chopped_porkchop,witchs_feast:chopped_potatoes,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon,witchs_feast:chopped_tomatoes,witchs_feast:hot_pepper_sliced,witchs_feast:strawberries_sliced",
+      "title": "Ingredientes picados",
+      "text": "Pica carnes, frutas y verduras con un $(l:cookware/cookware_guide#knife)cuchillo$(/l) en una $(l:cookware/cookware_guide#cutting_board)tabla de cortar$(/l).",
+      "anchor": "chopped_ingredients"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:dough",
+      "title": "Masa",
+      "text": "Amasa 3 de harina en un $(l:cookware/cookware_guide#mixing_bowl)tazón para mezclar$(/l) para hacer masa.",
+      "anchor": "dough"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:far_realm_fern_dried,witchs_feast:fairyblossom_dried,witchs_feast:netherthorn_dried,witchs_feast:skulkbud_dried,witchs_feast:cloudtop_hedge_dried,witchs_feast:rimestar_dried,witchs_feast:crystal_cluster_dried,witchs_feast:witches_tongue_dried,witchs_feast:sirens_lure_dried,witchs_feast:corpse_grace_dried",
+      "title": "Hierbas secas",
+      "text": "Cuelga hierbas frescas en un $(l:cookware/cookware_guide#drying_rack)secadero$(/l) para secarlas.",
+      "anchor": "dried_herbs",
+      "advancement": "witchs_feast:obtain_herb"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:flour",
+      "title": "Harina",
+      "text": "Muele trigo en un $(l:cookware/cookware_guide#mortar_and_pestle)mortero$(/l) para hacer harina.",
+      "anchor": "flour"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:far_realm_fern_ground,witchs_feast:fairyblossom_ground,witchs_feast:netherthorn_ground,witchs_feast:skulkbud_ground,witchs_feast:cloudtop_hedge_ground,witchs_feast:rimestar_ground,witchs_feast:crystal_cluster_ground,witchs_feast:witches_tongue_ground,witchs_feast:sirens_lure_ground,witchs_feast:corpse_grace_ground",
+      "title": "Hierbas molidas",
+      "text": "Muele $(l:ingredients/ingredients_guide#dried_herbs)hierbas secas$(/l) en un $(l:cookware/cookware_guide#mortar_and_pestle)mortero$(/l) para obtener hierbas molidas.",
+      "anchor": "ground_herbs",
+      "advancement": "witchs_feast:obtain_herb"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:mashed_potatoes",
+      "title": "Puré de papas",
+      "text": "Machaca 4 papas picadas en un $(l:cookware/cookware_guide#mixing_bowl)tazón para mezclar$(/l) para hacer puré.",
+      "anchor": "mashed_potatoes"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:tomato_paste",
+      "title": "Pasta de tomate",
+      "text": "Tritura tomates en un $(l:cookware/cookware_guide#mortar_and_pestle)mortero$(/l) para hacer pasta de tomate.",
+      "anchor": "tomato_paste"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "result_item": "witchs_feast:whipped_cream",
+      "title": "Crema batida",
+      "text": "Bate 3 de leche y 1 de azúcar en un $(l:cookware/cookware_guide#mixing_bowl)tazón para mezclar$(/l) para hacer crema batida.",
+      "anchor": "whipped_cream"
+    }
+  ],
+  "sortnum": 1
+}

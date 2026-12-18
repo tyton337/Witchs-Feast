@@ -11,6 +11,7 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.util.collection.DefaultedList;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Predicate;
 
@@ -63,7 +64,7 @@ public class CookingRecipeUtil {
 
   public static List<Item> getAppleCiderPorkRoast() {
     return List.of(ModItems.APPLE_CIDER, ModItems.CHOPPED_APPLES, ModItems.CHOPPED_BEETROOT, ModItems.CHOPPED_GARLIC,
-        ModItems.CHOPPED_ONIONS, Items.COOKED_PORKCHOP, ModItems.MASHED_POTATOES);
+        ModItems.CHOPPED_GARLIC, ModItems.CHOPPED_ONIONS, Items.COOKED_PORKCHOP, ModItems.MASHED_POTATOES);
   }
 
   private static boolean hasAppleCiderPorkRoast(DefaultedList<ItemStack> inv) {
@@ -74,11 +75,11 @@ public class CookingRecipeUtil {
   }
 
   public static List<Item> getDough() {
-    return List.of(ModItems.FLOUR, ModItems.FLOUR);
+    return List.of(ModItems.FLOUR, ModItems.FLOUR, ModItems.FLOUR);
   }
 
   private static boolean hasDough(DefaultedList<ItemStack> inv) {
-    return count(inv, ModItems.FLOUR) == 2;
+    return count(inv, ModItems.FLOUR) == 3;
   }
 
   public static List<Item> getFairySalad() {
@@ -143,7 +144,7 @@ public class CookingRecipeUtil {
 
   public static List<Item> getRoastedStuffedChicken() {
     return List.of(Items.COOKED_CHICKEN, Items.SWEET_BERRIES, ModItems.CHOPPED_BREAD, ModItems.CHOPPED_CARROTS,
-        ModItems.CHOPPED_CELERY, ModItems.CHOPPED_GARLIC, ModItems.CHOPPED_ONIONS);
+        ModItems.CHOPPED_CELERY, ModItems.CHOPPED_GARLIC, ModItems.CHOPPED_GARLIC, ModItems.CHOPPED_ONIONS);
   }
 
   private static boolean hasRoastedStuffedChicken(DefaultedList<ItemStack> inv) {
@@ -229,11 +230,20 @@ public class CookingRecipeUtil {
     return c;
   }
 
+  public static List<Item> getChoppedMeats() {
+    return List.of(ModItems.CHOPPED_BEEF, ModItems.CHOPPED_CHICKEN, ModItems.CHOPPED_COD, ModItems.CHOPPED_MUTTON,
+        ModItems.CHOPPED_PORKCHOP, ModItems.CHOPPED_RABBIT, ModItems.CHOPPED_SALMON);
+  }
+
   private static boolean isChoppedMeat(ItemStack stack) {
-    return stack.isOf(ModItems.CHOPPED_BEEF) || stack.isOf(ModItems.CHOPPED_CHICKEN) ||
-        stack.isOf(ModItems.CHOPPED_COD) || stack.isOf(ModItems.CHOPPED_MUTTON) ||
-        stack.isOf(ModItems.CHOPPED_PORKCHOP) || stack.isOf(ModItems.CHOPPED_RABBIT) ||
-        stack.isOf(ModItems.CHOPPED_SALMON);
+    return getChoppedMeats().contains(stack.getItem());
+  }
+
+  public static List<List<Item>> getRecipeSlots(String id) {
+    List<List<Item>> slots = new ArrayList<>();
+    for (Item item : getRecipeIngredients(id)) slots.add(List.of(item));
+    if (id.equals("savory_hand_pie")) slots.add(getChoppedMeats());
+    return slots;
   }
 
   public static int getRequiredCount(ItemStack result) {

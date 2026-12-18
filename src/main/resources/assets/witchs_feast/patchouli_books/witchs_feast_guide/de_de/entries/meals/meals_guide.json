@@ -1,0 +1,213 @@
+{
+  "name": "Mahlzeiten",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Apfelwein-Schweinebraten",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "Schweineschulterbraten, geschmort in Apfelwein, wärmenden Kräutern und süßsauren Äpfeln.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. Koche Apfelwein in einem $(l:cookware/cookware_guide#cooking_pot)Kochtopf$(/l).$(br)2. Hacke Äpfel, Rote Bete, Knoblauch und Zwiebeln auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)3. Brate das rohe Kotelett.$(br)4. Stampfe Kartoffeln in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l).$(br)5. Vereine alles auf einem $(l:cookware/cookware_guide#cooking_range)Kochherd$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Feensalat",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "Ein leichter, erfrischender Salat mit essbaren Blüten.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. Röste Kürbis- und Sonnenblumenkerne.$(br)2. Vereine alles in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Herzhafter Lammeintopf",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "Ein kräftiger Lammeintopf, geschmort mit Wurzelgemüse und Kräutern.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. Hacke Karotten, Knoblauch, Hammel, Zwiebeln, Pastinaken und Kartoffeln auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)2. Vereine alles in einem $(l:cookware/cookware_guide#cooking_pot)Kochtopf$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Scharfe Drachenpastete",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "Eine herzhafte, würzige Fleischpastete mit scharfen Peperonischeiben und Tomatenmark.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. Hacke Rindfleisch, Knoblauch und Zwiebeln auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)2. Schneide die Peperoni auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)3. Knete Mehl in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l).$(br)4. Zerdrücke Tomaten in einem $(l:cookware/cookware_guide#mortar_and_pestle)Mörser$(/l) zu Tomatenmark.$(br)5. Vereine alles auf einem $(l:cookware/cookware_guide#cooking_range)Kochherd$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Kaninchenpastete",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "Kaninchenfleisch, in kräftiger Soße mit Gemüse geschmort und in knusprigem Teig gebacken.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Hacke Karotten, Sellerie, Knoblauch und Zwiebeln auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)2. Knete Mehl in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l).$(br)3. Brate das rohe Kaninchen.$(br)4. Vereine alles auf einem $(l:cookware/cookware_guide#cooking_range)Kochherd$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Gefülltes Brathähnchen",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "Ein ganzes Huhn, gefüllt und perfekt gebraten.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. Hacke Brot, Karotten, Sellerie, Knoblauch und Zwiebeln auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)2. Brate das Huhn.$(br)3. Vereine alles auf einem $(l:cookware/cookware_guide#cooking_range)Kochherd$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Königliche Fülle",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "Ein üppiges Mahl, eines Königs würdig.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. Brate rohes Rindfleisch.$(br)2. Vereine alles in einem $(l:cookware/cookware_guide#cooking_pot)Kochtopf$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Herzhafte Handpastete",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "Eine kleine Pastete für unterwegs, gefüllt mit Fleisch, Gemüse und Gewürzen.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. Hacke Karotten, Knoblauch, Zwiebeln, Kartoffeln und Fleisch deiner Wahl auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)2. Knete Mehl in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l).$(br)3. Vereine alles auf einem $(l:cookware/cookware_guide#cooking_range)Kochherd$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Meeresfrüchtesalat",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "Ein salziger Salat aus Kabeljau, Lachs und Tintenfisch mit Tomaten, Knoblauch und Zwiebeln.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. Hacke Kabeljau, Knoblauch, Zwiebeln, Lachs und Tomaten auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)2. Vereine alles in einem $(l:cookware/cookware_guide#cooking_pot)Kochtopf$(/l)."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "Süßbeeren-Sahnetorte",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "Ein mürber Kuchen mit Süßbeeren, Erdbeeren und Schlagsahne.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. Knete Mehl in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l).$(br)2. Schlage Zucker und Milch in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l).$(br)3. Schneide Erdbeeren auf einem $(l:cookware/cookware_guide#cutting_board)Schneidebrett$(/l).$(br)4. Vereine alles in einer $(l:cookware/cookware_guide#mixing_bowl)Rührschüssel$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

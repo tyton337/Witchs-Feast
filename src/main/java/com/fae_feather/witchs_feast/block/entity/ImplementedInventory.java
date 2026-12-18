@@ -4,10 +4,14 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.inventory.Inventories;
 import net.minecraft.inventory.Inventory;
 import net.minecraft.inventory.SidedInventory;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NbtCompound;
+import net.minecraft.util.ItemScatterer;
 import net.minecraft.util.collection.DefaultedList;
+import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
+import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
@@ -194,6 +198,27 @@ public interface ImplementedInventory extends SidedInventory {
       stack.setCount(getMaxCountPerStack());
     }
     markDirty();
+  }
+
+  /**
+   * Uses up one ingredient from {@code slot}. An ingredient that comes in a container leaves it behind
+   * (a milk bucket leaves a bucket, a honey bottle a glass bottle): in the slot if it was the last one,
+   * otherwise popped out on top of the block, since the rest of the stack still fills the slot.
+   */
+  default void consumeIngredient(int slot, @Nullable World world, BlockPos pos) {
+    ItemStack stack = getStack(slot);
+    if (stack.isEmpty()) return;
+    Item container = stack.getItem().getRecipeRemainder();
+    if (container == null) {
+      removeStack(slot, 1);
+    } else if (stack.getCount() == 1) {
+      setStack(slot, new ItemStack(container));
+    } else {
+      removeStack(slot, 1);
+      if (world != null) {
+        ItemScatterer.spawn(world, pos.getX() + 0.5, pos.getY() + 1.0, pos.getZ() + 0.5, new ItemStack(container));
+      }
+    }
   }
 
   /**

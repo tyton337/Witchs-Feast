@@ -1,0 +1,105 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": 0,
+      "y": 0,
+      "centered": false
+    },
+    {
+      "type": "patchouli:separator",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:image",
+      "image": "witchs_feast:textures/gui/book/cooking_range_recipe.png",
+      "u": 0,
+      "v": 0,
+      "width": 116,
+      "height": 70,
+      "texture_width": 128,
+      "texture_height": 128,
+      "x": 0,
+      "y": 14
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i1",
+      "x": 5,
+      "y": 17
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i2",
+      "x": 24,
+      "y": 17
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i3",
+      "x": 43,
+      "y": 17
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i4",
+      "x": 5,
+      "y": 36
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i5",
+      "x": 24,
+      "y": 36
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i6",
+      "x": 43,
+      "y": 36
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i7",
+      "x": 5,
+      "y": 55
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i8",
+      "x": 24,
+      "y": 55
+    },
+    {
+      "type": "patchouli:custom",
+      "class": "com.fae_feather.witchs_feast.util.CyclingItemComponent",
+      "items": "#i9",
+      "x": 43,
+      "y": 55
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#output",
+      "x": 89,
+      "y": 36
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 0,
+      "y": 76,
+      "max_width": 116,
+      "line_height": 9
+    }
+  ]
+}

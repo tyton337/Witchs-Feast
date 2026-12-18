@@ -1,0 +1,213 @@
+{
+  "name": "요리",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "사과주 돼지고기 구이",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "돼지 앞다리살을 사과주와 따뜻한 허브, 새콤달콤한 사과와 함께 졸여 구운 요리.",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. $(l:cookware/cookware_guide#cooking_pot)요리 냄비$(/l)에서 사과주를 끓입니다.$(br)2. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 사과, 비트, 마늘, 양파를 다집니다.$(br)3. 익히지 않은 돼지고기를 굽습니다.$(br)4. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 감자를 으깹니다.$(br)5. $(l:cookware/cookware_guide#cooking_range)화덕$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "요정 샐러드",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "먹을 수 있는 꽃으로 만든 가볍고 상큼한 샐러드.",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. 호박씨와 해바라기씨를 볶습니다.$(br)2. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "든든한 양고기 스튜",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "뿌리채소와 허브를 넣고 푹 끓인 진한 양고기 스튜.",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 당근, 마늘, 양고기, 양파, 파스닙, 감자를 다집니다.$(br)2. $(l:cookware/cookware_guide#cooking_pot)요리 냄비$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "매운 드래곤 파이",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "얇게 썬 고추와 토마토 페이스트를 넣어 구운 매콤한 고기 파이.",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 소고기, 마늘, 양파를 다집니다.$(br)2. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 고추를 썹니다.$(br)3. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 밀가루를 반죽합니다.$(br)4. $(l:cookware/cookware_guide#mortar_and_pestle)절구$(/l)에서 토마토를 으깨 페이스트를 만듭니다.$(br)5. $(l:cookware/cookware_guide#cooking_range)화덕$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "토끼 고기 팟 파이",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "토끼고기를 채소와 진한 그레이비에 졸여 바삭한 반죽으로 구운 파이.",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 당근, 셀러리, 마늘, 양파를 다집니다.$(br)2. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 밀가루를 반죽합니다.$(br)3. 익히지 않은 토끼고기를 굽습니다.$(br)4. $(l:cookware/cookware_guide#cooking_range)화덕$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "속을 채운 통닭구이",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "속을 채운 통닭을 완벽하게 구운 요리.",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 빵, 당근, 셀러리, 마늘, 양파를 다집니다.$(br)2. 닭고기를 굽습니다.$(br)3. $(l:cookware/cookware_guide#cooking_range)화덕$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "왕실의 진수성찬",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "왕에게 어울리는 호화로운 식사.",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. 익히지 않은 소고기를 굽습니다.$(br)2. $(l:cookware/cookware_guide#cooking_pot)요리 냄비$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "짭짤한 핸드 파이",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "고기, 채소, 향신료를 채운 들고 다니기 좋은 작은 파이.",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 당근, 마늘, 양파, 감자, 원하는 고기를 다집니다.$(br)2. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 밀가루를 반죽합니다.$(br)3. $(l:cookware/cookware_guide#cooking_range)화덕$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "해산물 샐러드",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "대구, 연어, 오징어에 토마토, 마늘, 양파를 곁들인 바다 샐러드.",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 대구, 마늘, 양파, 연어, 토마토를 다집니다.$(br)2. $(l:cookware/cookware_guide#cooking_pot)요리 냄비$(/l)에서 모두 합칩니다."
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "달콤한 베리 크림 파이",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "달콤한 열매, 딸기, 휘핑크림을 가득 채운 바삭한 파이.",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 밀가루를 반죽합니다.$(br)2. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 설탕과 우유를 휘젓습니다.$(br)3. $(l:cookware/cookware_guide#cutting_board)도마$(/l)에서 딸기를 썹니다.$(br)4. $(l:cookware/cookware_guide#mixing_bowl)믹싱 볼$(/l)에서 모두 합칩니다."
+    }
+  ],
+  "sortnum": 2
+}

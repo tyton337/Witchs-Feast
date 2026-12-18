@@ -4,6 +4,7 @@ import com.fae_feather.witchs_feast.WitchsFeast;
 import net.minecraft.item.ArmorItem;
 import net.minecraft.item.ArmorMaterial;
 import net.minecraft.recipe.Ingredient;
+import net.minecraft.registry.tag.ItemTags;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 
@@ -12,11 +13,10 @@ import java.util.Map;
 import java.util.function.Supplier;
 
 public enum ModArmorMaterials implements ArmorMaterial {
-  WITCHS_RAIMENTS("witchs_raiments", 4,
-      Map.of(ArmorItem.Type.HELMET, 1, ArmorItem.Type.CHESTPLATE, 2,
-          ArmorItem.Type.LEGGINGS, 1, ArmorItem.Type.BOOTS, 1),
-      15, SoundEvents.ITEM_ARMOR_EQUIP_LEATHER, 0.0f, 0.0f, () -> Ingredient.EMPTY);
-  //TODO: Switch out Ingredient.EMPTY with actual ingredient once we have a crafting recipe for the armor
+  WITCHS_RAIMENTS("witchs_raiments", 5,
+      Map.of(ArmorItem.Type.HELMET, 1, ArmorItem.Type.CHESTPLATE, 3,
+          ArmorItem.Type.LEGGINGS, 2, ArmorItem.Type.BOOTS, 1),
+      15, SoundEvents.ITEM_ARMOR_EQUIP_LEATHER, 0.0f, 0.0f, () -> Ingredient.fromTag(ItemTags.WOOL));
 
   private static final Map<ArmorItem.Type, Integer> BASE_DURABILITY = new EnumMap<>(Map.of(ArmorItem.Type.HELMET, 11,
       ArmorItem.Type.CHESTPLATE, 16, ArmorItem.Type.LEGGINGS, 15, ArmorItem.Type.BOOTS, 13));

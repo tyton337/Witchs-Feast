@@ -1,5 +1,6 @@
 package com.fae_feather.witchs_feast.effect.custom;
 
+import com.fae_feather.witchs_feast.effect.EffectRemoval;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.attribute.AttributeContainer;
 import net.minecraft.entity.effect.StatusEffect;
@@ -37,6 +38,7 @@ public class ChickenJockeyEffect extends StatusEffect {
   @Override
   public void onRemoved(LivingEntity entity, AttributeContainer attributes, int amplifier) {
     super.onRemoved(entity, attributes, amplifier);
+    if (EffectRemoval.isReapplying()) return;
     if (entity instanceof PlayerEntity player && player.getVehicle() instanceof ChickenEntity) {
       player.stopRiding();
     }

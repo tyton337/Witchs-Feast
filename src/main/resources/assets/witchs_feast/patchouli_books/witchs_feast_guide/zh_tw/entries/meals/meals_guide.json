@@ -1,0 +1,213 @@
+{
+  "name": "料理",
+  "icon": "witchs_feast:apple_cider_pork_roast",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "蘋果酒烤豬肉",
+      "image": "witchs_feast:textures/item/apple_cider_pork_roast.png",
+      "text": "豬肩肉以蘋果酒、溫暖的香草和酸甜蘋果燜烤而成。",
+      "anchor": "apple_cider_pork_roast"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:apple_cider_pork_roast",
+      "i1": "witchs_feast:apple_cider",
+      "i2": "witchs_feast:chopped_apples",
+      "i3": "witchs_feast:chopped_beetroot",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_garlic",
+      "i6": "witchs_feast:chopped_onions",
+      "i7": "minecraft:cooked_porkchop",
+      "i8": "witchs_feast:mashed_potatoes",
+      "text": "1. 在$(l:cookware/cookware_guide#cooking_pot)烹飪鍋$(/l)中煮蘋果酒。$(br)2. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎蘋果、甜菜根、大蒜和洋蔥。$(br)3. 烹飪生豬排。$(br)4. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中搗碎馬鈴薯。$(br)5. 在$(l:cookware/cookware_guide#cooking_range)爐灶$(/l)上混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "仙子沙拉",
+      "image": "witchs_feast:textures/item/fairy_salad.png",
+      "text": "以可食用花朵製成的清爽沙拉。",
+      "anchor": "fairy_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:fairy_salad",
+      "i1": "minecraft:cornflower",
+      "i2": "minecraft:dandelion",
+      "i3": "minecraft:honey_bottle",
+      "i4": "witchs_feast:chopped_lettuce",
+      "i5": "witchs_feast:pumpkin_seeds_roasted",
+      "i6": "witchs_feast:sunflower_kernels_roasted",
+      "i7": "minecraft:bowl",
+      "text": "1. 烘烤南瓜子和葵花籽。$(br)2. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "豐盛燉羊肉",
+      "image": "witchs_feast:textures/item/hearty_lamb_stew.png",
+      "text": "以根莖蔬菜和香草燉煮的濃郁羊肉燉菜。",
+      "anchor": "hearty_lamb_stew"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hearty_lamb_stew",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_mutton",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_parsnips",
+      "i6": "witchs_feast:chopped_potatoes",
+      "i7": "minecraft:bowl",
+      "text": "1. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎胡蘿蔔、大蒜、羊肉、洋蔥、歐洲防風草和馬鈴薯。$(br)2. 在$(l:cookware/cookware_guide#cooking_pot)烹飪鍋$(/l)中混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "火辣龍派",
+      "image": "witchs_feast:textures/item/hot_dragon_pie.png",
+      "text": "加入辣椒片和番茄糊烘烤的香辣肉餡餅。",
+      "anchor": "hot_dragon_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:hot_dragon_pie",
+      "i1": "witchs_feast:chopped_beef",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:hot_pepper_sliced",
+      "i8": "witchs_feast:tomato_paste",
+      "text": "1. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎牛肉、大蒜和洋蔥。$(br)2. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上將辣椒切片。$(br)3. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中揉麵。$(br)4. 在$(l:cookware/cookware_guide#mortar_and_pestle)研缽$(/l)中將番茄搗成糊。$(br)5. 在$(l:cookware/cookware_guide#cooking_range)爐灶$(/l)上混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "兔肉鍋派",
+      "image": "witchs_feast:textures/item/rabbit_pot_pie.png",
+      "text": "兔肉與蔬菜在濃郁肉汁中燉煮，再以酥皮烤製。",
+      "anchor": "rabbit_pot_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:rabbit_pot_pie",
+      "i1": "minecraft:cooked_rabbit",
+      "i2": "witchs_feast:chopped_carrots",
+      "i3": "witchs_feast:chopped_celery",
+      "i4": "witchs_feast:chopped_garlic",
+      "i5": "witchs_feast:chopped_onions",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎胡蘿蔔、芹菜、大蒜和洋蔥。$(br)2. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中揉麵。$(br)3. 烹飪生兔肉。$(br)4. 在$(l:cookware/cookware_guide#cooking_range)爐灶$(/l)上混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "烤鑲雞",
+      "image": "witchs_feast:textures/item/roasted_stuffed_chicken.png",
+      "text": "填滿餡料、烤得恰到好處的全雞。",
+      "anchor": "roasted_stuffed_chicken"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:roasted_stuffed_chicken",
+      "i1": "minecraft:cooked_chicken",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:chopped_bread",
+      "i4": "witchs_feast:chopped_carrots",
+      "i5": "witchs_feast:chopped_celery",
+      "i6": "witchs_feast:chopped_garlic",
+      "i7": "witchs_feast:chopped_garlic",
+      "i8": "witchs_feast:chopped_onions",
+      "text": "1. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎麵包、胡蘿蔔、芹菜、大蒜和洋蔥。$(br)2. 烹飪雞肉。$(br)3. 在$(l:cookware/cookware_guide#cooking_range)爐灶$(/l)上混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "皇家盛宴",
+      "image": "witchs_feast:textures/item/royal_bounty.png",
+      "text": "一頓配得上國王的豐盛大餐。",
+      "anchor": "royal_bounty"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:royal_bounty",
+      "i1": "minecraft:cooked_beef",
+      "i2": "minecraft:golden_apple",
+      "i3": "minecraft:golden_carrot",
+      "i4": "minecraft:glistering_melon_slice",
+      "i5": "minecraft:bowl",
+      "text": "1. 烹飪生牛肉。$(br)2. 在$(l:cookware/cookware_guide#cooking_pot)烹飪鍋$(/l)中混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "鹹味手捏派",
+      "image": "witchs_feast:textures/item/savory_hand_pie.png",
+      "text": "便於攜帶的小餡餅，包著肉、蔬菜和香料。",
+      "anchor": "savory_hand_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:savory_hand_pie",
+      "i1": "witchs_feast:chopped_carrots",
+      "i2": "witchs_feast:chopped_garlic",
+      "i3": "witchs_feast:chopped_onions",
+      "i4": "witchs_feast:chopped_potatoes",
+      "i5": "witchs_feast:chopped_beef,witchs_feast:chopped_chicken,witchs_feast:chopped_cod,witchs_feast:chopped_mutton,witchs_feast:chopped_porkchop,witchs_feast:chopped_rabbit,witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:dough",
+      "i7": "witchs_feast:dough",
+      "i8": "witchs_feast:dough",
+      "text": "1. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎胡蘿蔔、大蒜、洋蔥、馬鈴薯和你喜歡的肉。$(br)2. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中揉麵。$(br)3. 在$(l:cookware/cookware_guide#cooking_range)爐灶$(/l)上混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "海鮮沙拉",
+      "image": "witchs_feast:textures/item/seafood_salad.png",
+      "text": "以鱈魚、鮭魚和魷魚搭配番茄、大蒜和洋蔥的海鮮沙拉。",
+      "anchor": "seafood_salad"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:seafood_salad",
+      "i1": "minecraft:ink_sac",
+      "i2": "witchs_feast:chopped_cod",
+      "i3": "witchs_feast:chopped_garlic",
+      "i4": "witchs_feast:chopped_onions",
+      "i5": "witchs_feast:chopped_salmon",
+      "i6": "witchs_feast:chopped_tomatoes",
+      "i7": "witchs_feast:squid_tentacle",
+      "i8": "minecraft:bowl",
+      "text": "1. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上切碎鱈魚、大蒜、洋蔥、鮭魚和番茄。$(br)2. 在$(l:cookware/cookware_guide#cooking_pot)烹飪鍋$(/l)中混合所有食材。"
+    },
+    {
+      "type": "witchs_feast:food_intro",
+      "title": "甜漿果奶油派",
+      "image": "witchs_feast:textures/item/sweet_berry_cream_pie.png",
+      "text": "填滿甜漿果、草莓和鮮奶油的酥脆派。",
+      "anchor": "sweet_berry_cream_pie"
+    },
+    {
+      "type": "witchs_feast:meal_recipe",
+      "title": "",
+      "output": "witchs_feast:sweet_berry_cream_pie",
+      "i1": "minecraft:sugar",
+      "i2": "minecraft:sweet_berries",
+      "i3": "witchs_feast:dough",
+      "i4": "witchs_feast:dough",
+      "i5": "witchs_feast:dough",
+      "i6": "witchs_feast:strawberries_sliced",
+      "i7": "witchs_feast:whipped_cream",
+      "i8": "witchs_feast:whipped_cream",
+      "text": "1. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中揉麵。$(br)2. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中打發糖和牛奶。$(br)3. 在$(l:cookware/cookware_guide#cutting_board)砧板$(/l)上將草莓切片。$(br)4. 在$(l:cookware/cookware_guide#mixing_bowl)攪拌碗$(/l)中混合所有食材。"
+    }
+  ],
+  "sortnum": 2
+}

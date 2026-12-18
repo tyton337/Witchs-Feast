@@ -1,0 +1,109 @@
+{
+  "name": "Kräuter",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Magische Kräuter",
+      "text": "Meine Forschung legt nahe, dass gewisse magische Kräuter meine Küche bereichern können. Ich muss ferne Länder durchsuchen, um ihre Wirkung zu ergründen:$(br)$(li)An kargen Hängen nahe einem fernen, schwach beleuchteten Schiff."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Unter den Kronen eines uralten Waldes.$(li)Gedeihend trotz der brennenden Ödnis ringsum.$(li)Schimmernd in einem pechschwarzen Labyrinth hallender Gänge.$(li)Aus steilen Klippen und zerklüftetem Gelände ragend."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Blühend auf den höchsten, glattesten Gipfeln.$(li)Funkelnd in einer farbenprächtigen Grotte.$(li)Lauernd in trüben Sümpfen, bereit, alles zu stechen, was es streift.$(li)Tanzend im Dunkeln mit Seetang und Getier.$(li)Klammernd an den Seelen der Verdammten."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Fernreich-Farn",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Wächst im End-Mittelland. Mit $(l:ingredients/ingredients_guide#ground_herbs)Fernreich-Farn (gemahlen)$(/l) gewürzte Mahlzeiten verleihen Unsichtbarkeit.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Feenblüte",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Wächst in Dunklen Wäldern. Mit $(l:ingredients/ingredients_guide#ground_herbs)Feenblüte (gemahlen)$(/l) gewürzte Mahlzeiten lassen Pflanzen in der Nähe wachsen, als wären sie mit Knochenmehl bestäubt.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Netherdorn",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Wächst in der Nether-Ödnis. Mit $(l:ingredients/ingredients_guide#ground_herbs)Netherdorn (gemahlen)$(/l) gewürzte Mahlzeiten verleihen Midasberührung, die mitgeführtes Eisen in Gold verwandelt.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Skulkknospe",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Wächst im Tiefen Dunkel. Mit $(l:ingredients/ingredients_guide#ground_herbs)Skulkknospe (gemahlen)$(/l) gewürzte Mahlzeiten verleihen Glück.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Wolkenwipfel-Hecke",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Wächst in Windgepeitschten Hügeln. Mit $(l:ingredients/ingredients_guide#ground_herbs)Wolkenwipfel-Hecke (gemahlen)$(/l) gewürzte Mahlzeiten verleihen Sanften Fall.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Reifstern",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Wächst auf Vereisten Gipfeln. Mit $(l:ingredients/ingredients_guide#ground_herbs)Reifstern (gemahlen)$(/l) gewürzte Mahlzeiten verleihen Feuerresistenz.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Kristallhaufen",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Wächst in Üppigen Höhlen. Mit $(l:ingredients/ingredients_guide#ground_herbs)Kristallhaufen (gemahlen)$(/l) gewürzte Mahlzeiten lassen dich leuchten.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Hexenzunge",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Wächst in Sümpfen und Mangrovensümpfen. Mit $(l:ingredients/ingredients_guide#ground_herbs)Hexenzunge (gemahlen)$(/l) gewürzte Mahlzeiten reinigen dich von schädlichen Effekten.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Sirenenlockruf",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Wächst in der Tiefsee. Mit $(l:ingredients/ingredients_guide#ground_herbs)Sirenenlockruf (gemahlen)$(/l) gewürzte Mahlzeiten verleihen Gunst des Delfins.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Leichengnade",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Wächst in Seelensandtälern. Mit $(l:ingredients/ingredients_guide#ground_herbs)Leichengnade (gemahlen)$(/l) gewürzte Mahlzeiten halten Untote fern.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Gewürzregal",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Ich kann meine Kräuter mahlen und in einem Gewürzregal aufbewahren, um meine Mahlzeiten zu würzen.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

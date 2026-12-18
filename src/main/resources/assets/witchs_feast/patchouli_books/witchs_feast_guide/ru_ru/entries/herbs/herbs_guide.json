@@ -1,0 +1,109 @@
+{
+  "name": "Травы",
+  "icon": "witchs_feast:fairyblossom",
+  "category": "witchs_feast:guide_category",
+  "sortnum": 3,
+  "advancement": "witchs_feast:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Волшебные травы",
+      "text": "Мои исследования показывают, что некоторые волшебные травы могут улучшить мою стряпню. Чтобы узнать их свойства, нужно обойти дальние земли:$(br)$(li)На голых склонах у далёкого, тускло освещённого корабля."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Под кронами древнего леса.$(li)Растёт вопреки пылающим пустошам вокруг.$(li)Мерцает в непроглядном лабиринте гулких залов.$(li)Пробивается из крутых утёсов и изрезанной местности."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Цветёт на самых высоких и скользких вершинах.$(li)Сверкает в яркой пещере.$(li)Таится в мутных топях, готовая уколоть любого, кто заденет её.$(li)Танцует во тьме среди ламинарии и живности.$(li)Цепляется за души проклятых."
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Папоротник Дальнего края",
+      "result_item": "witchs_feast:far_realm_fern",
+      "text": "Растёт в Срединных землях Энда. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотый папоротник Дальнего края$(/l). Блюда с ней дают Невидимость.",
+      "anchor": "far_realm_fern",
+      "advancement": "witchs_feast:herb_unlocks/far_realm_fern"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Феецвет",
+      "result_item": "witchs_feast:fairyblossom",
+      "text": "Растёт в Тёмных лесах. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотый феецвет$(/l). Блюда с ней заставляют растения вокруг расти, словно посыпанные костной мукой.",
+      "anchor": "fairyblossom",
+      "advancement": "witchs_feast:herb_unlocks/fairyblossom"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Незерский шип",
+      "result_item": "witchs_feast:netherthorn",
+      "text": "Растёт в Пустошах Незера. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотый незерский шип$(/l). Блюда с ней дают Прикосновение Мидаса, превращающее ваше железо в золото.",
+      "anchor": "netherthorn",
+      "advancement": "witchs_feast:herb_unlocks/netherthorn"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Скалк-бутон",
+      "result_item": "witchs_feast:skulkbud",
+      "text": "Растёт в Глубокой тьме. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотый скалк-бутон$(/l). Блюда с ней дают Удачу.",
+      "anchor": "skulkbud",
+      "advancement": "witchs_feast:herb_unlocks/skulkbud"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Облачная изгородь",
+      "result_item": "witchs_feast:cloudtop_hedge",
+      "text": "Растёт на Обветренных холмах. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотая облачная изгородь$(/l). Блюда с ней дают Плавное падение.",
+      "anchor": "cloudtop_hedge",
+      "advancement": "witchs_feast:herb_unlocks/cloudtop_hedge"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Иней-звезда",
+      "result_item": "witchs_feast:rimestar",
+      "text": "Растёт на Ледяных пиках. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотая иней-звезда$(/l). Блюда с ней дают Огнестойкость.",
+      "anchor": "rimestar",
+      "advancement": "witchs_feast:herb_unlocks/rimestar"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Кристальная друза",
+      "result_item": "witchs_feast:crystal_cluster",
+      "text": "Растёт в Пышных пещерах. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотая кристальная друза$(/l). Блюда с ней заставляют вас светиться.",
+      "anchor": "crystal_cluster",
+      "advancement": "witchs_feast:herb_unlocks/crystal_cluster"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Ведьмин язык",
+      "result_item": "witchs_feast:witches_tongue",
+      "text": "Растёт на болотах и в мангровых болотах. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотый ведьмин язык$(/l). Блюда с ней очищают вас от вредных эффектов.",
+      "anchor": "witches_tongue",
+      "advancement": "witchs_feast:herb_unlocks/witches_tongue"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Приманка сирены",
+      "result_item": "witchs_feast:sirens_lure",
+      "text": "Растёт в глубоких океанах. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотая приманка сирены$(/l). Блюда с ней дают Грацию дельфина.",
+      "anchor": "sirens_lure",
+      "advancement": "witchs_feast:herb_unlocks/sirens_lure"
+    },
+    {
+      "type": "witchs_feast:ingredients_recipe",
+      "title": "Благодать мертвеца",
+      "result_item": "witchs_feast:corpse_grace",
+      "text": "Растёт в Долинах песка душ. Приправа: $(l:ingredients/ingredients_guide#ground_herbs)Молотая благодать мертвеца$(/l). Блюда с ней отпугивают нежить.",
+      "anchor": "corpse_grace",
+      "advancement": "witchs_feast:herb_unlocks/corpse_grace"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "Полка для специй",
+      "item": "witchs_feast:acacia_spice_rack,witchs_feast:acacia_spice_rack_iron,witchs_feast:acacia_spice_rack_charcoal,witchs_feast:birch_spice_rack,witchs_feast:birch_spice_rack_iron,witchs_feast:birch_spice_rack_charcoal,witchs_feast:cherry_spice_rack,witchs_feast:cherry_spice_rack_iron,witchs_feast:cherry_spice_rack_charcoal,witchs_feast:crimson_spice_rack,witchs_feast:crimson_spice_rack_iron,witchs_feast:crimson_spice_rack_charcoal,witchs_feast:dark_oak_spice_rack,witchs_feast:dark_oak_spice_rack_iron,witchs_feast:dark_oak_spice_rack_charcoal,witchs_feast:jungle_spice_rack,witchs_feast:jungle_spice_rack_iron,witchs_feast:jungle_spice_rack_charcoal,witchs_feast:mangrove_spice_rack,witchs_feast:mangrove_spice_rack_iron,witchs_feast:mangrove_spice_rack_charcoal,witchs_feast:oak_spice_rack,witchs_feast:oak_spice_rack_iron,witchs_feast:oak_spice_rack_charcoal,witchs_feast:spruce_spice_rack,witchs_feast:spruce_spice_rack_iron,witchs_feast:spruce_spice_rack_charcoal,witchs_feast:warped_spice_rack,witchs_feast:warped_spice_rack_iron,witchs_feast:warped_spice_rack_charcoal",
+      "text": "Я могу растолочь травы и хранить их на полке для специй, чтобы приправлять свои блюда.",
+      "anchor": "spice_rack"
+    }
+  ]
+}

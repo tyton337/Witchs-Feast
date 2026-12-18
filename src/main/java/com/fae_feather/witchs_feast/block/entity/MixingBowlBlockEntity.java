@@ -198,7 +198,7 @@ public class MixingBowlBlockEntity extends BlockEntity implements ExtendedScreen
 
   private void craftItem(ItemStack result) {
     for (int i = 0; i < 9; i++) {
-      this.removeStack(i, 1);
+      this.consumeIngredient(i, world, pos);
     }
 
     ItemStack currentOutput = this.getStack(OUTPUT_SLOT);

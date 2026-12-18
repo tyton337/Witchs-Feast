@@ -1,0 +1,57 @@
+{
+  "name": "調理器具",
+  "icon": "witchs_feast:cooking_pot",
+  "category": "witchs_feast:guide_category",
+  "pages": [
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "かまど",
+      "item": "witchs_feast:black_brick_cooking_range,witchs_feast:red_brick_cooking_range,witchs_feast:sand_brick_cooking_range,witchs_feast:stone_brick_cooking_range,witchs_feast:white_brick_cooking_range",
+      "text": "いくつもの材料から本格的な料理を作るためのレンガのかまど。$(l:meals/meals_guide#apple_cider_pork_roast)アップルサイダーのローストポーク$(/l)などを作れる。黒、赤、砂、石、白のレンガ製がある。",
+      "anchor": "cooking_range"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "調理鍋",
+      "item": "witchs_feast:cooking_pot",
+      "text": "煮たり煮込んだりするための鍋。$(l:ingredients/ingredients_guide#apple_cider)アップルサイダー$(/l)、$(l:meals/meals_guide#hearty_lamb_stew)ボリューム満点のラムシチュー$(/l)、$(l:meals/meals_guide#royal_bounty)王家の恵み$(/l)、$(l:meals/meals_guide#seafood_salad)シーフードサラダ$(/l)などの飲み物や煮込み料理を作れる。",
+      "anchor": "cooking_pot"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "まな板",
+      "item": "witchs_feast:acacia_cutting_board,witchs_feast:bamboo_cutting_board,witchs_feast:birch_cutting_board,witchs_feast:cherry_cutting_board,witchs_feast:crimson_cutting_board,witchs_feast:dark_oak_cutting_board,witchs_feast:jungle_cutting_board,witchs_feast:mangrove_cutting_board,witchs_feast:oak_cutting_board,witchs_feast:spruce_cutting_board,witchs_feast:warped_cutting_board",
+      "text": "材料を刻んだり切ったりするための板。野菜、果物、肉などの下ごしらえに使う。さまざまな木材のものがある。",
+      "anchor": "cutting_board"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "乾燥ラック",
+      "item": "witchs_feast:drying_herbs,witchs_feast:drying_herbs_iron,witchs_feast:drying_herbs_charcoal",
+      "text": "天井から吊るしてハーブを乾燥させるラック。一度に新鮮なハーブを4つまで乾燥でき、乳鉢ですりつぶせるようになる。金、鉄、木炭製がある。",
+      "anchor": "drying_rack"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "包丁",
+      "item": "witchs_feast:wooden_knife,witchs_feast:stone_knife,witchs_feast:copper_knife,witchs_feast:iron_knife,witchs_feast:golden_knife,witchs_feast:diamond_knife,witchs_feast:netherite_knife",
+      "text": "材料を刻んだり切ったりするための小さな包丁。まな板と一緒に使い、果物、野菜、肉の下ごしらえをする。",
+      "anchor": "knife"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "ミキシングボウル",
+      "item": "witchs_feast:black_mixing_bowl,witchs_feast:blue_mixing_bowl,witchs_feast:brown_mixing_bowl,witchs_feast:clay_mixing_bowl,witchs_feast:cyan_mixing_bowl,witchs_feast:gray_mixing_bowl,witchs_feast:green_mixing_bowl,witchs_feast:light_blue_mixing_bowl,witchs_feast:light_gray_mixing_bowl,witchs_feast:lime_mixing_bowl,witchs_feast:magenta_mixing_bowl,witchs_feast:orange_mixing_bowl,witchs_feast:pink_mixing_bowl,witchs_feast:purple_mixing_bowl,witchs_feast:red_mixing_bowl,witchs_feast:white_mixing_bowl,witchs_feast:yellow_mixing_bowl",
+      "text": "材料を手で混ぜるためのボウル。$(l:ingredients/ingredients_guide#dough)生地$(/l)、$(l:ingredients/ingredients_guide#mashed_potatoes)マッシュポテト$(/l)、$(l:ingredients/ingredients_guide#whipped_cream)ホイップクリーム$(/l)、$(l:meals/meals_guide#fairy_salad)妖精のサラダ$(/l)を作れる。粘土製と、さまざまな色に染めたものがある。",
+      "anchor": "mixing_bowl"
+    },
+    {
+      "type": "witchs_feast:cookware_page",
+      "title": "乳鉢と乳棒",
+      "item": "witchs_feast:andesite_mortar,witchs_feast:basalt_mortar,witchs_feast:blackstone_mortar,witchs_feast:dark_prismarine_mortar,witchs_feast:deepslate_mortar,witchs_feast:diorite_mortar,witchs_feast:endstone_mortar,witchs_feast:granite_mortar,witchs_feast:obsidian_mortar,witchs_feast:prismarine_mortar,witchs_feast:quartz_mortar,witchs_feast:stone_mortar,witchs_feast:tuff_mortar",
+      "text": "材料をすりつぶして粉やペーストにするための乳鉢。$(l:ingredients/ingredients_guide#flour)小麦粉$(/l)や$(l:ingredients/ingredients_guide#tomato_paste)トマトペースト$(/l)を作れる。さまざまな石材のものがある。",
+      "anchor": "mortar_and_pestle"
+    }
+  ],
+  "sortnum": 0
+}

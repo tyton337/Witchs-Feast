@@ -62,6 +62,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
   @Override
   public void generate(Consumer<RecipeJsonProvider> exporter) {
+    addWitchsRaimentsRecipes(exporter);
     addSeedRecipes(exporter, ModItems.CELERY_SEEDS, ModItems.CELERY);
     addSeedRecipes(exporter, ModItems.HOT_PEPPER_SEEDS, ModItems.HOT_PEPPER);
     addSeedRecipes(exporter, ModItems.LETTUCE_SEEDS, ModItems.LETTUCE);
@@ -174,6 +175,21 @@ public class ModRecipeProvider extends FabricRecipeProvider {
           .criterion(hasItem(Items.FURNACE), conditionsFromItem(Items.FURNACE))
           .offerTo(exporter, new Identifier(WitchsFeast.MOD_ID, Registries.BLOCK.getId(range).getPath()));
     }
+  }
+
+  private void addWitchsRaimentsRecipes(Consumer<RecipeJsonProvider> exporter) {
+    addWoolArmorRecipe(exporter, ModItems.WITCH_HAT, "WWW", "W W");
+    addWoolArmorRecipe(exporter, ModItems.WITCH_ROBE, "W W", "WWW", "WWW");
+    addWoolArmorRecipe(exporter, ModItems.WITCH_TROUSERS, "WWW", "W W", "W W");
+    addWoolArmorRecipe(exporter, ModItems.WITCH_BOOTS, "W W", "W W");
+  }
+
+  private void addWoolArmorRecipe(Consumer<RecipeJsonProvider> exporter, Item armor, String... pattern) {
+    ShapedRecipeJsonBuilder builder = ShapedRecipeJsonBuilder.create(RecipeCategory.COMBAT, armor);
+    for (String row : pattern) builder.pattern(row);
+    builder.input('W', ItemTags.WOOL)
+        .criterion("has_wool", conditionsFromTag(ItemTags.WOOL))
+        .offerTo(exporter, new Identifier(WitchsFeast.MOD_ID, Registries.ITEM.getId(armor).getPath()));
   }
 
   private void addCookingPotBlockRecipe(Consumer<RecipeJsonProvider> exporter) {
@@ -309,22 +325,27 @@ public class ModRecipeProvider extends FabricRecipeProvider {
   }
 
   private void addMeal(Consumer<RecipeJsonProvider> exporter, Station station, String id, Item base) {
-    List<Item> ingredients = CookingRecipeUtil.getRecipeIngredients(id);
-    addStationRecipe(exporter, station, base, null, ingredients);
+    List<List<Item>> slots = CookingRecipeUtil.getRecipeSlots(id);
+    writeStationRecipe(exporter, station, base, null, slots);
     for (String herb : HerbUtil.HERBS) {
       String key = DatagenNames.slug(herb);
-      addStationRecipe(exporter, station, herbVariant(id + "_" + key), HerbUtil.GROUND_HERBS.get(herb), ingredients);
+      writeStationRecipe(exporter, station, herbVariant(id + "_" + key), HerbUtil.GROUND_HERBS.get(herb), slots);
     }
   }
 
   private void addStationRecipe(Consumer<RecipeJsonProvider> exporter, Station station, Item result,
                                 @Nullable Item herb, List<Item> ingredientItems) {
+    writeStationRecipe(exporter, station, result, herb, ingredientItems.stream().map(List::of).toList());
+  }
+
+  private void writeStationRecipe(Consumer<RecipeJsonProvider> exporter, Station station, Item result,
+                                  @Nullable Item herb, List<List<Item>> slots) {
     JsonArray ingredients = new JsonArray();
     if (herb != null) {
       ingredients.add(Ingredient.ofItems(herb).toJson());
     }
-    for (Item item : ingredientItems) {
-      ingredients.add(Ingredient.ofItems(item).toJson());
+    for (List<Item> options : slots) {
+      ingredients.add(Ingredient.ofItems(options.toArray(Item[]::new)).toJson());
     }
 
     JsonObject json = new JsonObject();

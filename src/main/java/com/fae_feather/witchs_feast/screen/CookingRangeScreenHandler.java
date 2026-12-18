@@ -89,7 +89,7 @@ public class CookingRangeScreenHandler extends ScreenHandler {
         if (!this.insertItem(originalStack, this.inventory.size(), this.slots.size(), true)) {
           return ItemStack.EMPTY;
         }
-      } else if (!this.insertItem(originalStack, 0, this.inventory.size(), false)) {
+      } else if (!this.insertItem(originalStack, 0, this.inventory.size() - 1, false)) {
         return ItemStack.EMPTY;
       }
 

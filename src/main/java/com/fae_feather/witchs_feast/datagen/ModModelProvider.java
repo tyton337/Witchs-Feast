@@ -324,10 +324,8 @@ public class ModModelProvider extends FabricModelProvider {
 
     HerbUtil.DRIED_HERBS.values().forEach(item -> itemModelGenerator.register(item, Models.GENERATED));
     HerbUtil.GROUND_HERBS.values().forEach(item -> itemModelGenerator.register(item, Models.GENERATED));
-    HerbUtil.HERBS.forEach(herb -> {
-      Identifier dryingId = HerbUtil.dryingModelId(herb);
-      Models.GENERATED.upload(dryingId, TextureMap.layer0(dryingId), itemModelGenerator.writer);
-    });
+    HerbUtil.rackModelIds().forEach(id ->
+        Models.GENERATED.upload(id, TextureMap.layer0(id), itemModelGenerator.writer));
 
     ModItems.HERB_MEAL_VARIANTS.values().forEach(item -> {
       Identifier variantModelId = ModelIds.getItemModelId(item);

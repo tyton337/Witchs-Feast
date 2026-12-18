@@ -22,6 +22,7 @@ public class RepelEffect extends StatusEffect {
 
   @Override
   public void applyUpdateEffect(LivingEntity entity, int amplifier) {
+    if (entity.getWorld().isClient) return;
     if (entity instanceof PlayerEntity player) {
       Box area = player.getBoundingBox().expand(5.0);
 

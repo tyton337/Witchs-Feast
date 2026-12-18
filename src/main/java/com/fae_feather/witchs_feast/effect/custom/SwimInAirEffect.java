@@ -1,5 +1,6 @@
 package com.fae_feather.witchs_feast.effect.custom;
 
+import com.fae_feather.witchs_feast.effect.EffectRemoval;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.attribute.AttributeContainer;
 import net.minecraft.entity.attribute.EntityAttributeModifier;
@@ -29,6 +30,7 @@ public class SwimInAirEffect extends StatusEffect {
   @Override
   public void applyUpdateEffect(LivingEntity entity, int amplifier) {
     if (entity instanceof PlayerEntity player) {
+      player.fallDistance = 0f;
       player.setSwimming(true);
 
       if (!player.isOnGround()) {
@@ -65,13 +67,15 @@ public class SwimInAirEffect extends StatusEffect {
   @Override
   public void onRemoved(LivingEntity entity, AttributeContainer attributes, int amplifier) {
     super.onRemoved(entity, attributes, amplifier);
+    if (EffectRemoval.isReapplying()) return;
 
     if (entity instanceof PlayerEntity player) {
       player.setNoGravity(false);
       player.setSwimming(false);
 
       if (!player.isOnGround()) {
-        player.addStatusEffect(new StatusEffectInstance(StatusEffects.SLOW_FALLING, 400, 0));
+        EffectRemoval.afterRemoval(player, () ->
+            player.addStatusEffect(new StatusEffectInstance(StatusEffects.SLOW_FALLING, 400, 0)));
       }
 
       player.velocityDirty = true;
